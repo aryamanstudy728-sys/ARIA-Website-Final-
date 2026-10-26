@@ -59,7 +59,7 @@ export default {
         "on-surface-variant": "#d9c1c1",
         "on-error-container": "#ffdad6",
         // Extended custom colors used in individual pages
-        "cream": "#F8F5F2",
+        "cream": "#F2EDE9",
         "burgundy-light": "#7A2B37",
         "burgundy-deep": "#3A0E15",
         "burgundy": "#5C1A24",
@@ -83,15 +83,15 @@ export default {
         "container-margin-desktop": "40px"
       },
       fontFamily: {
-        "body-md": ["Poppins", "sans-serif"],
+        "body-md": ["'Glacial Indifference'", "'DM Sans'", "Poppins", "system-ui", "sans-serif"],
         "display-hero": ["Poppins", "sans-serif"],
-        "label-caps": ["'Glacial Indifference'", "sans-serif"],
+        "label-caps": ["Poppins", "sans-serif"],
         "headline-lg-mobile": ["Poppins", "sans-serif"],
-        "headline-md": ["'Glacial Indifference'", "sans-serif"],
-        "body-lg": ["Poppins", "sans-serif"],
+        "headline-md": ["Poppins", "sans-serif"],
+        "body-lg": ["'Glacial Indifference'", "'DM Sans'", "Poppins", "system-ui", "sans-serif"],
         "headline-lg": ["Poppins", "sans-serif"],
         "label-sm": ["Poppins", "sans-serif"],
-        "glacial": ["'Glacial Indifference'", "sans-serif"]
+        "glacial": ["'Glacial Indifference'", "'DM Sans'", "Poppins", "system-ui", "sans-serif"]
       },
       fontSize: {
         // Fluid scale: each token keeps its DESIGN.md desktop size (upper clamp bound)

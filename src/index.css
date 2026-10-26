@@ -2,6 +2,29 @@
 @tailwind components;
 @tailwind utilities;
 
+@import '@fontsource/dm-sans/400.css';
+@import '@fontsource/dm-sans/500.css';
+
+@font-face {
+  font-family: 'Glacial Indifference';
+  src: url('/fonts/GlacialIndifference-Regular.woff2') format('woff2'),
+       url('/fonts/GlacialIndifference-Regular.woff') format('woff'),
+       url('/fonts/GlacialIndifference-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Glacial Indifference';
+  src: url('/fonts/GlacialIndifference-Bold.woff2') format('woff2'),
+       url('/fonts/GlacialIndifference-Bold.woff') format('woff'),
+       url('/fonts/GlacialIndifference-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 @layer base {
   html {
     /* Prevent accidental horizontal scroll from decorative/absolute elements.
@@ -14,7 +37,9 @@
   body {
     background-color: #151314;
     color: #e7e1e2;
-    font-family: 'Poppins', sans-serif;
+    font-family: 'Glacial Indifference', 'DM Sans', 'Poppins', system-ui, sans-serif;
+    font-size: 18px;
+    line-height: 1.65;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     overflow-x: clip;
@@ -25,6 +50,11 @@
   video {
     max-width: 100%;
     height: auto;
+  }
+
+  :focus-visible {
+    outline: 2px solid #ffb2b8;
+    outline-offset: 2px;
   }
 
   /* Comfortable tap targets on touch devices */
@@ -57,8 +87,8 @@
 .custom-burgundy-bg { background-color: #5C1A24; }
 
 /* Custom color utility classes from Trust & Recognition & How It Works pages */
-.bg-cream { background-color: #F8F5F2; }
-.text-cream { color: #F8F5F2; }
+.bg-cream { background-color: #F2EDE9; }
+.text-cream { color: #F2EDE9; }
 .bg-warm-gray { background-color: #EFEBE7; }
 .text-burgundy { color: #5C1A24; }
 .bg-burgundy { background-color: #5C1A24; }
@@ -67,7 +97,7 @@
 /* bg-cream-override: light background in light mode, dark background in dark mode.
    Fix #15: Removed !important so dark mode Tailwind classes can override correctly. */
 .bg-cream-section {
-  background-color: #F8F5F2;
+  background-color: #F2EDE9;
   color: #151314;
 }
 .dark .bg-cream-section {
@@ -290,6 +320,51 @@
   .b-stage-assist { opacity: 1 !important; }
   .assist-beam { stroke-dashoffset: 0 !important; opacity: 1 !important; }
   .pill-step-assist { opacity: 1 !important; }
+  .animate-pulse,
+  .animate-spin {
+    animation: none !important;
+  }
+  .hover\:-translate-y-1:hover,
+  .hover\:scale-105:hover,
+  .group-hover\:scale-110 {
+    transform: none !important;
+  }
+}
+
+/* Achievements belts (BeltCarousel component, Trust & Recognition page).
+   The track is one long flex row that repeats the data set; the keyframe moves
+   it exactly one repetition and restarts, which is invisible because the row is
+   periodic. Only `transform` animates, so the loop stays on the compositor. */
+@keyframes belt-shift {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(calc(-1 * var(--belt-distance, 0px)), 0, 0);
+  }
+}
+
+.belt-track {
+  animation: belt-shift var(--belt-duration, 40s) linear infinite;
+  will-change: transform;
+}
+
+.belt-track[data-direction='right'] {
+  animation-direction: reverse;
+}
+
+.belt-track[data-paused='true'] {
+  animation-play-state: paused;
+}
+
+/* Hovering or focusing the cards holds them still so they can be read and
+   clicked; the controls sit outside this scope so play always works. */
+.belt-viewport:hover .belt-track {
+  animation-play-state: paused;
+}
+
+.belt-shift {
+  will-change: transform;
 }
 
 /* Material Symbols Outlined settings */

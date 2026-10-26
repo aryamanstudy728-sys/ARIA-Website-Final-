@@ -27,20 +27,20 @@ export const NotFound: React.FC = () => {
         <h1 className="font-display-hero text-display-hero text-on-background mb-4">
           Page Not Found
         </h1>
-        <p className="font-body-lg text-body-lg text-on-surface-variant max-w-lg mb-10 leading-relaxed">
+        <p className="font-glacial text-body-lg text-on-surface-variant max-w-lg mb-10 leading-relaxed">
           The page you're looking for doesn't exist or may have been moved. Let's get you back to safety.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
           <Link
             to="/"
-            className="bg-primary-container text-on-surface px-8 py-3 rounded font-label-caps text-label-caps hover:opacity-90 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-primary"
+            className="bg-primary-container hover:bg-burgundy-light text-on-surface px-8 py-3 rounded font-label-caps text-label-caps transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-primary cursor-pointer shadow-md"
           >
             Go Home
           </Link>
           <Link
             to="/how-it-works"
-            className="border border-outline-variant hover:border-primary text-on-background hover:text-primary px-8 py-3 rounded font-label-caps text-label-caps transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-primary"
+            className="border border-outline-variant hover:border-primary text-on-background hover:text-primary px-8 py-3 rounded font-label-caps text-label-caps transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-primary cursor-pointer"
           >
             Explore ARIA
           </Link>

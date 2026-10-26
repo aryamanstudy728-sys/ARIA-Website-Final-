@@ -28,23 +28,23 @@ export const Home: React.FC = () => {
               Intelligent Safety.<br />
               <span className="text-primary">Faster Response.</span>
             </h1>
-            <p className="font-serif font-bold italic text-primary-container text-xl sm:text-2xl mt-2 sm:mt-4">
+            <p className="font-glacial font-semibold italic text-secondary text-xl sm:text-2xl mt-2 sm:mt-4">
               "No woman should ever have to ask for help. ARIA asks for her"
             </p>
-            <p className="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+            <p className="font-glacial text-body-lg text-on-surface-variant max-w-xl">
               ARIA is an AI-powered real-time incident assistant designed to protect, empower, and support you
               during emergencies, bridging the gap between detection and response.
             </p>
             <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 mt-2 sm:mt-4 w-full sm:w-auto">
               <Link
                 to="/how-it-works"
-                className="bg-primary-container hover:bg-inverse-primary text-on-surface px-8 py-3 rounded font-label-caps text-label-caps text-center transition-colors duration-300 shadow-[0_0_20px_rgba(0,0,0,0.4)] focus:outline-none focus:ring-2 focus:ring-primary"
+                className="bg-primary-container hover:bg-inverse-primary text-on-surface px-8 py-3 rounded font-label-caps text-label-caps text-center transition-colors duration-300 shadow-[0_0_20px_rgba(0,0,0,0.4)] focus:outline-none focus:ring-2 focus:ring-primary cursor-pointer"
               >
                 Explore ARIA
               </Link>
               <Link
                 to="/partner-with-us"
-                className="border border-outline-variant hover:border-primary text-on-background hover:text-primary px-8 py-3 rounded font-label-caps text-label-caps text-center transition-colors duration-300 focus:outline-none focus:ring-2 focus:ring-primary"
+                className="border border-outline-variant hover:border-primary text-on-background hover:text-primary px-8 py-3 rounded font-label-caps text-label-caps text-center transition-colors duration-300 focus:outline-none focus:ring-2 focus:ring-primary cursor-pointer"
               >
                 Partner With Us
               </Link>
@@ -69,30 +69,30 @@ export const Home: React.FC = () => {
             <h2 className="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-background mb-4">
               Emergencies Move Fast. Response Often Doesn't.
             </h2>
-            <p className="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">
+            <p className="font-glacial text-body-md text-on-surface-variant max-w-2xl mx-auto">
               Traditional systems struggle to keep pace with dynamic crisis situations, leading to critical delays.
             </p>
           </div>
-          <div className="grid md:grid-cols-12 gap-gutter items-center">
+          <div className="grid md:grid-cols-12 gap-gutter items-stretch">
             <div className="md:col-span-7 grid sm:grid-cols-2 gap-4">
-              <div className="glass-card p-6 rounded-lg">
+              <div className="glass-card p-6 rounded-lg flex flex-col justify-start h-full">
                 <span className="material-symbols-outlined text-primary text-3xl mb-4" aria-hidden="true">timer</span>
                 <h3 className="font-headline-md text-headline-md text-on-background mb-2">Delayed Response</h3>
-                <p className="font-body-md text-body-md text-on-surface-variant text-sm">
+                <p className="font-glacial text-sm text-on-surface-variant">
                   Every second counts, yet manual reporting and dispatch often add vital minutes to response times.
                 </p>
               </div>
-              <div className="glass-card p-6 rounded-lg">
+              <div className="glass-card p-6 rounded-lg flex flex-col justify-start h-full">
                 <span className="material-symbols-outlined text-primary text-3xl mb-4" aria-hidden="true">call_split</span>
                 <h3 className="font-headline-md text-headline-md text-on-background mb-2">Fragmented Info</h3>
-                <p className="font-body-md text-body-md text-on-surface-variant text-sm">
+                <p className="font-glacial text-sm text-on-surface-variant">
                   Responders often receive incomplete or scattered data, complicating the assessment process.
                 </p>
               </div>
-              <div className="glass-card p-6 rounded-lg sm:col-span-2">
+              <div className="glass-card p-6 rounded-lg sm:col-span-2 flex flex-col justify-start">
                 <span className="material-symbols-outlined text-primary text-3xl mb-4" aria-hidden="true">blind</span>
                 <h3 className="font-headline-md text-headline-md text-on-background mb-2">Lack of Context</h3>
-                <p className="font-body-md text-body-md text-on-surface-variant text-sm">
+                <p className="font-glacial text-sm text-on-surface-variant">
                   Without situational awareness, first responders enter situations blind, increasing risk for everyone involved.
                 </p>
               </div>
@@ -106,7 +106,7 @@ export const Home: React.FC = () => {
                   width="600"
                   height="450"
                 />
-                <p className="text-xs text-on-surface-variant mt-4 text-center">Source: NCRB Crime Statistics 2023</p>
+                <p className="font-glacial text-xs text-on-surface-variant mt-4 text-center">Source: NCRB Crime Statistics 2023</p>
               </div>
             </div>
           </div>
@@ -122,26 +122,31 @@ export const Home: React.FC = () => {
             </h2>
           </div>
           <div className="flex flex-col items-center justify-center">
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 w-full max-w-5xl">
-              <div className="text-center p-4">
-                <h3 className="font-label-caps text-label-caps text-primary mb-2">Detect</h3>
-                <p className="text-xs text-on-surface-variant">Continuous monitoring for anomalies.</p>
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 w-full max-w-6xl">
+              <div className="glass-card p-5 rounded-lg text-center flex flex-col items-center justify-start">
+                <span className="font-label-caps text-xs text-primary/70 tracking-widest uppercase mb-1">01</span>
+                <h3 className="font-headline-md text-headline-md text-secondary mb-2">Detect</h3>
+                <p className="font-glacial text-xs text-on-surface-variant leading-relaxed">Continuous monitoring for anomalies.</p>
               </div>
-              <div className="text-center p-4">
-                <h3 className="font-label-caps text-label-caps text-[#dca3a9] mb-2">Understand</h3>
-                <p className="text-xs text-on-surface-variant">AI contextualizes the event.</p>
+              <div className="glass-card p-5 rounded-lg text-center flex flex-col items-center justify-start">
+                <span className="font-label-caps text-xs text-primary/70 tracking-widest uppercase mb-1">02</span>
+                <h3 className="font-headline-md text-headline-md text-secondary mb-2">Understand</h3>
+                <p className="font-glacial text-xs text-on-surface-variant leading-relaxed">AI contextualizes the event.</p>
               </div>
-              <div className="text-center p-4">
-                <h3 className="font-label-caps text-label-caps text-[#c0737d] mb-2">Assess</h3>
-                <p className="text-xs text-on-surface-variant">Evaluating severity and risk.</p>
+              <div className="glass-card p-5 rounded-lg text-center flex flex-col items-center justify-start">
+                <span className="font-label-caps text-xs text-primary/70 tracking-widest uppercase mb-1">03</span>
+                <h3 className="font-headline-md text-headline-md text-secondary mb-2">Assess</h3>
+                <p className="font-glacial text-xs text-on-surface-variant leading-relaxed">Evaluating severity and risk.</p>
               </div>
-              <div className="text-center p-4">
-                <h3 className="font-label-caps text-label-caps text-[#95464e] mb-2">Alert</h3>
-                <p className="text-xs text-on-surface-variant">Targeted notifications dispatched.</p>
+              <div className="glass-card p-5 rounded-lg text-center flex flex-col items-center justify-start">
+                <span className="font-label-caps text-xs text-primary/70 tracking-widest uppercase mb-1">04</span>
+                <h3 className="font-headline-md text-headline-md text-secondary mb-2">Alert</h3>
+                <p className="font-glacial text-xs text-on-surface-variant leading-relaxed">Targeted notifications dispatched.</p>
               </div>
-              <div className="text-center p-4 sm:col-span-2 lg:col-span-1">
-                <h3 className="font-label-caps text-label-caps text-primary-container mb-2">Assist</h3>
-                <p className="text-xs text-on-surface-variant">Guided response and coordination.</p>
+              <div className="glass-card p-5 rounded-lg text-center flex flex-col items-center justify-start sm:col-span-2 md:col-span-1">
+                <span className="font-label-caps text-xs text-primary/70 tracking-widest uppercase mb-1">05</span>
+                <h3 className="font-headline-md text-headline-md text-secondary mb-2">Assist</h3>
+                <p className="font-glacial text-xs text-on-surface-variant leading-relaxed">Guided response and coordination.</p>
               </div>
             </div>
           </div>

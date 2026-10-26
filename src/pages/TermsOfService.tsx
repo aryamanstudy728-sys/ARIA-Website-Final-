@@ -9,18 +9,18 @@ export const TermsOfService: React.FC = () => {
 
       <main className="flex-grow w-full">
         {/* Header */}
-        <header className="w-full bg-[#F8F5F2] text-surface pt-16 pb-14 md:pt-24 md:pb-16 px-5 sm:px-6 md:px-container-margin-desktop">
+        <header className="w-full bg-cream text-surface pt-16 pb-14 md:pt-24 md:pb-16 px-5 sm:px-6 md:px-container-margin-desktop">
           <div className="max-w-4xl mx-auto">
-            <p className="text-primary-container font-label-caps text-label-caps uppercase tracking-[0.2em] mb-4">
+            <p className="text-burgundy font-label-caps text-label-caps uppercase tracking-[0.2em] mb-4">
               LEGAL
             </p>
-            <h1 className="font-display-hero text-display-hero text-surface-dim mb-6 leading-tight">
+            <h1 className="font-display-hero text-display-hero text-[#0C0A0B] mb-6 leading-tight">
               Terms of Service
             </h1>
-            <p className="font-body-lg text-body-lg text-surface-variant max-w-2xl">
+            <p className="font-glacial text-xl md:text-2xl text-[#2C292A] max-w-2xl leading-relaxed">
               These terms govern your use of the ARIA platform. Please read them carefully.
             </p>
-            <p className="font-label-sm text-label-sm text-outline mt-4 italic">
+            <p className="font-glacial text-sm text-[#544343] mt-4 italic">
               Last updated: September 2026 — Pending formal legal review.
             </p>
           </div>

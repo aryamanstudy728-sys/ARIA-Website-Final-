@@ -4,6 +4,33 @@ import { Footer } from '../components/Footer';
 import { founders } from '../data/founders';
 
 export const AboutUs: React.FC = () => {
+  const [isTimelineVisible, setIsTimelineVisible] = React.useState(false);
+  const timelineRef = React.useRef<HTMLDivElement>(null);
+
+  React.useEffect(() => {
+    const mediaQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+    if (mediaQuery.matches) {
+      setIsTimelineVisible(true);
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setIsTimelineVisible(true);
+          observer.disconnect();
+        }
+      },
+      { threshold: 0.15 }
+    );
+
+    if (timelineRef.current) {
+      observer.observe(timelineRef.current);
+    }
+
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <div className="bg-background text-on-background font-body-lg min-h-screen flex flex-col selection:bg-primary-container selection:text-on-primary-container">
       {/* Fix #12, #14: Shared Navbar with dynamic active state */}
@@ -13,14 +40,14 @@ export const AboutUs: React.FC = () => {
         {/* Page Header */}
         <section className="custom-cream-bg text-surface-container-lowest py-14 md:py-20 px-container-margin-mobile md:px-container-margin-desktop">
           <div className="max-w-4xl mx-auto space-y-stack-md text-center">
-            <h1 className="font-display-hero text-display-hero md:text-5xl text-4xl mb-6">
+            <h1 className="font-display-hero text-display-hero md:text-5xl text-4xl mb-6 text-[#0C0A0B]">
               Building safety that doesn't wait for you to ask for help.
             </h1>
-            <p className="font-body-lg text-body-lg md:text-xl text-lg text-surface-container-highest max-w-3xl mx-auto mb-4">
+            <p className="font-glacial text-xl md:text-2xl text-[#2C292A] max-w-3xl mx-auto mb-4 leading-relaxed">
               ARIA exists to address a simple but important gap in personal safety: in a real emergency, a person
               may not always have the time, ability, or opportunity to manually press an SOS button.
             </p>
-            <p className="font-body-lg text-body-lg md:text-xl text-lg text-surface-container-highest max-w-3xl mx-auto">
+            <p className="font-glacial text-lg md:text-xl text-[#2C292A] max-w-3xl mx-auto leading-relaxed">
               We are building ARIA as an AI-powered personal safety platform that can identify potential emergency
               situations using signals such as voice, movement, and contextual information, and help initiate an
               appropriate response.
@@ -29,71 +56,312 @@ export const AboutUs: React.FC = () => {
         </section>
 
         {/* Our Journey */}
-        <section className="custom-near-black-bg py-16 md:py-24 px-container-margin-mobile md:px-container-margin-desktop border-y border-surface-variant relative overflow-hidden">
+        <section
+          ref={timelineRef}
+          className="bg-[#0C0A0B] py-20 md:py-24 px-container-margin-mobile md:px-container-margin-desktop border-y border-surface-variant relative overflow-hidden"
+          aria-labelledby="our-journey-heading"
+        >
           {/* Ambient subtle highlight */}
-          <div className="absolute top-0 left-1/2 -translate-x-1/2 w-3/4 h-1/2 bg-primary-container opacity-5 blur-[100px] rounded-full pointer-events-none" aria-hidden="true" />
-          <div className="max-w-6xl mx-auto relative z-10">
-            <div className="mb-16 max-w-3xl">
-              <h2 className="font-headline-lg text-headline-lg text-primary mb-6">
-                Our Journey
-              </h2>
-              <p className="font-body-md text-body-md text-on-surface-variant mb-4">
-                ARIA started as an idea focused on making emergency assistance more accessible and responsive.
-                From the initial concept, we progressed to building an MVP, participating in innovation programs
-                and competitions, and validating the idea through practical development.
-              </p>
-              <p className="font-body-md text-body-md text-on-surface-variant">
-                We are currently in the experimental/MVP stage, working toward pilot deployment and further
-                real-world validation.
-              </p>
-            </div>
-            {/* Timeline */}
-            <div className="relative pt-10 pb-4">
-              <div className="hidden md:block absolute top-1/2 left-0 w-full h-px bg-surface-variant -translate-y-1/2 z-0" aria-hidden="true" />
-              <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8 md:gap-4 relative z-10">
-                {/* Step 1 */}
-                <div className="flex flex-row md:flex-col items-center md:items-start gap-4">
-                  <div className="w-4 h-4 rounded-full bg-surface-variant shrink-0 relative md:ml-4">
-                    <div className="hidden md:block absolute bottom-full left-1/2 -translate-x-1/2 w-px h-6 bg-surface-variant" />
-                  </div>
-                  <div className="flex-1 md:text-left">
-                    <span className="font-label-caps text-label-caps text-on-surface-variant block mb-1 opacity-70">Phase 1</span>
-                    <h3 className="font-body-lg text-body-lg text-inverse-surface font-medium">Idea</h3>
-                  </div>
-                </div>
-                {/* Step 2 */}
-                <div className="flex flex-row md:flex-col items-center md:items-start gap-4">
-                  <div className="w-4 h-4 rounded-full bg-surface-variant shrink-0 relative md:ml-4">
-                    <div className="hidden md:block absolute bottom-full left-1/2 -translate-x-1/2 w-px h-6 bg-surface-variant" />
-                  </div>
-                  <div className="flex-1 md:text-left">
-                    <span className="font-label-caps text-label-caps text-on-surface-variant block mb-1 opacity-70">Phase 2</span>
-                    <h3 className="font-body-lg text-body-lg text-inverse-surface font-medium">MVP Build</h3>
-                  </div>
-                </div>
-                {/* Step 3 */}
-                <div className="flex flex-row md:flex-col items-center md:items-start gap-4">
-                  <div className="w-4 h-4 rounded-full bg-surface-variant shrink-0 relative md:ml-4">
-                    <div className="hidden md:block absolute bottom-full left-1/2 -translate-x-1/2 w-px h-6 bg-surface-variant" />
-                  </div>
-                  <div className="flex-1 md:text-left">
-                    <span className="font-label-caps text-label-caps text-on-surface-variant block mb-1 opacity-70">Phase 3</span>
-                    <h3 className="font-body-lg text-body-lg text-inverse-surface font-medium">Innovation Programs &amp; Competitions</h3>
-                  </div>
-                </div>
-                {/* Step 4 (Current) */}
-                <div className="flex flex-row md:flex-col items-center md:items-start gap-4 relative">
-                  <div className="absolute -inset-4 bg-primary-container/20 blur-xl rounded-full z-0 md:hidden" aria-hidden="true" />
-                  <div className="w-6 h-6 rounded-full custom-burgundy-bg shrink-0 relative md:ml-3 z-10 flex items-center justify-center ring-4 ring-background">
-                    <div className="w-2 h-2 bg-inverse-surface rounded-full" />
-                    <div className="hidden md:block absolute bottom-full left-1/2 -translate-x-1/2 w-px h-5 custom-burgundy-bg" />
-                  </div>
-                  <div className="flex-1 md:text-left z-10 p-4 md:p-0 bg-surface-container-low md:bg-transparent rounded-lg border border-primary-container/30 md:border-none shadow-lg md:shadow-none">
-                    <span className="font-label-caps text-label-caps text-primary block mb-1">Current Stage</span>
-                    <h3 className="font-body-lg text-body-lg text-primary-fixed font-semibold">Pilot Deployment (in progress)</h3>
-                  </div>
-                </div>
+          <div
+            className="absolute top-0 left-1/2 -translate-x-1/2 w-3/4 h-1/2 bg-primary-container opacity-5 blur-[100px] rounded-full pointer-events-none"
+            aria-hidden="true"
+          />
+
+          <div className="max-w-[1160px] mx-auto relative z-10">
+            {/* Section Heading above two columns */}
+            <h2
+              id="our-journey-heading"
+              className="font-['Poppins',sans-serif] text-headline-lg font-semibold text-primary mb-8 md:mb-10"
+            >
+              Our Journey
+            </h2>
+
+            {/* Two-Column Text, Equal Height */}
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-12 mb-16">
+              {/* Left Column: First Paragraph */}
+              <div className="flex items-start">
+                <p className="font-glacial text-[18px] leading-[1.65] text-[#D8D3D0] m-0">
+                  ARIA started as an idea focused on making emergency assistance more accessible and responsive.
+                  From the initial concept, we progressed to building an MVP, participating in innovation programs
+                  and competitions, and validating the idea through practical development.
+                </p>
               </div>
+
+              {/* Right Column: Second Paragraph with 3px coral left border and 24px left padding */}
+              <div className="border-l-[3px] border-[#ffb2b8] pl-6 flex items-start">
+                <p
+                  className="m-0 md:text-[22px] text-[20px]"
+                  style={{
+                    fontFamily: "'Poppins', sans-serif",
+                    fontWeight: 400,
+                    fontSize: undefined,
+                    lineHeight: 1.5,
+                    letterSpacing: '-0.005em',
+                    color: '#F2EDE9',
+                  }}
+                >
+                  We are currently in the experimental/MVP stage, working toward pilot deployment and further real-world validation.
+                </p>
+              </div>
+            </div>
+
+            {/* Desktop Timeline (>= 768px) */}
+            <div className="hidden md:block relative pt-10 pb-4">
+              {/* Continuous horizontal line spanning full container width (exact vertical center y = 54px) */}
+              <div className="absolute top-[54px] left-0 right-0 -translate-y-1/2 h-[2px] pointer-events-none" aria-hidden="true">
+                {/* Burgundy solid line from left edge (0) to current-stage marker (75%) */}
+                <div className="absolute left-0 right-[25%] top-0 h-[2px] bg-[#5C1A24] overflow-hidden">
+                  <div
+                    className={`h-full w-full bg-[#5C1A24] origin-left transition-transform duration-[1200ms] ease-out ${
+                      isTimelineVisible ? 'scale-x-100' : 'scale-x-0'
+                    }`}
+                  />
+                </div>
+
+                {/* Dashed coral line from current-stage marker (75%) through Node 4 to container right edge */}
+                <div className="absolute left-[75%] right-0 top-0 border-t-2 border-dashed border-[#ffb2b8]" />
+              </div>
+
+              {/* "You are here" Marker exactly halfway between nodes 3 and 4 (at 75%) */}
+              <div
+                className="absolute left-[75%] top-[54px] -translate-x-1/2 -translate-y-1/2 z-20 pointer-events-none"
+                aria-current="step"
+              >
+                {/* Pill label absolutely above marker with clearance */}
+                <div
+                  className="absolute bottom-[calc(100%+10px)] left-1/2 -translate-x-1/2"
+                  style={{ minWidth: 'max-content' }}
+                >
+                  <div className="relative bg-[#49131C] text-[#ffb2b8] border border-[#ffb2b8]/60 px-2.5 py-0.5 rounded-full text-[11px] font-['Poppins',sans-serif] font-medium whitespace-nowrap shadow-md">
+                    <span>We are here</span>
+                    {/* Small caret pointing down */}
+                    <span
+                      className="absolute top-full left-1/2 -translate-x-1/2 -mt-1 w-1.5 h-1.5 bg-[#49131C] border-r border-b border-[#ffb2b8]/60 rotate-45"
+                      aria-hidden="true"
+                    />
+                  </div>
+                </div>
+
+                {/* Glowing circular 28px coral dot with 4px near-black ring, centered on same line */}
+                <div
+                  className="w-7 h-7 min-w-[28px] min-h-[28px] rounded-full bg-[#ffb2b8] shadow-[0_0_16px_rgba(255,178,184,0.9)] ring-4 ring-[#0C0A0B] flex-shrink-0"
+                  aria-hidden="true"
+                />
+              </div>
+
+              {/* 4-Column Timeline Grid */}
+              <ol className="grid grid-cols-4 relative z-10 list-none m-0 p-0">
+                {/* Milestone 1: Idea (completed) */}
+                <li className="flex flex-col items-center">
+                  {/* Node: 28px circle centered at y = 54px */}
+                  <div className="h-7 flex items-center justify-center relative">
+                    <div
+                      className="w-7 h-7 rounded-full bg-[#5C1A24] border border-[#7A2B37] ring-4 ring-[#0C0A0B] flex items-center justify-center text-[#ffb2b8] shadow-md z-10"
+                      aria-hidden="true"
+                    >
+                      <span className="material-symbols-outlined text-[15px] font-bold">
+                        check
+                      </span>
+                    </div>
+                  </div>
+                  {/* Title (16px below node) & Status (8px below title) */}
+                  <div className="w-full px-2 mt-4 grid grid-rows-[56px_auto] gap-2 text-center">
+                    <div className="flex items-start justify-center">
+                      <h3 className="font-['Poppins',sans-serif] font-semibold text-[18px] md:text-[19px] text-[#F2EDE9] leading-snug">
+                        Idea
+                      </h3>
+                    </div>
+                    <div>
+                      <p className="font-['Poppins',sans-serif] font-medium text-[13px] tracking-normal text-[#ffb2b8] m-0">
+                        Completed
+                      </p>
+                    </div>
+                  </div>
+                </li>
+
+                {/* Milestone 2: MVP Build (completed) */}
+                <li className="flex flex-col items-center">
+                  <div className="h-7 flex items-center justify-center relative">
+                    <div
+                      className="w-7 h-7 rounded-full bg-[#5C1A24] border border-[#7A2B37] ring-4 ring-[#0C0A0B] flex items-center justify-center text-[#ffb2b8] shadow-md z-10"
+                      aria-hidden="true"
+                    >
+                      <span className="material-symbols-outlined text-[15px] font-bold">
+                        check
+                      </span>
+                    </div>
+                  </div>
+                  <div className="w-full px-2 mt-4 grid grid-rows-[56px_auto] gap-2 text-center">
+                    <div className="flex items-start justify-center">
+                      <h3 className="font-['Poppins',sans-serif] font-semibold text-[18px] md:text-[19px] text-[#F2EDE9] leading-snug">
+                        MVP Build
+                      </h3>
+                    </div>
+                    <div>
+                      <p className="font-['Poppins',sans-serif] font-medium text-[13px] tracking-normal text-[#ffb2b8] m-0">
+                        Completed
+                      </p>
+                    </div>
+                  </div>
+                </li>
+
+                {/* Milestone 3: Innovation Programs & Competitions (completed) */}
+                <li className="flex flex-col items-center">
+                  <div className="h-7 flex items-center justify-center relative">
+                    <div
+                      className="w-7 h-7 rounded-full bg-[#5C1A24] border border-[#7A2B37] ring-4 ring-[#0C0A0B] flex items-center justify-center text-[#ffb2b8] shadow-md z-10"
+                      aria-hidden="true"
+                    >
+                      <span className="material-symbols-outlined text-[15px] font-bold">
+                        check
+                      </span>
+                    </div>
+                  </div>
+                  <div className="w-full px-2 mt-4 grid grid-rows-[56px_auto] gap-2 text-center">
+                    <div className="flex items-start justify-center">
+                      <h3 className="font-['Poppins',sans-serif] font-semibold text-[18px] md:text-[19px] text-[#F2EDE9] leading-snug">
+                        Innovation Programs &amp; Competitions
+                      </h3>
+                    </div>
+                    <div>
+                      <p className="font-['Poppins',sans-serif] font-medium text-[13px] tracking-normal text-[#ffb2b8] m-0">
+                        Completed
+                      </p>
+                    </div>
+                  </div>
+                </li>
+
+                {/* Milestone 4: Pilot Deployment (next) */}
+                <li className="flex flex-col items-center">
+                  <div className="h-7 flex items-center justify-center relative">
+                    <div
+                      className="w-7 h-7 rounded-full border-2 border-dashed border-[#ffb2b8] bg-[#0C0A0B] ring-4 ring-[#0C0A0B] shadow-md z-10"
+                      aria-hidden="true"
+                    />
+                  </div>
+                  <div className="w-full px-2 mt-4 grid grid-rows-[56px_auto] gap-2 text-center">
+                    <div className="flex items-start justify-center">
+                      <h3 className="font-['Poppins',sans-serif] font-semibold text-[18px] md:text-[19px] text-[#F2EDE9] leading-snug">
+                        Pilot Deployment
+                      </h3>
+                    </div>
+                    <div>
+                      <p className="font-['Poppins',sans-serif] font-medium text-[13px] tracking-normal text-[#D8D3D0] m-0">
+                        Next
+                      </p>
+                    </div>
+                  </div>
+                </li>
+              </ol>
+            </div>
+
+            {/* Mobile Vertical Timeline (< 768px) */}
+            <div className="block md:hidden relative pl-12 pt-2 pb-2">
+              {/* Left-side vertical timeline track through node centers */}
+              <div
+                className="absolute top-[14px] bottom-[28px] left-[14px] w-[2px] -translate-x-1/2 pointer-events-none"
+                aria-hidden="true"
+              >
+                {/* Burgundy solid segment down to the "You are here" marker */}
+                <div className="absolute top-0 bottom-[108px] left-0 w-full bg-[#2C151B] overflow-hidden">
+                  <div
+                    className={`w-full h-full bg-[#5C1A24] origin-top transition-transform duration-[1200ms] ease-out ${
+                      isTimelineVisible ? 'scale-y-100' : 'scale-y-0'
+                    }`}
+                  />
+                </div>
+                {/* Dashed coral segment through Node 4 to slightly past it */}
+                <div className="absolute bottom-0 top-[calc(100%-108px)] left-0 w-0 border-l-2 border-dashed border-[#ffb2b8]" />
+              </div>
+
+              <ol className="list-none m-0 p-0 space-y-8">
+                {/* Milestone 1: Idea (completed) */}
+                <li className="relative">
+                  <div
+                    className="absolute -left-12 top-0.5 w-7 h-7 rounded-full bg-[#5C1A24] border border-[#7A2B37] ring-4 ring-[#0C0A0B] flex items-center justify-center shadow-md z-10"
+                    aria-hidden="true"
+                  >
+                    <span className="material-symbols-outlined text-[#ffb2b8] text-[15px] font-bold">
+                      check
+                    </span>
+                  </div>
+                  <div>
+                    <h3 className="font-['Poppins',sans-serif] font-semibold text-[18px] text-[#F2EDE9]">
+                      Idea
+                    </h3>
+                    <p className="font-['Poppins',sans-serif] font-medium text-[16px] text-[#ffb2b8] mt-2">
+                      Completed
+                    </p>
+                  </div>
+                </li>
+
+                {/* Milestone 2: MVP Build (completed) */}
+                <li className="relative">
+                  <div
+                    className="absolute -left-12 top-0.5 w-7 h-7 rounded-full bg-[#5C1A24] border border-[#7A2B37] ring-4 ring-[#0C0A0B] flex items-center justify-center shadow-md z-10"
+                    aria-hidden="true"
+                  >
+                    <span className="material-symbols-outlined text-[#ffb2b8] text-[15px] font-bold">
+                      check
+                    </span>
+                  </div>
+                  <div>
+                    <h3 className="font-['Poppins',sans-serif] font-semibold text-[18px] text-[#F2EDE9]">
+                      MVP Build
+                    </h3>
+                    <p className="font-['Poppins',sans-serif] font-medium text-[16px] text-[#ffb2b8] mt-2">
+                      Completed
+                    </p>
+                  </div>
+                </li>
+
+                {/* Milestone 3: Innovation Programs & Competitions (completed) */}
+                <li className="relative">
+                  <div
+                    className="absolute -left-12 top-0.5 w-7 h-7 rounded-full bg-[#5C1A24] border border-[#7A2B37] ring-4 ring-[#0C0A0B] flex items-center justify-center shadow-md z-10"
+                    aria-hidden="true"
+                  >
+                    <span className="material-symbols-outlined text-[#ffb2b8] text-[15px] font-bold">
+                      check
+                    </span>
+                  </div>
+                  <div>
+                    <h3 className="font-['Poppins',sans-serif] font-semibold text-[18px] text-[#F2EDE9] leading-snug">
+                      Innovation Programs &amp; Competitions
+                    </h3>
+                    <p className="font-['Poppins',sans-serif] font-medium text-[16px] text-[#ffb2b8] mt-2">
+                      Completed
+                    </p>
+                  </div>
+                </li>
+
+                {/* "We are here" Marker placed between 3rd and 4th items */}
+                <li className="relative py-2" aria-current="step">
+                  <div
+                    className="absolute -left-[48px] top-1/2 -translate-y-1/2 w-5 h-5 rounded-full bg-[#ffb2b8] shadow-[0_0_12px_rgba(255,178,184,0.7)] ring-4 ring-[#0C0A0B] flex-shrink-0 z-20"
+                    aria-hidden="true"
+                  />
+                  <div className="inline-flex items-center gap-1.5 bg-[#49131C] text-[#ffb2b8] border border-[#ffb2b8]/60 px-3 py-1 rounded-full text-[13px] font-['Poppins',sans-serif] font-medium shadow-md">
+                    <span>We are here</span>
+                  </div>
+                </li>
+
+                {/* Milestone 4: Pilot Deployment (next) */}
+                <li className="relative">
+                  <div
+                    className="absolute -left-12 top-0.5 w-7 h-7 rounded-full border-2 border-dashed border-[#ffb2b8] bg-[#0C0A0B] ring-4 ring-[#0C0A0B] shadow-md z-10"
+                    aria-hidden="true"
+                  />
+                  <div>
+                    <h3 className="font-['Poppins',sans-serif] font-semibold text-[18px] text-[#F2EDE9]">
+                      Pilot Deployment
+                    </h3>
+                    <p className="font-['Poppins',sans-serif] font-medium text-[16px] text-[#D8D3D0] mt-2">
+                      Next
+                    </p>
+                  </div>
+                </li>
+              </ol>
             </div>
           </div>
         </section>
@@ -101,10 +369,10 @@ export const AboutUs: React.FC = () => {
         {/* The Founders */}
         <section className="custom-cream-bg text-surface-container-lowest py-16 md:py-24 px-container-margin-mobile md:px-container-margin-desktop">
           <div className="max-w-6xl mx-auto text-center">
-            <h2 className="font-headline-lg text-headline-lg text-surface-container-lowest mb-2">
+            <h2 className="font-headline-lg text-headline-lg text-[#0C0A0B] mb-2">
               The Founders
             </h2>
-            <p className="font-body-md text-body-md text-surface-container-highest mb-10 md:mb-12">
+            <p className="font-glacial text-body-md text-[#2C292A] mb-10 md:mb-12">
               ARIA is being built by — select a founder to view their LinkedIn:
             </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8 md:gap-4 mb-10 md:mb-12">
@@ -116,9 +384,9 @@ export const AboutUs: React.FC = () => {
                   rel="noopener noreferrer"
                   aria-label={`${founder.name} on LinkedIn (opens in a new tab)`}
                   title={`${founder.name} on LinkedIn`}
-                  className="group flex flex-col items-center rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-4 focus-visible:ring-offset-surface-container transition-transform duration-300 hover:-translate-y-1"
+                  className="group flex flex-col items-center rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-4 focus-visible:ring-offset-surface-container transition-transform duration-300 hover:-translate-y-1 cursor-pointer"
                 >
-                  <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-full overflow-hidden mb-3 sm:mb-4 shadow-md ring-2 ring-transparent group-hover:ring-primary transition-shadow duration-300">
+                  <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-full overflow-hidden mb-3 sm:mb-4 shadow-md ring-2 ring-transparent group-hover:ring-burgundy transition-shadow duration-300">
                     <img
                       src={founder.headshot}
                       alt={`Photo of ${founder.name}, ARIA co-founder`}
@@ -128,17 +396,17 @@ export const AboutUs: React.FC = () => {
                       loading="lazy"
                     />
                   </div>
-                  <h3 className="font-body-lg text-body-lg font-semibold text-center group-hover:text-primary transition-colors duration-300">
+                  <h3 className="font-body-lg text-body-lg font-semibold text-center text-[#0C0A0B] group-hover:text-burgundy transition-colors duration-300">
                     {founder.name}
                   </h3>
-                  <span className="inline-flex items-center gap-1 text-label-sm font-label-sm text-primary mt-1">
+                  <span className="inline-flex items-center gap-1 text-label-sm font-label-sm text-burgundy mt-1">
                     <span className="material-symbols-outlined text-base" aria-hidden="true">work</span>
                     LinkedIn
                   </span>
                 </a>
               ))}
             </div>
-            <p className="font-body-md text-body-md text-surface-container-highest max-w-2xl mx-auto italic">
+            <p className="font-glacial text-body-md text-[#2C292A] max-w-2xl mx-auto italic leading-relaxed">
               "We are a student-led founding team combining interests in technology, AI, product development,
               and entrepreneurship."
             </p>

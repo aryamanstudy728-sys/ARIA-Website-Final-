@@ -1,25 +1,24 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
 import { Navbar } from '../components/Navbar';
 import { Footer } from '../components/Footer';
 
 export const PrivacyAndSafety: React.FC = () => {
   return (
-    <div className="bg-background text-on-background antialiased selection:bg-primary-container selection:text-on-primary-container min-h-screen flex flex-col font-body-md">
-      {/* Fix #3, #12, #14: Shared Navbar (sticky full-width outer, max-w inner) with dynamic active state */}
+    <div className="bg-background text-on-background antialiased selection:bg-primary-container selection:text-on-primary-container min-h-screen flex flex-col">
       <Navbar />
 
       <main className="w-full flex-grow">
-        {/* Header */}
-        <header className="w-full bg-[#F8F5F2] text-surface pt-16 pb-14 md:pt-24 md:pb-20 px-container-margin-mobile md:px-container-margin-desktop relative overflow-hidden">
-          <div className="max-w-7xl relative z-10">
-            <p className="text-primary-container font-label-caps text-label-caps uppercase tracking-[0.2em] mb-4">
+        {/* Hero */}
+        <header className="w-full bg-cream text-surface pt-[72px] pb-[80px] relative overflow-hidden">
+          <div className="max-w-[1200px] mx-auto px-6 md:px-10 relative z-10">
+            <p className="text-burgundy font-['Poppins',sans-serif] font-semibold text-[12px] md:text-[13px] uppercase tracking-[0.12em] mb-4">
               PRIVACY &amp; SAFETY
             </p>
-            <h1 className="font-display-hero text-display-hero text-surface-dim mb-8 max-w-4xl tracking-tight leading-tight">
-              Built for safety.<br />Designed with privacy in mind.
+            <h1 className="font-['Poppins',sans-serif] font-bold text-[#0C0A0B] mb-6 tracking-[-0.02em] leading-[1.1] whitespace-nowrap md:whitespace-nowrap" style={{ fontSize: 'clamp(2.25rem, 4.5vw, 3.5rem)' }}>
+              Built for safety.<br />
+              Designed with privacy in mind.
             </h1>
-            <p className="font-body-lg text-body-lg text-surface-variant max-w-[700px] leading-relaxed opacity-90">
+            <p className="font-['Glacial_Indifference','DM_Sans','Poppins',system-ui,sans-serif] text-[20px] md:text-[22px] text-[#2A2224] max-w-[700px] leading-[1.6]">
               ARIA is an AI-powered personal safety platform designed to detect potential emergencies when a user
               may not be able to manually trigger an SOS. We believe safety technology should be effective
               without unnecessarily compromising user privacy.
@@ -28,150 +27,235 @@ export const PrivacyAndSafety: React.FC = () => {
           <img
             alt=""
             aria-hidden="true"
-            className="absolute inset-0 m-auto w-[800px] h-[800px] object-contain opacity-5 pointer-events-none z-0"
+            className="absolute right-[15%] top-1/2 -translate-y-1/2 w-[450px] h-[450px] md:w-[550px] md:h-[550px] lg:w-[650px] lg:h-[650px] object-contain opacity-[0.07] pointer-events-none z-0 hidden md:block"
             src="/images/privacy-decorative.png"
-            width="800"
-            height="800"
+            width="650"
+            height="650"
           />
         </header>
 
-        {/* Main Content Area */}
-        <div className="max-w-7xl px-container-margin-mobile md:px-container-margin-desktop py-12 md:py-16 space-y-16 md:space-y-24 mx-auto">
+        {/* Content */}
+        <div className="max-w-[1200px] mx-auto px-6 md:px-10">
           {/* What ARIA May Process */}
-          <section className="max-w-4xl" aria-labelledby="what-aria-processes">
-            <h2 id="what-aria-processes" className="font-headline-lg text-headline-lg text-on-surface mb-6 font-semibold">
+          <section className="py-8 md:py-12 border-b border-outline-variant/30" aria-labelledby="what-aria-processes">
+            <h2 id="what-aria-processes" className="font-['Poppins',sans-serif] font-semibold text-[32px] md:text-[36px] text-[#F2EDE9] mb-3 tracking-normal">
               What ARIA May Process
             </h2>
-            <p className="font-body-md text-body-md text-on-surface-variant mb-8 leading-relaxed">
+            <p className="font-['Glacial_Indifference','DM_Sans','Poppins',system-ui,sans-serif] text-[18px] text-[#D8D3D0] mb-6 max-w-[70ch]">
               Depending on the features enabled and permissions granted, ARIA may process:
             </p>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-8 mb-8">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6 w-full">
               {[
-                { icon: 'graphic_eq', title: 'Voice/audio signals', desc: 'Analyzed locally for trigger phrases or distress sounds.' },
-                { icon: 'sensors', title: 'Accelerometer and gyroscope data', desc: 'To detect sudden impacts or abnormal movement patterns.' },
-                { icon: 'location_on', title: 'Location information', desc: 'Used solely to dispatch assistance when an emergency is confirmed.' },
-                { icon: 'contact_emergency', title: 'Account and emergency-contact information', desc: 'To notify designated trusted contacts during an incident.' },
+                {
+                  icon: 'graphic_eq',
+                  title: 'Voice/audio signals',
+                  desc: 'for detecting potential distress or emergency-related patterns.',
+                },
+                {
+                  icon: 'sensors',
+                  title: 'Accelerometer and gyroscope data',
+                  desc: 'to identify unusual movement, impacts, or other relevant patterns.',
+                },
+                {
+                  icon: 'location_on',
+                  title: 'Location information',
+                  desc: 'when required during an emergency workflow.',
+                },
+                {
+                  icon: 'contact_emergency',
+                  title: 'Account and emergency-contact information',
+                  desc: 'required to provide the service.',
+                },
               ].map((item) => (
-                <div key={item.title} className="flex items-start gap-4">
-                  <div className="p-2 rounded bg-surface-container-high text-primary border border-outline-variant/30 mt-1">
-                    <span className="material-symbols-outlined text-[20px]" aria-hidden="true">{item.icon}</span>
+                <div
+                  key={item.title}
+                  className="bg-[#161415] border border-outline-variant/30 rounded-xl p-5 md:p-6 flex items-start gap-4 h-full"
+                >
+                  <div
+                    className="w-11 h-11 min-w-[44px] min-h-[44px] rounded-lg bg-[#5C1A24]/30 border border-[#5C1A24]/50 flex items-center justify-center flex-shrink-0"
+                    aria-hidden="true"
+                  >
+                    <span className="material-symbols-outlined text-[#ffb2b8] text-[24px]">
+                      {item.icon}
+                    </span>
                   </div>
                   <div>
-                    <h3 className="font-label-caps text-label-caps text-on-surface mb-1">{item.title}</h3>
-                    <p className="font-body-md text-body-md text-on-surface-variant text-sm">{item.desc}</p>
+                    <p className="font-['Glacial_Indifference','DM_Sans','Poppins',system-ui,sans-serif] text-[18px] leading-[1.6] text-[#D8D3D0]">
+                      <span className="font-semibold text-[#F2EDE9]">{item.title}</span>{' '}
+                      {item.desc}
+                    </p>
                   </div>
                 </div>
               ))}
             </div>
-            <p className="font-label-sm text-label-sm text-outline italic">
-              Note: ARIA operates on a strict data-minimization principle, only processing what is absolutely
-              necessary for threat detection.
-            </p>
-          </section>
-        </div>
-
-        {/* How We Handle Data (Full Width Band) */}
-        <section className="w-full bg-[#1A1718] border-y border-surface-container-high py-14 md:py-20 px-container-margin-mobile md:px-container-margin-desktop relative" aria-labelledby="how-we-handle-data">
-          <div className="absolute inset-0 bg-primary-container/5 pointer-events-none" aria-hidden="true" />
-          <div className="max-w-4xl mx-auto relative z-10">
-            <h2 id="how-we-handle-data" className="font-headline-lg text-headline-lg text-on-surface mb-6 font-semibold">
-              How We Handle Data
-            </h2>
-            <p className="font-body-md text-body-md text-on-surface-variant mb-10 leading-relaxed">
-              ARIA is being designed with privacy-first principles, including:
-            </p>
-            <ul className="space-y-6 mb-10">
-              {[
-                'Secure communication channels for data transmission.',
-                'Restricted internal access controls to user data.',
-                'Minimal retention periods for sensitive sensor data.',
-                'Appropriate authentication and authorization mechanisms.',
-                'Anonymized or aggregated data processing where feasible for model improvement.',
-              ].map((item) => (
-                <li key={item} className="flex items-start gap-4">
-                  <span className="material-symbols-outlined filled text-primary mt-1" aria-hidden="true">check_circle</span>
-                  <span className="font-body-md text-body-md text-on-surface">{item}</span>
-                </li>
-              ))}
-            </ul>
-            <p className="font-body-md text-body-md text-on-surface-variant leading-relaxed">
-              ARIA may utilize specialized third-party services (such as cloud infrastructure or emergency dispatch
-              partners) to facilitate core functionalities. These partners are strictly vetted to ensure compliance
-              with our stringent privacy standards.
-            </p>
-          </div>
-        </section>
-
-        {/* More Content */}
-        <div className="max-w-7xl px-container-margin-mobile md:px-container-margin-desktop py-12 md:py-20 space-y-16 md:space-y-24 mx-auto">
-          {/* User Control */}
-          <section className="max-w-4xl grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12" aria-labelledby="user-control">
-            <div className="lg:col-span-8">
-              <h2 id="user-control" className="font-headline-lg text-headline-lg text-on-surface mb-6 font-semibold">
-                User Control
-              </h2>
-              <div className="space-y-6 text-on-surface-variant font-body-md text-body-md leading-relaxed">
-                <p>
-                  We fundamentally believe that safety tools should empower users, not monitor them. ARIA operates
-                  strictly based on explicit user permissions. You maintain full control over which sensors are
-                  active and when the application is monitoring for distress signals.
-                </p>
-                <p>
-                  Within the application settings, users can granularly toggle permissions for location tracking,
-                  microphone access, and motion sensors. Disabling these permissions may limit ARIA's ability to
-                  automatically detect emergencies, placing the reliance back on manual SOS triggers.
-                </p>
-              </div>
-            </div>
-            <div className="lg:col-span-4 flex items-center justify-center lg:justify-end">
-              <div className="flex flex-wrap gap-6 sm:gap-8 p-6 sm:p-10 rounded-xl bg-surface-container-low border border-surface-container-highest shadow-sm w-full justify-center" aria-label="Sensor permissions: microphone, location, vibration, notifications">
-                {['mic', 'location_on', 'vibration', 'notifications_active'].map((icon) => (
-                  <span key={icon} className="material-symbols-outlined text-primary text-3xl sm:text-4xl" aria-hidden="true">{icon}</span>
-                ))}
-              </div>
-            </div>
-          </section>
-
-          {/* Disclaimer */}
-          <section className="w-full bg-primary-container text-[#F8F5F2] rounded-xl p-8 md:p-12 shadow-2xl relative overflow-hidden" aria-labelledby="disclaimer">
-            <div className="relative z-10 max-w-3xl">
-              <div className="flex items-center gap-3 mb-6">
-                <span className="material-symbols-outlined filled text-primary" aria-hidden="true">warning</span>
-                <h2 id="disclaimer" className="font-headline-lg text-headline-lg md:text-headline-lg font-bold">
-                  ARIA Does Not Replace Emergency Services
-                </h2>
-              </div>
-              <p className="font-body-lg text-body-lg text-[#F8F5F2]/90 leading-relaxed font-light">
-                ARIA is an assistance layer, not a replacement for emergency responders. ARIA cannot guarantee
-                that every emergency will be detected or that an emergency response will always be successful.
-                Users should continue to rely on official emergency services and established safety procedures
-                whenever necessary.
+            <div className="border-l-[4px] border-[#ffb2b8] bg-[#5C1A24]/10 rounded-r-lg py-4 px-5 w-full">
+              <p className="font-['Glacial_Indifference','DM_Sans','Poppins',system-ui,sans-serif] text-[18px] leading-[1.6] text-[#D8D3D0] max-w-[75ch]">
+                We aim to follow a data-minimization approach—collecting and retaining only information necessary for the intended functionality.
               </p>
             </div>
           </section>
+
+          {/* How We Handle Data */}
+          <section className="py-8 md:py-12 border-b border-outline-variant/30" aria-labelledby="how-we-handle-data">
+            <h2 id="how-we-handle-data" className="font-['Poppins',sans-serif] font-semibold text-[32px] md:text-[36px] text-[#F2EDE9] mb-3 tracking-normal">
+              How We Handle Data
+            </h2>
+            <p className="font-['Glacial_Indifference','DM_Sans','Poppins',system-ui,sans-serif] text-[18px] text-[#D8D3D0] mb-6 max-w-[70ch]">
+              ARIA is being designed with privacy-first principles, including:
+            </p>
+            <div className="w-full mb-6">
+              {[
+                'Secure communication between the application and backend.',
+                'Restricted access to sensitive information.',
+                'Minimal retention of raw audio and precise location data.',
+                'Appropriate authentication and authorization controls.',
+                'Use of anonymized or aggregated data where appropriate for research and system improvement.',
+              ].map((item, index, array) => (
+                <div key={index}>
+                  <div className="flex items-start gap-3 py-4">
+                    <div
+                      className="w-6 h-6 min-w-[24px] min-h-[24px] rounded-full bg-[#5C1A24] text-[#F2EDE9] flex items-center justify-center flex-shrink-0 mt-0.5"
+                      aria-hidden="true"
+                    >
+                      <span className="material-symbols-outlined text-[16px] leading-none">
+                        check
+                      </span>
+                    </div>
+                    <span className="font-['Glacial_Indifference','DM_Sans','Poppins',system-ui,sans-serif] text-[18px] leading-[1.6] text-[#D8D3D0]">
+                      {item}
+                    </span>
+                  </div>
+                  {index < array.length - 1 && <hr className="border-t border-outline-variant/30" />}
+                </div>
+              ))}
+            </div>
+            <p className="font-['Glacial_Indifference','DM_Sans','Poppins',system-ui,sans-serif] text-[18px] leading-[1.6] text-[#D8D3D0] w-full">
+              Where third-party services are required for infrastructure, AI processing, notifications, or other functionality, only the information necessary for that service will be shared.
+            </p>
+          </section>
+
+          {/* User Control */}
+          <section className="py-8 md:py-12 border-b border-outline-variant/30" aria-labelledby="user-control">
+            <h2 id="user-control" className="font-['Poppins',sans-serif] font-semibold text-[32px] md:text-[36px] text-[#F2EDE9] mb-3 tracking-normal">
+              User Control
+            </h2>
+            <div className="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-8">
+              <div className="space-y-4 lg:flex-1 lg:max-w-[60%]">
+                <p className="font-['Glacial_Indifference','DM_Sans','Poppins',system-ui,sans-serif] text-[18px] leading-[1.6] text-[#D8D3D0] max-w-[70ch]">
+                  ARIA’s functionality may require permissions such as microphone, location, motion sensors, and notifications. Users remain in control of these permissions through their device settings.
+                </p>
+                <p className="font-['Glacial_Indifference','DM_Sans','Poppins',system-ui,sans-serif] text-[18px] leading-[1.6] text-[#D8D3D0] max-w-[70ch]">
+                  ARIA will not treat permission to use one feature as permission to collect unrelated information.
+                </p>
+              </div>
+              <div className="w-full lg:w-[360px] lg:flex-shrink-0">
+                <div className="w-full bg-surface-container border border-outline-variant/30 rounded-xl overflow-hidden">
+                  <div className="divide-y divide-outline-variant/30">
+                    {[
+                      { icon: 'mic', label: 'Microphone' },
+                      { icon: 'location_on', label: 'Location' },
+                      { icon: 'sensors', label: 'Motion Sensors' },
+                      { icon: 'notifications_active', label: 'Notifications' },
+                    ].map((item) => (
+                      <div key={item.label} className="flex items-center justify-between px-4 py-3">
+                        <div className="flex items-center gap-3">
+                          <div className="w-8 h-8 rounded-lg bg-[#5C1A24]/30 border border-[#5C1A24]/50 flex items-center justify-center">
+                            <span className="material-symbols-outlined text-[#ffb2b8] text-[18px]">{item.icon}</span>
+                          </div>
+                          <span className="font-['Poppins',sans-serif] font-medium text-[15px] text-[#F2EDE9]">{item.label}</span>
+                        </div>
+                        <div className="w-10 h-6 bg-primary rounded-full relative" aria-hidden="true">
+                          <div className="absolute right-0.5 top-0.5 w-5 h-5 bg-[#F2EDE9] rounded-full"></div>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                  <div className="px-4 py-2 bg-surface-container-high text-center">
+                    <p className="text-[12px] text-[#D8D3D0] font-['Glacial_Indifference','DM_Sans','Poppins',system-ui,sans-serif]">Illustration of device permission settings.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {/* Responsible AI */}
+          <section className="py-8 md:py-12 border-b border-outline-variant/30" aria-labelledby="responsible-ai">
+            <h2 id="responsible-ai" className="font-['Poppins',sans-serif] font-semibold text-[32px] md:text-[36px] text-[#F2EDE9] mb-3 tracking-normal">
+              Responsible AI
+            </h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
+              <p className="font-['Glacial_Indifference','DM_Sans','Poppins',system-ui,sans-serif] text-[18px] leading-[1.6] text-[#D8D3D0]">
+                ARIA’s AI-assisted detection is not infallible. False positives and false negatives are possible.
+              </p>
+              <p className="font-['Glacial_Indifference','DM_Sans','Poppins',system-ui,sans-serif] text-[18px] leading-[1.6] text-[#D8D3D0]">
+                To improve reliability, ARIA combines multiple signals—including voice, movement, and contextual information—rather than relying on a single indicator wherever possible. Our models and thresholds will be continuously tested and validated as the product develops.
+              </p>
+            </div>
+          </section>
+
+          {/* Known Limitations */}
+          <section className="py-8 md:py-12 border-b border-outline-variant/30" aria-labelledby="known-limitations">
+            <h2 id="known-limitations" className="font-['Poppins',sans-serif] font-semibold text-[32px] md:text-[36px] text-[#F2EDE9] mb-3 tracking-normal">
+              Known Limitations
+            </h2>
+            <p className="font-['Glacial_Indifference','DM_Sans','Poppins',system-ui,sans-serif] text-[18px] text-[#D8D3D0] mb-6 max-w-[70ch]">
+              ARIA’s ability to detect and respond to an emergency can be affected by:
+            </p>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-3 w-full">
+              {[
+                'Poor network connectivity',
+                'Low battery or powered-off devices',
+                'Sensor or GPS limitations',
+                'Device/OS restrictions',
+                'Disabled permissions',
+                'Incorrect AI predictions',
+              ].map((item) => (
+                <div key={item} className="flex items-start gap-2">
+                  <span className="text-[#6B6B6B] text-[18px] leading-[1.6] mt-0.5" aria-hidden="true">—</span>
+                  <span className="font-['Glacial_Indifference','DM_Sans','Poppins',system-ui,sans-serif] text-[18px] leading-[1.6] text-[#D8D3D0] whitespace-nowrap lg:whitespace-nowrap">
+                    {item}
+                  </span>
+                </div>
+              ))}
+            </div>
+          </section>
+
+          {/* ARIA Does Not Replace Emergency Services */}
+          <section className="py-8 md:py-12" aria-labelledby="disclaimer">
+            <div className="w-full bg-[#49131C] rounded-xl p-8 md:p-10 relative overflow-hidden border-l-[4px] border-[#ffb2b8]/70">
+              <div className="flex items-start gap-4 mb-5">
+                <div className="w-10 h-10 rounded-full bg-[#5C1A24] flex items-center justify-center flex-shrink-0">
+                  <span className="material-symbols-outlined text-[#ffb2b8] text-[22px]" aria-hidden="true">warning</span>
+                </div>
+                <h2 id="disclaimer" className="font-['Poppins',sans-serif] font-semibold text-[24px] md:text-[28px] text-[#F2EDE9] leading-[1.3]">
+                  ARIA Does Not Replace Emergency Services
+                </h2>
+              </div>
+              <div className="space-y-4 pl-0 md:pl-14">
+                <p className="font-['Glacial_Indifference','DM_Sans','Poppins',system-ui,sans-serif] text-[18px] leading-[1.6] text-[#D8D3D0] max-w-[75ch]">
+                  ARIA is an assistance layer, not a replacement for emergency responders.
+                </p>
+                <p className="font-['Glacial_Indifference','DM_Sans','Poppins',system-ui,sans-serif] text-[18px] leading-[1.6] text-[#D8D3D0] max-w-[75ch]">
+                  ARIA cannot guarantee that every emergency will be detected or that an emergency response will always be successful. Users should continue to rely on official emergency services and established safety procedures whenever necessary.
+                </p>
+              </div>
+            </div>
+          </section>
         </div>
 
-        {/* Principle Statement */}
-        <section className="w-full bg-[#F8F5F2] text-surface py-16 md:py-24 px-container-margin-mobile md:px-container-margin-desktop text-center border-t border-outline/20">
-          <div className="max-w-4xl mx-auto">
-            <h2 className="font-display-hero text-headline-lg md:text-display-hero font-bold text-surface-dim mb-8 leading-tight tracking-tight">
+        {/* Closing principle band */}
+        <section className="w-full bg-cream text-surface py-14">
+          <div className="max-w-[1200px] mx-auto px-6 md:px-10 text-center">
+            <h2 className="font-['Poppins',sans-serif] text-[28px] md:text-[36px] lg:text-[40px] font-semibold text-[#0C0A0B] mb-0 leading-[1.15]" style={{ textWrap: 'balance' }}>
               Our principle:{' '}
-              <span className="text-primary-container">Collect less.</span>{' '}
-              <span className="text-primary-container">Protect better.</span>{' '}
+              <span className="text-burgundy">Collect less.</span>{' '}
+              <span className="text-burgundy">Protect better.</span>{' '}
               Give users control.
             </h2>
-            <Link
-              className="inline-flex items-center gap-2 font-label-caps text-label-caps text-surface-variant hover:text-primary-container transition-colors duration-300 uppercase tracking-widest border-b border-surface-variant pb-1 hover:border-primary-container focus:outline-none focus:ring-2 focus:ring-primary rounded"
-              to="/how-it-works"
-            >
-              Read our full Technical Documentation
-              <span className="material-symbols-outlined text-sm" aria-hidden="true">arrow_forward</span>
-            </Link>
           </div>
         </section>
       </main>
 
-      {/* Fix #13: Shared Footer */}
       <Footer />
     </div>
   );

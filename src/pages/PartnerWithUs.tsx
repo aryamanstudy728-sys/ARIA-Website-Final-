@@ -18,10 +18,10 @@ export const PartnerWithUs: React.FC = () => {
 
       <main className="flex-grow">
         {/* Hero Section */}
-        <section className="py-16 md:py-16 md:py-24 px-container-margin-mobile md:px-container-margin-desktop max-w-[1280px] mx-auto text-center relative overflow-hidden">
+        <section className="py-16 md:py-24 px-container-margin-mobile md:px-container-margin-desktop max-w-[1280px] mx-auto text-center relative overflow-hidden">
           <div className="absolute inset-0 bg-gradient-to-b from-surface-container-low to-background -z-10 opacity-50 pointer-events-none" aria-hidden="true" />
           <div className="inline-block px-4 py-1 rounded-full bg-surface-container border border-surface-container-high mb-6">
-            <span className="font-label-caps text-label-caps text-primary tracking-widest uppercase">PARTNER WITH US</span>
+            <span className="font-label-caps text-label-caps text-secondary tracking-widest uppercase">PARTNER WITH US</span>
           </div>
           <h1 className="font-display-hero text-display-hero md:text-[56px] text-on-background mb-6 md:mb-8 leading-tight">
             Let's Build Safer Response,<br className="hidden md:block" /> Together
@@ -39,7 +39,7 @@ export const PartnerWithUs: React.FC = () => {
           <h2 className="text-headline-lg font-headline-lg text-center text-on-background mb-10 md:mb-16">
             Who We're Looking to Connect With
           </h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
             {[
               { icon: 'flight_takeoff', title: 'Pilot Partners', desc: 'Organizations willing to test early iterations in controlled environments. Help us refine practical application before broader rollout.' },
               { icon: 'account_balance', title: 'Institutions', desc: 'Academic, safety, or tech institutions interested in collaborative research or aligning frameworks with early response standards.' },
@@ -49,8 +49,8 @@ export const PartnerWithUs: React.FC = () => {
             ].map((card, idx, arr) => (
               <div
                 key={card.title}
-                className={`bg-surface-container-low p-stack-md rounded-xl border border-surface-container-high hover:border-outline-variant transition-colors duration-300 group ${
-                  idx === arr.length - 1 && arr.length % 3 !== 0 ? 'lg:col-span-1 md:col-span-2' : ''
+                className={`bg-surface-container-low p-6 md:p-8 rounded-xl border border-surface-container-high hover:border-outline-variant transition-colors duration-300 group flex flex-col justify-start h-full shadow-sm ${
+                  idx === arr.length - 1 && arr.length % 3 !== 0 ? 'md:col-span-2 lg:col-span-1' : ''
                 }`}
               >
                 <span
@@ -61,7 +61,7 @@ export const PartnerWithUs: React.FC = () => {
                   {card.icon}
                 </span>
                 <h3 className="text-headline-md font-headline-md text-on-background mb-2">{card.title}</h3>
-                <p className="text-body-md font-body-md text-on-surface-variant font-glacial">{card.desc}</p>
+                <p className="text-body-md font-body-md text-on-surface-variant font-glacial leading-relaxed">{card.desc}</p>
               </div>
             ))}
           </div>
@@ -77,7 +77,7 @@ export const PartnerWithUs: React.FC = () => {
             <div className="flex flex-col md:flex-row gap-6 md:gap-8 justify-center items-stretch max-w-4xl mx-auto">
               {/* Phone */}
               <a
-                className="flex-1 bg-surface-container hover:bg-surface-container-high p-6 md:p-8 rounded-xl border border-outline-variant hover:border-primary transition-all duration-300 group flex flex-col items-center justify-center min-h-[170px] sm:min-h-[200px] focus:outline-none focus:ring-2 focus:ring-primary"
+                className="flex-1 bg-surface-container hover:bg-surface-container-high p-8 md:p-10 rounded-2xl border border-outline-variant hover:border-primary transition-all duration-300 group flex flex-col items-center justify-center min-h-[200px] sm:min-h-[220px] focus:outline-none focus:ring-2 focus:ring-primary cursor-pointer shadow-md"
                 href="tel:+918765794481"
                 aria-label="Call ARIA at +91 87657 94481"
               >
@@ -88,11 +88,11 @@ export const PartnerWithUs: React.FC = () => {
                 >
                   call
                 </span>
-                <span className="text-headline-md font-headline-md text-on-background">+91 87657 94481</span>
+                <span className="text-xl sm:text-2xl md:text-3xl font-headline-md text-on-background tracking-wide">+91 87657 94481</span>
               </a>
               {/* Email */}
               <a
-                className="flex-1 bg-surface-container hover:bg-surface-container-high p-6 md:p-8 rounded-xl border border-outline-variant hover:border-primary transition-all duration-300 group flex flex-col items-center justify-center min-h-[170px] sm:min-h-[200px] focus:outline-none focus:ring-2 focus:ring-primary"
+                className="flex-1 bg-surface-container hover:bg-surface-container-high p-8 md:p-10 rounded-2xl border border-outline-variant hover:border-primary transition-all duration-300 group flex flex-col items-center justify-center min-h-[200px] sm:min-h-[220px] focus:outline-none focus:ring-2 focus:ring-primary cursor-pointer shadow-md"
                 href="mailto:aria.safetytech@gmail.com"
                 aria-label="Email ARIA at aria.safetytech@gmail.com"
               >
@@ -103,12 +103,12 @@ export const PartnerWithUs: React.FC = () => {
                 >
                   mail
                 </span>
-                <span className="font-headline-md text-headline-md text-on-background text-center break-all sm:break-normal">
+                <span className="text-lg sm:text-xl md:text-2xl font-headline-md text-on-background text-center break-words [overflow-wrap:anywhere]">
                   aria.safetytech@gmail.com
                 </span>
               </a>
             </div>
-            <p className="text-label-sm font-label-sm text-outline mt-8 font-glacial max-w-2xl mx-auto">
+            <p className="text-label-sm font-label-sm text-on-surface-variant mt-8 font-glacial max-w-2xl mx-auto">
               Best reached via email for partnership and pilot inquiries; call for anything urgent or time-sensitive.
             </p>
           </div>
