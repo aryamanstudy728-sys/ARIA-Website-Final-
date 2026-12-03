@@ -1,0 +1,36 @@
+warning: in the working copy of 'index.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/AriaWorkflowAnimation.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/Footer.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/MobileNavDrawer.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/Navbar.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/components/SocialLinks.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/index.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/AboutUs.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/Home.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/HowItWorks.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/NotFound.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/PartnerWithUs.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/PrivacyAndSafety.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/TermsOfService.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/pages/TrustAndRecognition.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tailwind.config.js', LF will be replaced by CRLF the next time Git touches it
+ index.html                               |    4 [32m+[m[31m-[m
+ src/components/AchievementsSection.tsx   |    4 [32m+[m[31m-[m
+ src/components/AriaWorkflowAnimation.tsx | 1502 [32m++++++++++++++++++++++++[m[31m------[m
+ src/components/BeltCarousel.tsx          |   36 [32m+[m[31m-[m
+ src/components/Footer.tsx                |  134 [32m++[m[31m-[m
+ src/components/ImageLightbox.tsx         |   27 [32m+[m[31m-[m
+ src/components/MobileNavDrawer.tsx       |   48 [32m+[m[31m-[m
+ src/components/Navbar.tsx                |   26 [32m+[m[31m-[m
+ src/components/SocialLinks.tsx           |    9 [32m+[m[31m-[m
+ src/index.css                            |   31 [32m+[m[31m-[m
+ src/pages/AboutUs.tsx                    |   30 [32m+[m[31m-[m
+ src/pages/Home.tsx                       |  125 [32m+[m[31m--[m
+ src/pages/HowItWorks.tsx                 |  460 [32m+++++++[m[31m--[m
+ src/pages/NotFound.tsx                   |    8 [32m+[m[31m-[m
+ src/pages/PartnerWithUs.tsx              |  118 [32m+[m[31m--[m
+ src/pages/PrivacyAndSafety.tsx           |  218 [32m+++[m[31m--[m
+ src/pages/TermsOfService.tsx             |   14 [32m+[m[31m-[m
+ src/pages/TrustAndRecognition.tsx        |   63 [32m+[m[31m-[m
+ tailwind.config.js                       |    3 [32m+[m
+ 19 files changed, 2108 insertions(+), 752 deletions(-)

@@ -18,12 +18,12 @@ export const PartnerWithUs: React.FC = () => {
 
       <main className="flex-grow">
         {/* Hero Section */}
-        <section className="py-16 md:py-24 px-container-margin-mobile md:px-container-margin-desktop max-w-[1280px] mx-auto text-center relative overflow-hidden">
+        <section className="py-12 lg:py-24 px-5 sm:px-6 lg:px-10 max-w-[1280px] mx-auto text-center relative overflow-hidden">
           <div className="absolute inset-0 bg-gradient-to-b from-surface-container-low to-background -z-10 opacity-50 pointer-events-none" aria-hidden="true" />
           <div className="inline-block px-4 py-1 rounded-full bg-surface-container border border-surface-container-high mb-6">
             <span className="font-label-caps text-label-caps text-secondary tracking-widest uppercase">PARTNER WITH US</span>
           </div>
-          <h1 className="font-display-hero text-display-hero md:text-[56px] text-on-background mb-6 md:mb-8 leading-tight">
+          <h1 className="font-display-hero text-[clamp(2rem,8.5vw,3rem)] lg:text-[56px] text-on-background mb-6 md:mb-8 leading-tight">
             Let's Build Safer Response,<br className="hidden md:block" /> Together
           </h1>
           <p className="text-body-lg font-body-lg text-on-surface-variant max-w-[650px] mx-auto leading-relaxed font-glacial">
@@ -35,102 +35,86 @@ export const PartnerWithUs: React.FC = () => {
         </section>
 
         {/* Partnership Grid */}
-        <section className="py-stack-lg px-container-margin-mobile md:px-container-margin-desktop max-w-[1280px] mx-auto">
-          <h2 className="text-headline-lg font-headline-lg text-center text-on-background mb-10 md:mb-16">
+        <section className="pt-[64px] pb-[80px] px-5 sm:px-6 lg:px-10 max-w-[1200px] mx-auto">
+          <h2 className="font-['Poppins',sans-serif] font-semibold leading-[1.2] text-center text-[#F2EDE9] text-balance mb-[40px]" style={{ fontSize: 'clamp(1.75rem, 3vw, 2.25rem)' }}>
             Who We're Looking to Connect With
           </h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+          <div className="flex flex-wrap justify-center gap-6 items-stretch">
             {[
-              { icon: 'flight_takeoff', title: 'Pilot Partners', desc: 'Organizations willing to test early iterations in controlled environments. Help us refine practical application before broader rollout.' },
-              { icon: 'account_balance', title: 'Institutions', desc: 'Academic, safety, or tech institutions interested in collaborative research or aligning frameworks with early response standards.' },
-              { icon: 'psychology', title: 'Mentors', desc: 'Experienced professionals in AI safety, emergency response, or product scaling willing to offer strategic guidance.' },
-              { icon: 'handshake', title: 'Contributors', desc: 'Developers, designers, or safety advocates who want to contribute their skills to an open or semi-open initiative.' },
-              { icon: 'visibility', title: 'Early Users', desc: 'Individuals eager to provide feedback on usability, tone, and practical utility in high-stress simulation contexts.' },
-            ].map((card, idx, arr) => (
+              { icon: 'flight_takeoff', title: 'Pilot Partners', desc: 'Organizations, campuses, or communities interested in piloting ARIA in a real-world setting and helping validate it further.' },
+              { icon: 'account_balance', title: 'Institutions', desc: 'Universities, incubators, and safety-focused organizations open to supporting ARIA\'s development and testing.' },
+              { icon: 'psychology', title: 'Mentors', desc: 'Experienced builders, founders, or domain experts who can guide ARIA through its next stage of growth.' },
+              { icon: 'handshake', title: 'Contributors', desc: 'Engineers, designers, researchers, or students who want to contribute technically or otherwise to ARIA\'s development.' },
+              { icon: 'visibility', title: 'Early Users', desc: 'People who want to be part of ARIA\'s early testing and share honest feedback as the product develops.' },
+            ].map((card) => (
               <div
                 key={card.title}
-                className={`bg-surface-container-low p-6 md:p-8 rounded-xl border border-surface-container-high hover:border-outline-variant transition-colors duration-300 group flex flex-col justify-start h-full shadow-sm ${
-                  idx === arr.length - 1 && arr.length % 3 !== 0 ? 'md:col-span-2 lg:col-span-1' : ''
-                }`}
+                className="w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] min-w-0 h-full p-[28px] bg-[#161213] border border-[#3A2A2D] rounded-[16px] flex flex-col transition-transform duration-300 hover:-translate-y-4 hover:border-[#FFB4B4]/40 hover:shadow-[0_12px_28px_rgba(92,26,36,0.35)] focus-visible:-translate-y-4 focus-visible:border-[#FFB4B4]/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5C1A24]/40 focus-visible:ring-offset-2 focus-visible:ring-offset-[#161213]"
               >
-                <span
-                  className="material-symbols-outlined text-primary text-4xl mb-4 group-hover:scale-110 transition-transform"
-                  style={{ fontVariationSettings: '"wght" 200' }}
-                  aria-hidden="true"
-                >
-                  {card.icon}
-                </span>
-                <h3 className="text-headline-md font-headline-md text-on-background mb-2">{card.title}</h3>
-                <p className="text-body-md font-body-md text-on-surface-variant font-glacial leading-relaxed">{card.desc}</p>
+                <div className="h-[52px] w-[52px] shrink-0 rounded-[12px] bg-[#5C1A24]/25 flex items-center justify-center mb-[16px]">
+                  <span className="material-symbols-outlined text-[#FFB4B4] text-[26px] leading-none" aria-hidden="true">{card.icon}</span>
+                </div>
+                <h3 className="font-['Poppins',sans-serif] font-semibold text-[21px] tracking-normal text-[#F2EDE9] mb-[8px] leading-snug">{card.title}</h3>
+                <p className="font-glacial text-[17px] text-[#D8D3D0] leading-[1.6] text-pretty mb-0">{card.desc}</p>
               </div>
             ))}
           </div>
         </section>
 
-        {/* Contact Section */}
-        <section className="bg-surface-container-low border-y border-surface-container mt-16" id="contact">
-          <div className="py-16 md:py-24 px-container-margin-mobile md:px-container-margin-desktop max-w-[1280px] mx-auto text-center">
-            <h2 className="text-display-hero font-display-hero text-on-background mb-4">Get in Touch</h2>
-            <p className="text-body-lg font-body-lg text-on-surface-variant font-glacial mb-8 md:mb-12">
+        {/* Contact */}
+        <section className="bg-[#0C0A0B] text-[#F2EDE9] pt-[48px] pb-[48px] sm:pt-[72px] sm:pb-[72px] px-5 sm:px-6 lg:px-10 text-center w-full" id="contact">
+          <div className="max-w-[1200px] mx-auto">
+            <h2 className="font-['Poppins',sans-serif] font-bold leading-[1.2] text-center text-[#F2EDE9] mb-[40px]" style={{ fontSize: 'clamp(2rem, 4vw, 2.75rem)' }}>
+              Get in Touch
+            </h2>
+            <p className="font-glacial text-[18px] text-[#D8D3D0] leading-[1.6] max-w-[640px] mx-auto text-balance mb-[40px]">
               Reach out directly — we respond personally to every message.
             </p>
-            <div className="flex flex-col md:flex-row gap-6 md:gap-8 justify-center items-stretch max-w-4xl mx-auto">
-              {/* Phone */}
+            <div className="grid grid-cols-1 min-[640px]:grid-cols-2 gap-[24px] max-w-[820px] mx-auto items-stretch">
               <a
-                className="flex-1 bg-surface-container hover:bg-surface-container-high p-8 md:p-10 rounded-2xl border border-outline-variant hover:border-primary transition-all duration-300 group flex flex-col items-center justify-center min-h-[200px] sm:min-h-[220px] focus:outline-none focus:ring-2 focus:ring-primary cursor-pointer shadow-md"
                 href="tel:+918765794481"
+                className="flex flex-col items-center gap-3 p-8 bg-[#161213] border border-[#3A2A2D] rounded-[16px] min-h-[56px] transition-[transform,border-color,box-shadow] duration-300 hover:border-[#FFB4B4]/40 hover:-translate-y-4 hover:shadow-[0_12px_28px_rgba(92,26,36,0.35)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4] focus-visible:ring-offset-3 focus-visible:ring-offset-[#0C0A0B]"
                 aria-label="Call ARIA at +91 87657 94481"
               >
-                <span
-                  className="material-symbols-outlined text-primary text-5xl mb-4 group-hover:scale-110 transition-transform"
-                  style={{ fontVariationSettings: '"wght" 300' }}
-                  aria-hidden="true"
-                >
-                  call
-                </span>
-                <span className="text-xl sm:text-2xl md:text-3xl font-headline-md text-on-background tracking-wide">+91 87657 94481</span>
+                <div className="h-[48px] w-[48px] rounded-[12px] bg-[#5C1A24]/25 flex items-center justify-center">
+                  <span className="material-symbols-outlined text-[#FFB4B4] text-[24px] leading-none" aria-hidden="true">call</span>
+                </div>
+                <span className="font-['Poppins',sans-serif] font-semibold text-[12px] text-[#FFB4B4]/80 uppercase tracking-[0.12em] leading-none">Phone</span>
+                <span className="mb-[32px] font-['Poppins',sans-serif] font-medium min-[640px]:whitespace-nowrap text-[#F2EDE9]" style={{ fontSize: 'clamp(1.25rem, 2.2vw, 1.5rem)' }}>+91 87657 94481</span>
               </a>
-              {/* Email */}
               <a
-                className="flex-1 bg-surface-container hover:bg-surface-container-high p-8 md:p-10 rounded-2xl border border-outline-variant hover:border-primary transition-all duration-300 group flex flex-col items-center justify-center min-h-[200px] sm:min-h-[220px] focus:outline-none focus:ring-2 focus:ring-primary cursor-pointer shadow-md"
                 href="mailto:aria.safetytech@gmail.com"
+                className="flex flex-col items-center gap-3 p-8 bg-[#161213] border border-[#3A2A2D] rounded-[16px] min-h-[56px] transition-[transform,border-color,box-shadow] duration-300 hover:border-[#FFB4B4]/40 hover:-translate-y-4 hover:shadow-[0_12px_28px_rgba(92,26,36,0.35)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4] focus-visible:ring-offset-3 focus-visible:ring-offset-[#0C0A0B]"
                 aria-label="Email ARIA at aria.safetytech@gmail.com"
               >
-                <span
-                  className="material-symbols-outlined text-primary text-5xl mb-4 group-hover:scale-110 transition-transform"
-                  style={{ fontVariationSettings: '"wght" 300' }}
-                  aria-hidden="true"
-                >
-                  mail
-                </span>
-                <span className="text-lg sm:text-xl md:text-2xl font-headline-md text-on-background text-center break-words [overflow-wrap:anywhere]">
-                  aria.safetytech@gmail.com
-                </span>
+                <div className="h-[48px] w-[48px] rounded-[12px] bg-[#5C1A24]/25 flex items-center justify-center">
+                  <span className="material-symbols-outlined text-[#FFB4B4] text-[24px] leading-none" aria-hidden="true">mail</span>
+                </div>
+                <span className="font-['Poppins',sans-serif] font-semibold text-[12px] text-[#FFB4B4]/80 uppercase tracking-[0.12em] leading-none">Email</span>
+                <span className="mb-[32px] font-['Poppins',sans-serif] font-medium min-[640px]:whitespace-nowrap text-[#F2EDE9]" style={{ fontSize: 'clamp(1.25rem, 2.2vw, 1.5rem)' }}>aria.safetytech@gmail.com</span>
               </a>
             </div>
-            <p className="text-label-sm font-label-sm text-on-surface-variant mt-8 font-glacial max-w-2xl mx-auto">
+            <p className="font-glacial text-[16px] text-[#D8D3D0] leading-[1.6] max-w-[640px] mx-auto text-center text-balance mt-[24px] mb-[40px]">
               Best reached via email for partnership and pilot inquiries; call for anything urgent or time-sensitive.
+            </p>
+            <div className="w-[640px] h-[1px] mx-auto bg-[#3A2A2D] mt-[40px] mb-[40px]"></div>
+            <h3 className="font-['Poppins',sans-serif] font-semibold text-[24px] text-[#F2EDE9] mb-[8px]">
+              Reaching Out?
+            </h3>
+            <p className="font-glacial text-[17px] text-[#D8D3D0] leading-[1.6] max-w-[640px] mx-auto text-balance mb-0">
+              Let us know a bit about who you are and how you're hoping to be involved — pilot partnership,
+              mentorship, contribution, or something else. It helps us respond with the right next step.
             </p>
           </div>
         </section>
 
-        {/* Reach Out Info */}
-        <section className="py-12 md:py-16 px-container-margin-mobile md:px-container-margin-desktop max-w-[800px] mx-auto text-center">
-          <h3 className="text-headline-lg font-headline-lg text-on-background mb-4">Reaching Out?</h3>
-          <p className="text-body-md font-body-md text-on-surface-variant font-glacial leading-relaxed">
-            Let us know a bit about who you are and how you're hoping to be involved — pilot partnership,
-            mentorship, contribution, or something else. It helps us respond with the right next step.
-          </p>
-        </section>
-
         {/* Closing Statement */}
-        <section className="py-16 md:py-24 px-container-margin-mobile md:px-container-margin-desktop bg-surface-container-highest border-t border-surface-container-low text-center">
-          <div className="max-w-3xl mx-auto">
-            <p className="text-headline-lg font-headline-lg text-on-background leading-relaxed">
-              Safety technology gets stronger with the{' '}
-              <span className="text-primary font-bold">right people around it.</span>{' '}
-              We'd like you to be one of them.
+        <section className="bg-[#F2EDE9] text-[#0C0A0B] pt-[48px] pb-[48px] sm:pt-[72px] sm:pb-[72px] px-5 sm:px-6 lg:px-10 text-center w-full">
+          <div className="max-w-[1000px] mx-auto">
+            <p className="font-['Poppins',sans-serif] font-bold leading-[1.2] tracking-[-0.02em] text-balance mb-[24px]" style={{ fontSize: 'clamp(1.75rem, 3.4vw, 2.75rem)', color: '#0C0A0B' }}>
+              Safety technology gets stronger with the <span className="text-[#5C1A24] font-[inherit]">right people around it.</span> We'd like you to be one of them.
             </p>
+            <div className="w-[48px] h-[3px] mx-auto rounded-full bg-[#5C1A24]" aria-hidden="true"></div>
           </div>
         </section>
       </main>

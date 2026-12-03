@@ -102,9 +102,23 @@ export function BeltCarousel<T>({
   const [isRebasing, setIsRebasing] = useState(false);
   // Keyboard focus inside the belt holds the cards in place
   const [focusPaused, setFocusPaused] = useState(false);
+  // Pause off-screen via IntersectionObserver to save CPU/battery
+  const [inView, setInView] = useState(true);
+  const touchStartRef = useRef<{ x: number; y: number } | null>(null);
 
   const viewportRef = useRef<HTMLDivElement>(null);
   const trackRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const el = viewportRef.current;
+    if (!el) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => setInView(entry.isIntersecting),
+      { threshold: 0.05 },
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
 
   const isPlaying = playing ?? !reducedMotion;
   const { viewport, period, step } = metrics;
@@ -249,9 +263,27 @@ export function BeltCarousel<T>({
 
   if (count === 0) return null;
 
-  const paused = !isPlaying || focusPaused;
+  const paused = !isPlaying || focusPaused || !inView;
   const previousLabel = `Previous ${itemLabel}`;
   const nextLabel = `Next ${itemLabel}`;
+
+  const handleTouchStart = (event: React.TouchEvent<HTMLDivElement>) => {
+    const touch = event.touches[0];
+    if (!touch) return;
+    touchStartRef.current = { x: touch.clientX, y: touch.clientY };
+  };
+
+  const handleTouchEnd = (event: React.TouchEvent<HTMLDivElement>) => {
+    const start = touchStartRef.current;
+    touchStartRef.current = null;
+    const touch = event.changedTouches[0];
+    if (!start || !touch) return;
+    const dx = touch.clientX - start.x;
+    const dy = touch.clientY - start.y;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
+      nudge(dx < 0 ? 1 : -1);
+    }
+  };
 
   return (
     <div className={`belt-shell ${className}`} onFocusCapture={handleFocusIn} onBlurCapture={handleFocusOut}>
@@ -303,6 +335,8 @@ export function BeltCarousel<T>({
         aria-label={label}
         tabIndex={0}
         onKeyDown={handleKeyDown}
+        onTouchStart={handleTouchStart}
+        onTouchEnd={handleTouchEnd}
       >
         <div
           className="belt-shift"

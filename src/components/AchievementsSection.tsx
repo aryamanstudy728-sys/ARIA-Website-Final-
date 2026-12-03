@@ -54,6 +54,8 @@ const ProofFrame: React.FC<{
         <img
           src={image.src}
           alt={image.alt}
+          width={isCertificate ? 420 : 360}
+          height={260}
           loading="lazy"
           decoding="async"
           draggable={false}
@@ -70,7 +72,7 @@ export const AchievementsSection: React.FC = () => {
 
   return (
     <section
-      className="py-stack-lg px-container-margin-mobile md:px-container-margin-desktop"
+      className="py-12 lg:py-stack-lg px-5 sm:px-6 lg:px-10"
       aria-labelledby="achievements-heading"
     >
       <div className="mx-auto max-w-[1280px]">

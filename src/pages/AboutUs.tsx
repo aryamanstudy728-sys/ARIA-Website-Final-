@@ -38,16 +38,18 @@ export const AboutUs: React.FC = () => {
 
       <main className="flex-grow">
         {/* Page Header */}
-        <section className="custom-cream-bg text-surface-container-lowest py-14 md:py-20 px-container-margin-mobile md:px-container-margin-desktop">
-          <div className="max-w-4xl mx-auto space-y-stack-md text-center">
-            <h1 className="font-display-hero text-display-hero md:text-5xl text-4xl mb-6 text-[#0C0A0B]">
-              Building safety that doesn't wait for you to ask for help.
+        <section className="custom-cream-bg text-surface-container-lowest relative py-12 lg:py-20 px-5 sm:px-6 lg:px-10">
+          <div className="absolute inset-0 -z-10 pointer-events-none bg-[radial-gradient(circle,_rgba(92,26,36,0.06)_0%_,_transparent_70%)]" aria-hidden="true"></div>
+          <div className="max-w-4xl mx-auto space-y-stack-md text-center relative z-10">
+            <h1 className="font-display-hero font-bold text-[clamp(1.75rem,7.5vw,3rem)] lg:text-5xl mb-5 md:mb-7 leading-[1.15] text-[#0C0A0B] text-balance">
+              Building safety that doesn't wait for you to <span className="text-[#5C1A24] font-[inherit]">ask for help.</span>
             </h1>
-            <p className="font-glacial text-xl md:text-2xl text-[#2C292A] max-w-3xl mx-auto mb-4 leading-relaxed">
+            <div className="w-[48px] h-[3px] mx-auto my-5 rounded-full bg-[#5C1A24]" aria-hidden="true"></div>
+            <p className="font-glacial text-xl md:text-2xl text-[#2A2224] max-w-3xl mx-auto mb-5 leading-relaxed text-balance">
               ARIA exists to address a simple but important gap in personal safety: in a real emergency, a person
               may not always have the time, ability, or opportunity to manually press an SOS button.
             </p>
-            <p className="font-glacial text-lg md:text-xl text-[#2C292A] max-w-3xl mx-auto leading-relaxed">
+            <p className="font-glacial text-lg md:text-xl text-[#5A4A4D] max-w-3xl mx-auto leading-relaxed text-balance">
               We are building ARIA as an AI-powered personal safety platform that can identify potential emergency
               situations using signals such as voice, movement, and contextual information, and help initiate an
               appropriate response.
@@ -58,7 +60,7 @@ export const AboutUs: React.FC = () => {
         {/* Our Journey */}
         <section
           ref={timelineRef}
-          className="bg-[#0C0A0B] py-20 md:py-24 px-container-margin-mobile md:px-container-margin-desktop border-y border-surface-variant relative overflow-hidden"
+          className="bg-[#0C0A0B] py-12 lg:py-24 px-5 sm:px-6 lg:px-10 border-y border-surface-variant relative overflow-hidden"
           aria-labelledby="our-journey-heading"
         >
           {/* Ambient subtle highlight */}
@@ -71,13 +73,13 @@ export const AboutUs: React.FC = () => {
             {/* Section Heading above two columns */}
             <h2
               id="our-journey-heading"
-              className="font-['Poppins',sans-serif] text-headline-lg font-semibold text-primary mb-8 md:mb-10"
+              className="font-['Poppins',sans-serif] text-headline-lg font-semibold text-primary mb-8 md:mb-10 scroll-margin-[76px] sm:scroll-margin-16"
             >
               Our Journey
             </h2>
 
             {/* Two-Column Text, Equal Height */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-12 mb-16">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 mb-12 md:mb-16">
               {/* Left Column: First Paragraph */}
               <div className="flex items-start">
                 <p className="font-glacial text-[18px] leading-[1.65] text-[#D8D3D0] m-0">
@@ -132,7 +134,7 @@ export const AboutUs: React.FC = () => {
                   className="absolute bottom-[calc(100%+10px)] left-1/2 -translate-x-1/2"
                   style={{ minWidth: 'max-content' }}
                 >
-                  <div className="relative bg-[#49131C] text-[#ffb2b8] border border-[#ffb2b8]/60 px-2.5 py-0.5 rounded-full text-[11px] font-['Poppins',sans-serif] font-medium whitespace-nowrap shadow-md">
+                  <div className="relative bg-[#49131C] text-[#ffb2b8] border border-[#ffb2b8]/60 px-2.5 py-0.5 rounded-full text-[12px] font-['Poppins',sans-serif] font-medium whitespace-nowrap shadow-md">
                     <span>We are here</span>
                     {/* Small caret pointing down */}
                     <span
@@ -367,15 +369,15 @@ export const AboutUs: React.FC = () => {
         </section>
 
         {/* The Founders */}
-        <section className="custom-cream-bg text-surface-container-lowest py-16 md:py-24 px-container-margin-mobile md:px-container-margin-desktop">
+        <section className="custom-cream-bg text-surface-container-lowest py-12 lg:py-24 px-5 sm:px-6 lg:px-10">
           <div className="max-w-6xl mx-auto text-center">
             <h2 className="font-headline-lg text-headline-lg text-[#0C0A0B] mb-2">
               The Founders
             </h2>
-            <p className="font-glacial text-body-md text-[#2C292A] mb-10 md:mb-12">
+            <p className="font-glacial text-body-md text-[#2C292A] mb-8 md:mb-12">
               ARIA is being built by — select a founder to view their LinkedIn:
             </p>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8 md:gap-4 mb-10 md:mb-12">
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-8 md:gap-4 mb-8 md:mb-12">
               {founders.map((founder) => (
                 <a
                   key={founder.name}
@@ -384,7 +386,7 @@ export const AboutUs: React.FC = () => {
                   rel="noopener noreferrer"
                   aria-label={`${founder.name} on LinkedIn (opens in a new tab)`}
                   title={`${founder.name} on LinkedIn`}
-                  className="group flex flex-col items-center rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-4 focus-visible:ring-offset-surface-container transition-transform duration-300 hover:-translate-y-1 cursor-pointer"
+                  className="group min-w-0 min-h-[44px] p-2 flex flex-col items-center rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-4 focus-visible:ring-offset-surface-container transition-transform duration-300 hover:-translate-y-1 cursor-pointer"
                 >
                   <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-full overflow-hidden mb-3 sm:mb-4 shadow-md ring-2 ring-transparent group-hover:ring-burgundy transition-shadow duration-300">
                     <img

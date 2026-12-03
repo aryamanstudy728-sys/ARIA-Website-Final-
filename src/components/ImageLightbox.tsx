@@ -26,6 +26,7 @@ export const ImageLightbox: React.FC<ImageLightboxProps> = ({ images, index, onC
   const dialogRef = useRef<HTMLDivElement>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
   const returnFocusRef = useRef<HTMLElement | null>(null);
+  const touchStartRef = useRef<{ x: number; y: number } | null>(null);
   const onCloseRef = useRef(onClose);
   const onNavigateRef = useRef(onNavigate);
 
@@ -106,13 +107,33 @@ export const ImageLightbox: React.FC<ImageLightboxProps> = ({ images, index, onC
 
   const image = images[index];
 
+  const handleTouchStart = (event: React.TouchEvent<HTMLDivElement>) => {
+    const touch = event.touches[0];
+    if (!touch) return;
+    touchStartRef.current = { x: touch.clientX, y: touch.clientY };
+  };
+
+  const handleTouchEnd = (event: React.TouchEvent<HTMLDivElement>) => {
+    const start = touchStartRef.current;
+    touchStartRef.current = null;
+    const touch = event.changedTouches[0];
+    if (!start || !touch || images.length <= 1) return;
+    const dx = touch.clientX - start.x;
+    const dy = touch.clientY - start.y;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
+      goTo(dx < 0 ? 1 : -1);
+    }
+  };
+
   return createPortal(
     <div
       ref={dialogRef}
       role="dialog"
       aria-modal="true"
       aria-label="Image preview"
-      className="fixed inset-0 z-[120] flex items-center justify-center bg-[#0C0A0B]/95 p-4 sm:p-8"
+      className="fixed inset-0 z-[120] flex items-center justify-center bg-[#0C0A0B]/95 pt-[max(1rem,env(safe-area-inset-top))] pb-[max(1rem,env(safe-area-inset-bottom))] pl-[max(1rem,env(safe-area-inset-left))] pr-[max(1rem,env(safe-area-inset-right))] sm:p-8"
+      onTouchStart={handleTouchStart}
+      onTouchEnd={handleTouchEnd}
       onClick={(event) => {
         if (event.target === event.currentTarget) onClose();
       }}
@@ -121,7 +142,7 @@ export const ImageLightbox: React.FC<ImageLightboxProps> = ({ images, index, onC
         src={image.src}
         alt={image.alt}
         decoding="async"
-        className="max-h-[82vh] w-auto max-w-full rounded-lg border border-outline-variant/60 bg-[#0C0A0B] object-contain"
+        className="max-h-[80dvh] w-auto max-w-full rounded-lg border border-outline-variant/60 bg-[#0C0A0B] object-contain"
       />
 
       <button
@@ -129,7 +150,7 @@ export const ImageLightbox: React.FC<ImageLightboxProps> = ({ images, index, onC
         type="button"
         onClick={onClose}
         aria-label="Close image preview"
-        className={`${BUTTON_CLASS} absolute right-4 top-4`}
+        className={`${BUTTON_CLASS} absolute right-[max(1rem,env(safe-area-inset-right))] top-[max(1rem,env(safe-area-inset-top))]`}
       >
         <span className="material-symbols-outlined text-[22px]" aria-hidden="true">
           close

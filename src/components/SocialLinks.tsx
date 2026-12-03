@@ -30,18 +30,17 @@ export const socialLinks: SocialLink[] = [
 /** Official social icons for ARIA. Rendered inside the shared Footer, so it
  *  appears identically on every page. */
 export const SocialLinks: React.FC<{ className?: string }> = ({ className = '' }) => (
-  <ul className={`flex items-center gap-3 ${className}`}>
+  <ul className={`flex items-center gap-4 ${className}`}>
     {socialLinks.map((social) => (
       <li key={social.name}>
         <a
           href={social.href}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label={`ARIA on ${social.name} (opens in a new tab)`}
-          title={`ARIA on ${social.name}`}
-          className="inline-flex items-center justify-center w-10 h-10 rounded-md border border-outline-variant/40 text-on-surface-variant hover:text-primary hover:border-primary transition-colors duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+          aria-label={`ARIA on ${social.name}`}
+          className="flex items-center justify-center w-11 h-11 shrink-0 rounded-[10px] border border-[#3A2A2D] bg-transparent text-[#F2EDE9] transition-[border-color,color] duration-200 hover:border-[#FFB4B4] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0C0A0B]"
         >
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" focusable="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true" focusable="false" className="shrink-0">
             <path d={social.path} />
           </svg>
         </a>

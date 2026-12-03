@@ -4,6 +4,8 @@
 
 @import '@fontsource/dm-sans/400.css';
 @import '@fontsource/dm-sans/500.css';
+@import '@fontsource/poppins/400.css';
+@import '@fontsource/poppins/700.css';
 
 @font-face {
   font-family: 'Glacial Indifference';
@@ -27,10 +29,7 @@
 
 @layer base {
   html {
-    /* Prevent accidental horizontal scroll from decorative/absolute elements.
-       `clip` (not `hidden`) so it does not create a scroll container that would
-       break `position: sticky` on the navbar. */
-    overflow-x: clip;
+    scroll-padding-top: calc(5rem + env(safe-area-inset-top, 0px));
     -webkit-text-size-adjust: 100%;
   }
 
@@ -39,10 +38,16 @@
     color: #e7e1e2;
     font-family: 'Glacial Indifference', 'DM Sans', 'Poppins', system-ui, sans-serif;
     font-size: 18px;
-    line-height: 1.65;
+    line-height: 1.6;
+    overflow-wrap: break-word;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
   }
 
   img,
@@ -358,9 +363,17 @@
 }
 
 /* Hovering or focusing the cards holds them still so they can be read and
-   clicked; the controls sit outside this scope so play always works. */
-.belt-viewport:hover .belt-track {
-  animation-play-state: paused;
+   clicked; gated to hover-capable pointers so mobile taps never stick paused. */
+@media (hover: hover) {
+  .belt-viewport:hover .belt-track {
+    animation-play-state: paused;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .belt-track {
+    animation: none !important;
+  }
 }
 
 .belt-shift {
