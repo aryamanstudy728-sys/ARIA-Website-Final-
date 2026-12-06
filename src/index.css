@@ -71,6 +71,15 @@
   }
 }
 
+/* Reduce body text slightly on mobile for better readability on narrow screens.
+   Headings using explicit Tailwind text classes are unaffected. */
+@media (max-width: 767px) {
+  body {
+    font-size: 17px;
+    line-height: 1.5;
+  }
+}
+
 /* Hero gradient pattern from Home page */
 .hero-pattern {
   background-image: radial-gradient(circle at center, rgba(92, 26, 36, 0.15) 0%, transparent 70%);
