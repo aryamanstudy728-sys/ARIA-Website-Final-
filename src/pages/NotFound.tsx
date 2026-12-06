@@ -27,7 +27,7 @@ export const NotFound: React.FC = () => {
         <h1 className="font-display-hero text-display-hero text-on-background mb-4">
           Page Not Found
         </h1>
-        <p className="font-glacial text-body-lg text-on-surface-variant max-w-lg mb-10 leading-relaxed">
+        <p className="font-body text-body-lg text-on-surface-variant max-w-lg mb-10 leading-relaxed">
           The page you're looking for doesn't exist or may have been moved. Let's get you back to safety.
         </p>
 

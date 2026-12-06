@@ -34,7 +34,7 @@ export const TrustAndRecognition: React.FC = () => {
             <h1 className="font-display-hero text-display-hero text-[#0C0A0B] mb-6">
               Backed by Real Recognition, Real Results
             </h1>
-            <p className="font-glacial text-xl md:text-2xl text-[#2C292A] leading-relaxed">
+            <p className="font-body text-xl md:text-2xl text-[#2C292A] leading-relaxed">
               ARIA has been validated through hackathons, competitions, and builder communities as it progresses
               from concept to pilot.
             </p>
@@ -53,7 +53,7 @@ export const TrustAndRecognition: React.FC = () => {
             <h2 id="why-building" className="font-display-hero text-display-hero text-on-background mb-4 scroll-margin-[76px] sm:scroll-margin-16">
               Why We're Building ARIA
             </h2>
-            <p className="font-glacial text-body-lg text-on-surface-variant italic">
+            <p className="font-body text-body-lg text-on-surface-variant italic">
               The founders' own words on what drove them to start ARIA.
             </p>
           </div>
@@ -82,7 +82,7 @@ export const TrustAndRecognition: React.FC = () => {
                   </div>
                 </a>
                 <div className={`order-2 relative flex flex-col ${row.reversed ? 'pr-0 md:pr-8' : 'pl-0 md:pl-8'}`}>
-                  <span className="hidden md:inline text-7xl text-primary/15 font-serif leading-none absolute -top-8 -left-4 pointer-events-none select-none" aria-hidden="true">"</span>
+                  <span className="hidden md:inline text-7xl text-primary/15 font-quote leading-none absolute -top-8 -left-4 pointer-events-none select-none" aria-hidden="true">"</span>
                   <p className="order-1 md:order-2 font-label-caps text-label-caps text-primary mb-4 md:mb-0">
                     <a
                       href={row.linkedin}
@@ -95,7 +95,7 @@ export const TrustAndRecognition: React.FC = () => {
                       <span className="material-symbols-outlined !text-[16px] leading-none" aria-hidden="true">open_in_new</span>
                     </a>
                   </p>
-                  <p className="order-2 md:order-1 font-glacial text-[20px] md:text-xl text-on-surface md:mb-6 relative z-10 leading-[1.6] italic">{quotes[row.firstName]}</p>
+                  <p className="order-2 md:order-1 font-quote text-[18px] md:text-[22px] text-on-surface md:mb-6 relative z-10 leading-[1.65] italic">{quotes[row.firstName]}</p>
                 </div>
               </div>
             </div>
@@ -114,23 +114,60 @@ export const TrustAndRecognition: React.FC = () => {
           <h3 id="supported-by" className="font-label-caps text-label-caps text-on-surface-variant tracking-widest uppercase text-center mb-8 scroll-margin-[76px] sm:scroll-margin-16">
             Supported By
           </h3>
-          <div className="flex flex-wrap justify-center items-center gap-6 sm:gap-8 md:gap-12 opacity-70 grayscale hover:grayscale-0 transition-all duration-300">
+          <div className="grid grid-cols-2 gap-x-4 gap-y-6 md:flex md:flex-wrap md:justify-center md:items-center md:gap-x-10 md:gap-y-8 md:max-w-[880px] md:mx-auto">
             {[
-              { src: '/images/recognition/partner-1.png', alt: 'AIC-MUJ — Atal Incubation Centre' },
-              { src: '/images/recognition/partner-2.png', alt: 'Code Capital and Coffee' },
-              { src: '/images/recognition/partner-3.png', alt: 'HACKHAZARDS / NAMESPACE' },
-              { src: '/images/recognition/partner-4.png', alt: 'Supporting partner' },
-            ].map((logo) => (
-              <img
+              {
+                src: '/images/recognition/manipal-university-jaipur-logo.png',
+                alt: 'Manipal University Jaipur',
+                maxWidthClass: 'max-w-[148px] md:max-w-[164px]',
+              },
+              {
+                src: '/images/recognition/partner-1.png',
+                alt: 'AIC-MUJ — Atal Incubation Centre',
+                maxWidthClass: 'max-w-[96px] md:max-w-[112px]',
+              },
+              {
+                src: '/images/recognition/e-cell-muj-logo-dark.png',
+                alt: 'E-Cell, Manipal University Jaipur',
+                maxWidthClass: 'max-w-[96px] md:max-w-[108px]',
+              },
+              {
+                src: '/images/recognition/partner-2.png',
+                alt: 'Code Capital & Coffee',
+                maxWidthClass: 'max-w-[96px] md:max-w-[112px]',
+              },
+              {
+                src: '/images/recognition/partner-3.png',
+                alt: 'HACKHAZARDS / NAMESPACE',
+                maxWidthClass: 'max-w-[140px] md:max-w-[154px]',
+              },
+              {
+                src: '/images/recognition/seva-first-innovation-challenge-logo-dark.png',
+                alt: 'Seva First Innovation Challenge 2026',
+                maxWidthClass: 'max-w-[140px] md:max-w-[154px]',
+              },
+              {
+                src: '/images/recognition/lifesci-launchpad-logo-dark.png',
+                alt: 'LifeSci Launchpad 2026',
+                maxWidthClass: 'max-w-[140px] md:max-w-[154px]',
+              },
+            ].map((logo, index, list) => (
+              <div
                 key={logo.alt}
-                alt={logo.alt}
-                className="h-12 object-contain"
-                src={logo.src}
-                width="120"
-                height="48"
-                loading="lazy"
-                decoding="async"
-              />
+                className={`flex items-center justify-center p-1.5 h-14 md:h-16 md:w-[176px] opacity-75 grayscale hover:opacity-100 hover:grayscale-0 transition-all duration-300 ${
+                  index === list.length - 1 ? 'col-span-2 justify-self-center w-1/2 md:w-[176px]' : ''
+                }`}
+              >
+                <img
+                  alt={logo.alt}
+                  className={`h-auto max-h-full w-auto object-contain ${logo.maxWidthClass}`}
+                  src={logo.src}
+                  width="160"
+                  height="56"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
             ))}
           </div>
         </section>
@@ -139,7 +176,7 @@ export const TrustAndRecognition: React.FC = () => {
         <section className="bg-[#0C0A0B] py-12 lg:py-24 px-5 sm:px-6 lg:px-10 text-center border-t border-outline-variant">
           <div className="max-w-2xl mx-auto">
             <h2 className="font-display-hero text-display-hero text-on-surface mb-6">Join the Mission</h2>
-            <p className="font-glacial text-body-lg text-on-surface-variant mb-10 leading-relaxed">
+            <p className="font-body text-body-lg text-on-surface-variant mb-10 leading-relaxed">
               We are actively seeking partners, mentors, and integration opportunities to scale ARIA's impact.
             </p>
             <div className="flex flex-col sm:flex-row justify-center items-center gap-4 sm:gap-6">

@@ -17,10 +17,10 @@ export const TermsOfService: React.FC = () => {
             <h1 className="font-display-hero text-display-hero text-[#0C0A0B] mb-6 leading-tight">
               Terms of Service
             </h1>
-            <p className="font-glacial text-xl md:text-2xl text-[#2C292A] max-w-2xl leading-relaxed">
+            <p className="font-body text-xl md:text-2xl text-[#2C292A] max-w-2xl leading-relaxed">
               These terms govern your use of the ARIA platform. Please read them carefully.
             </p>
-            <p className="font-glacial text-sm text-[#544343] mt-4 italic">
+            <p className="font-body text-sm text-[#544343] mt-4 italic">
               Last updated: September 2026 — Pending formal legal review.
             </p>
           </div>

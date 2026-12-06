@@ -3,7 +3,7 @@ import { NavLink, Link } from 'react-router-dom';
 import { useApp } from '../context/AppContext';
 import { navLinks } from './Navbar';
 
-/** Slide-in navigation for phones and portrait tablets (below the `lg` breakpoint). */
+/** Slide-in navigation for phones, tablets, and laptops below the `xl` breakpoint. */
 export const MobileNavDrawer: React.FC = () => {
   const { isMobileMenuOpen, closeMobileMenu } = useApp();
   const closeBtnRef = useRef<HTMLButtonElement>(null);
@@ -32,7 +32,7 @@ export const MobileNavDrawer: React.FC = () => {
   return (
     <div
       id="mobile-nav-drawer"
-      className="fixed inset-0 z-[100] lg:hidden"
+      className="fixed inset-0 z-[100] xl:hidden"
       role="dialog"
       aria-modal="true"
       aria-label="Navigation menu"

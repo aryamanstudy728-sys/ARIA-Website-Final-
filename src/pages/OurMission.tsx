@@ -104,25 +104,47 @@ export const OurMission: React.FC = () => {
             className="absolute inset-0 -z-10 pointer-events-none bg-[radial-gradient(circle,_rgba(92,26,36,0.05)_0%,_transparent_70%)]"
             aria-hidden="true"
           />
+          {/* Decorative Hero Watermark */}
+          <div
+            className="pointer-events-none select-none absolute bottom-0 right-0 w-[72%] max-w-[280px] md:bottom-auto md:top-1/2 md:-translate-y-1/2 md:w-[45%] lg:w-[46%] md:max-w-none aspect-[520/301] z-0 overflow-hidden"
+            aria-hidden="true"
+            style={{
+              maskImage: 'radial-gradient(ellipse 85% 50% at 82% 50%, #000 28%, rgba(0, 0, 0, 0.5) 58%, transparent 96%)',
+              WebkitMaskImage:
+                'radial-gradient(ellipse 85% 50% at 82% 50%, #000 28%, rgba(0, 0, 0, 0.5) 58%, transparent 96%)',
+            }}
+          >
+            <img
+              src="/images/mission-hero-watermark.jpg"
+              alt=""
+              aria-hidden="true"
+              loading="lazy"
+              decoding="async"
+              className="w-full h-full object-cover object-right grayscale mix-blend-multiply opacity-[0.11] md:opacity-[0.20]"
+            />
+          </div>
+
           <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10 relative z-10">
-            <p className="text-burgundy font-heading font-semibold text-[12px] md:text-[13px] uppercase tracking-[0.12em] mb-4">
-              OUR MISSION
-            </p>
-            <h1
-              className="font-heading font-bold text-[#0C0A0B] mb-6 tracking-[-0.025em] leading-[1.12] max-w-[820px] text-balance"
-              style={{ fontSize: 'clamp(1.85rem, 6vw, 3.25rem)' }}
-            >
-              Not every emergency gives someone time to ask for help.
-            </h1>
-            <div className="w-[48px] h-[3px] mt-5 mb-6 rounded-full bg-[#5C1A24]" aria-hidden="true" />
-            <div className="max-w-[720px] bg-[#FFFFFF]/65 border border-[#5C1A24]/15 rounded-[16px] p-5 sm:p-7">
-              <p className="font-heading font-semibold text-[12px] uppercase tracking-[0.12em] text-burgundy mb-2">
-                9:47 PM — WALKING BACK TO THE HOSTEL
+            <div className="md:max-w-[52%] lg:max-w-[53%]">
+              <p className="text-burgundy font-heading font-semibold text-[12px] md:text-[13px] uppercase tracking-[0.12em] mb-4">
+                OUR MISSION
               </p>
-              <p className="font-body text-[15px] md:text-[18px] text-[#2C292A] leading-[1.65] mb-0">
-                It is 9:47 PM. A young woman walking back to her hostel notices someone following her.
-                In a moment like that, every second feels heavy—and even stopping to unlock her phone feels difficult.
-              </p>
+              <h1
+                className="font-heading font-bold text-[#0C0A0B] mb-6 tracking-[-0.025em] leading-[1.12] text-balance"
+                style={{ fontSize: 'clamp(1.85rem, 6vw, 3.25rem)' }}
+              >
+                Not every emergency gives someone time to ask for help.
+              </h1>
+              <div className="w-[48px] h-[3px] mt-5 mb-6 rounded-full bg-[#5C1A24]" aria-hidden="true" />
+              <div className="bg-[#FFFFFF]/65 border border-[#5C1A24]/15 rounded-[16px] p-5 sm:p-7">
+                <p className="font-heading font-semibold text-[12px] uppercase tracking-[0.12em] text-burgundy mb-2">
+                  9:47 PM — WALKING BACK TO THE HOSTEL
+                </p>
+                <p className="font-body text-[15px] md:text-[18px] text-[#2C292A] leading-[1.65] mb-0">
+                  It is 9:47 PM. A young woman walking back to her hostel notices someone following her.
+                  In a moment like that, every second feels heavy—and even stopping to unlock her phone feels difficult.
+                </p>
+              </div>
             </div>
           </div>
         </header>
@@ -309,20 +331,23 @@ export const OurMission: React.FC = () => {
                     href="https://ncrb.gov.in"
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="Opens NCRB Crime in India 2024 (external site)"
-                    className="text-[#FFB4B4] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4] rounded"
+                    aria-label="National Crime Records Bureau, Crime in India 2024 (external site)"
+                    className="group text-[#FFB4B4] hover:text-[#F2EDE9] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4] rounded"
                   >
-                    <span
-                      className="underline underline-offset-4 decoration-1 decoration-[#FFB4B4]/50 hover:decoration-[#FFB4B4] focus-visible:decoration-[#FFB4B4] text-[#FFB4B4] hover:text-[#F2EDE9] transition-colors"
-                    >
+                    <span className="underline underline-offset-4 decoration-1 decoration-[#FFB4B4]/50 group-hover:decoration-[#FFB4B4]">
                       National Crime Records Bureau, Crime in India
-                      <span className="inline-block whitespace-nowrap">2024</span>
                     </span>
-                    <span
-                      className="material-symbols-outlined inline-block align-middle ml-1.5 text-[#FFB4B4] text-[0.9em] leading-none whitespace-nowrap"
-                      aria-hidden="true"
-                    >
-                      open_in_new
+                    {' '}
+                    <span className="whitespace-nowrap">
+                      <span className="underline underline-offset-4 decoration-1 decoration-[#FFB4B4]/50 group-hover:decoration-[#FFB4B4]">
+                        2024
+                      </span>
+                      <span
+                        className="material-symbols-outlined !text-[0.9em] leading-none ml-1.5 align-middle"
+                        aria-hidden="true"
+                      >
+                        open_in_new
+                      </span>
                     </span>
                   </a>
                 </p>
@@ -434,36 +459,34 @@ export const OurMission: React.FC = () => {
                 Every design decision in ARIA is shaped by privacy, user consent, accuracy, false-alarm prevention, and responsible escalation.
               </p>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-8">
-                {trustPillars.map((pillar) => (
-                  <div
-                    key={pillar.title}
-                    className="min-w-0 flex flex-col h-full p-6 bg-[#161213] border border-[#3A2A2D] rounded-[16px]"
-                  >
-                    <div className="h-11 w-11 shrink-0 rounded-[12px] bg-[#5C1A24]/25 flex items-center justify-center mb-4">
-                      <span className="material-symbols-outlined text-[#FFB4B4] text-[22px] leading-none" aria-hidden="true">
-                        {pillar.icon}
-                      </span>
+              <div className="grid grid-cols-1 md:grid-cols-4 lg:grid-cols-6 md:auto-rows-fr gap-5">
+                {trustPillars.map((pillar, index) => {
+                  const placementClass =
+                    index === 3
+                      ? 'md:col-span-2 lg:col-span-2 lg:col-start-2'
+                      : index === 4
+                        ? 'md:col-span-2 md:col-start-2 lg:col-span-2 lg:col-start-4'
+                        : 'md:col-span-2 lg:col-span-2';
+                  return (
+                    <div
+                      key={pillar.title}
+                      className={`min-w-0 flex flex-col h-full p-6 bg-[#161213] border border-[#3A2A2D] rounded-[16px] ${placementClass}`}
+                    >
+                      <div className="h-11 w-11 shrink-0 rounded-[12px] bg-[#5C1A24]/25 flex items-center justify-center mb-4">
+                        <span className="material-symbols-outlined text-[#FFB4B4] text-[22px] leading-none" aria-hidden="true">
+                          {pillar.icon}
+                        </span>
+                      </div>
+                      <h3 className="font-heading font-semibold text-[18px] md:text-[19px] text-[#F2EDE9] leading-snug mb-2">
+                        {pillar.title}
+                      </h3>
+                      <p className="font-body text-[15px] md:text-[16px] text-[#D8D3D0] leading-[1.6] mb-0">
+                        {pillar.desc}
+                      </p>
                     </div>
-                    <h3 className="font-heading font-semibold text-[18px] md:text-[19px] text-[#F2EDE9] leading-snug mb-2">
-                      {pillar.title}
-                    </h3>
-                    <p className="font-body text-[15px] md:text-[16px] text-[#D8D3D0] leading-[1.6] mb-0">
-                      {pillar.desc}
-                    </p>
-                  </div>
-                ))}
+                  );
+                })}
               </div>
-
-              <Link
-                to="/privacy-and-safety"
-                className="w-full max-w-[360px] sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full border border-[#F2EDE9]/60 text-[#F2EDE9] font-heading font-semibold text-[15px] md:text-[16px] hover:border-[#FFB4B4] hover:text-[#FFB4B4] hover:bg-[#5C1A24]/20 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4]"
-              >
-                Read Privacy &amp; Safety
-                <span className="material-symbols-outlined !text-[18px] leading-none" aria-hidden="true">
-                  arrow_forward
-                </span>
-              </Link>
             </div>
           </section>
 
@@ -504,12 +527,23 @@ export const OurMission: React.FC = () => {
             >
               Help us build safer, more responsive technology.
             </h2>
-            <Link
-              to="/partner-with-us"
-              className="w-full max-w-[360px] sm:w-auto bg-[#5C1A24] text-[#F2EDE9] font-heading font-semibold text-[16px] px-7 min-h-[48px] sm:min-w-[180px] rounded-full inline-flex items-center justify-center hover:bg-[#49131C] transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5C1A24] focus-visible:ring-offset-3 focus-visible:ring-offset-[#F2EDE9] cursor-pointer"
-            >
-              Partner With Us
-            </Link>
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
+              <Link
+                to="/partner-with-us"
+                className="w-full max-w-[360px] sm:w-auto bg-[#5C1A24] text-[#F2EDE9] font-heading font-semibold text-[16px] px-7 min-h-[48px] sm:min-w-[180px] rounded-full inline-flex items-center justify-center hover:bg-[#49131C] transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5C1A24] focus-visible:ring-offset-3 focus-visible:ring-offset-[#F2EDE9] cursor-pointer"
+              >
+                Partner With Us
+              </Link>
+              <Link
+                to="/privacy-and-safety"
+                className="w-full max-w-[360px] sm:w-auto border border-[#5C1A24] text-[#5C1A24] bg-transparent font-heading font-semibold text-[16px] px-7 min-h-[48px] sm:min-w-[180px] rounded-full inline-flex items-center justify-center gap-2 hover:bg-[#5C1A24]/10 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5C1A24] focus-visible:ring-offset-3 focus-visible:ring-offset-[#F2EDE9] cursor-pointer"
+              >
+                Read Privacy &amp; Safety
+                <span className="material-symbols-outlined !text-[18px] leading-none" aria-hidden="true">
+                  arrow_forward
+                </span>
+              </Link>
+            </div>
           </div>
         </section>
       </main>

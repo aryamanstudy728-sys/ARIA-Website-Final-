@@ -58,7 +58,7 @@ const DESKTOP_INPUT_CONNECTORS = ([0, 1, 2, 3] as const).map((i) => {
 const MOBILE_LAYOUT = {
   input: {
     x: 16,
-    w: 274,
+    w: 280,
     h: 56,
     startY: 40,
     gap: 8,
@@ -69,7 +69,7 @@ const MOBILE_LAYOUT = {
     w: 312,
     h: 160,
   },
-  railXs: [316, 308, 300] as const,
+  railXs: [322, 314, 306] as const,
 } as const;
 
 const MOBILE_INPUT_CONNECTORS = ([0, 1, 2, 3] as const).map((i) => {
@@ -505,11 +505,10 @@ export const AriaWorkflowAnimation: React.FC = () => {
                 type="button"
                 onClick={() => handleSelectScenario(s.id)}
                 aria-current={isActive ? 'true' : undefined}
-                className={`min-h-[44px] px-4 py-2 rounded-[9999px] font-['Poppins',sans-serif] font-medium text-[13px] sm:text-[14px] transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4] focus-visible:ring-offset-2 focus-visible:ring-offset-[#161213] border cursor-pointer ${
-                  isActive
-                    ? 'bg-[#49131C] border-[#FFB4B4]/70 text-[#F2EDE9]'
-                    : 'bg-[#0C0A0B] border-[#3A2A2D] text-[#D8D3D0] hover:border-[#FFB4B4]/40 hover:text-[#F2EDE9]'
-                }`}
+                className={`min-h-[44px] px-4 py-2 rounded-[9999px] font-heading font-medium text-[13px] sm:text-[14px] transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4] focus-visible:ring-offset-2 focus-visible:ring-offset-[#161213] border cursor-pointer ${isActive
+                  ? 'bg-[#49131C] border-[#FFB4B4]/70 text-[#F2EDE9]'
+                  : 'bg-[#0C0A0B] border-[#3A2A2D] text-[#D8D3D0] hover:border-[#FFB4B4]/40 hover:text-[#F2EDE9]'
+                  }`}
               >
                 {s.label}
               </button>
@@ -528,11 +527,10 @@ export const AriaWorkflowAnimation: React.FC = () => {
                 ? 'Play simulation'
                 : 'Pause simulation'
           }
-          className={`min-h-[44px] min-w-[44px] px-4 py-2 rounded-[9999px] font-['Poppins',sans-serif] font-semibold text-[13px] sm:text-[14px] inline-flex items-center justify-center gap-2 border transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4] focus-visible:ring-offset-2 focus-visible:ring-offset-[#161213] ${
-            reducedMotion
-              ? 'bg-[#0C0A0B] border-[#3A2A2D] text-[#D8D3D0]/60 cursor-not-allowed'
-              : 'bg-[#0C0A0B] border-[#3A2A2D] text-[#F2EDE9] hover:border-[#FFB4B4]/50 hover:bg-[#5C1A24]/30 cursor-pointer'
-          }`}
+          className={`min-h-[44px] min-w-[44px] px-4 py-2 rounded-[9999px] font-heading font-semibold text-[13px] sm:text-[14px] inline-flex items-center justify-center gap-2 border transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4] focus-visible:ring-offset-2 focus-visible:ring-offset-[#161213] ${reducedMotion
+            ? 'bg-[#0C0A0B] border-[#3A2A2D] text-[#D8D3D0]/60 cursor-not-allowed'
+            : 'bg-[#0C0A0B] border-[#3A2A2D] text-[#F2EDE9] hover:border-[#FFB4B4]/50 hover:bg-[#5C1A24]/30 cursor-pointer'
+            }`}
         >
           <span className="material-symbols-outlined !text-[18px] leading-none text-[#FFB4B4]" aria-hidden="true">
             {userPaused || staticScenario !== null || reducedMotion ? 'play_arrow' : 'pause'}
@@ -554,14 +552,13 @@ export const AriaWorkflowAnimation: React.FC = () => {
       {/* Desktop & Tablet Horizontal Layout (768px and above) */}
       <div
         key={`desktop-${loopEpoch}`}
-        className={`hidden md:block w-full ${
-          showStatic ? 'aria-sim-static' : isPaused ? 'aria-sim-paused' : ''
-        }`}
+        className={`hidden md:block w-full ${showStatic ? 'aria-sim-static' : isPaused ? 'aria-sim-paused' : ''
+          }`}
       >
         <svg
           viewBox="0 0 1200 520"
           className="w-full h-auto block"
-          style={{ fontFamily: "'Poppins', sans-serif" }}
+          style={{ fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif" }}
           aria-hidden="true"
         >
           {/* Safe internal grid: x=24..1176, y=24..496 */}
@@ -655,7 +652,7 @@ export const AriaWorkflowAnimation: React.FC = () => {
             <text x={DESKTOP_LAYOUT.input.x + 16} y={DESKTOP_LAYOUT.input.startY + 28} fill="#F2EDE9" fontSize="15" fontWeight="600">Voice</text>
             <rect x={DESKTOP_LAYOUT.input.x + 200} y={DESKTOP_LAYOUT.input.startY + 12} width="80" height="24" rx="12" fill="#5C1A24" fillOpacity="0.45" stroke="#FFB4B4" strokeOpacity="0.45" strokeWidth="1" />
             <text x={DESKTOP_LAYOUT.input.x + 240} y={DESKTOP_LAYOUT.input.startY + 28} fill="#FFB4B4" fontSize="13" fontWeight="600" textAnchor="middle">AI/ML</text>
-            <text x={DESKTOP_LAYOUT.input.x + 16} y={DESKTOP_LAYOUT.input.startY + 54} fill="#D8D3D0" fontSize="13" style={{ fontFamily: "'Glacial Indifference', 'DM Sans', sans-serif" }}>
+            <text x={DESKTOP_LAYOUT.input.x + 16} y={DESKTOP_LAYOUT.input.startY + 54} fill="#D8D3D0" fontSize="13" style={{ fontFamily: "'DM Sans', system-ui, sans-serif" }}>
               Audio &amp; distress cues
             </text>
           </g>
@@ -674,7 +671,7 @@ export const AriaWorkflowAnimation: React.FC = () => {
             <text x={DESKTOP_LAYOUT.input.x + 16} y={DESKTOP_LAYOUT.input.startY + (DESKTOP_LAYOUT.input.h + DESKTOP_LAYOUT.input.gap) + 28} fill="#F2EDE9" fontSize="15" fontWeight="600">Accelerometer</text>
             <rect x={DESKTOP_LAYOUT.input.x + 152} y={DESKTOP_LAYOUT.input.startY + (DESKTOP_LAYOUT.input.h + DESKTOP_LAYOUT.input.gap) + 12} width="128" height="24" rx="12" fill="#5C1A24" fillOpacity="0.45" stroke="#FFB4B4" strokeOpacity="0.45" strokeWidth="1" />
             <text x={DESKTOP_LAYOUT.input.x + 216} y={DESKTOP_LAYOUT.input.startY + (DESKTOP_LAYOUT.input.h + DESKTOP_LAYOUT.input.gap) + 28} fill="#FFB4B4" fontSize="13" fontWeight="500" textAnchor="middle">Rule-based (V1)</text>
-            <text x={DESKTOP_LAYOUT.input.x + 16} y={DESKTOP_LAYOUT.input.startY + (DESKTOP_LAYOUT.input.h + DESKTOP_LAYOUT.input.gap) + 54} fill="#D8D3D0" fontSize="13" style={{ fontFamily: "'Glacial Indifference', 'DM Sans', sans-serif" }}>
+            <text x={DESKTOP_LAYOUT.input.x + 16} y={DESKTOP_LAYOUT.input.startY + (DESKTOP_LAYOUT.input.h + DESKTOP_LAYOUT.input.gap) + 54} fill="#D8D3D0" fontSize="13" style={{ fontFamily: "'DM Sans', system-ui, sans-serif" }}>
               Sudden motion &amp; impact
             </text>
           </g>
@@ -693,7 +690,7 @@ export const AriaWorkflowAnimation: React.FC = () => {
             <text x={DESKTOP_LAYOUT.input.x + 16} y={DESKTOP_LAYOUT.input.startY + 2 * (DESKTOP_LAYOUT.input.h + DESKTOP_LAYOUT.input.gap) + 28} fill="#F2EDE9" fontSize="15" fontWeight="600">Gyroscope</text>
             <rect x={DESKTOP_LAYOUT.input.x + 152} y={DESKTOP_LAYOUT.input.startY + 2 * (DESKTOP_LAYOUT.input.h + DESKTOP_LAYOUT.input.gap) + 12} width="128" height="24" rx="12" fill="#5C1A24" fillOpacity="0.45" stroke="#FFB4B4" strokeOpacity="0.45" strokeWidth="1" />
             <text x={DESKTOP_LAYOUT.input.x + 216} y={DESKTOP_LAYOUT.input.startY + 2 * (DESKTOP_LAYOUT.input.h + DESKTOP_LAYOUT.input.gap) + 28} fill="#FFB4B4" fontSize="13" fontWeight="500" textAnchor="middle">Rule-based (V1)</text>
-            <text x={DESKTOP_LAYOUT.input.x + 16} y={DESKTOP_LAYOUT.input.startY + 2 * (DESKTOP_LAYOUT.input.h + DESKTOP_LAYOUT.input.gap) + 54} fill="#D8D3D0" fontSize="13" style={{ fontFamily: "'Glacial Indifference', 'DM Sans', sans-serif" }}>
+            <text x={DESKTOP_LAYOUT.input.x + 16} y={DESKTOP_LAYOUT.input.startY + 2 * (DESKTOP_LAYOUT.input.h + DESKTOP_LAYOUT.input.gap) + 54} fill="#D8D3D0" fontSize="13" style={{ fontFamily: "'DM Sans', system-ui, sans-serif" }}>
               Rotation &amp; orientation
             </text>
           </g>
@@ -710,7 +707,7 @@ export const AriaWorkflowAnimation: React.FC = () => {
               strokeWidth="1.25"
             />
             <text x={DESKTOP_LAYOUT.input.x + 16} y={DESKTOP_LAYOUT.input.startY + 3 * (DESKTOP_LAYOUT.input.h + DESKTOP_LAYOUT.input.gap) + 28} fill="#F2EDE9" fontSize="15" fontWeight="600">Context</text>
-            <text x={DESKTOP_LAYOUT.input.x + 16} y={DESKTOP_LAYOUT.input.startY + 3 * (DESKTOP_LAYOUT.input.h + DESKTOP_LAYOUT.input.gap) + 54} fill="#D8D3D0" fontSize="13" style={{ fontFamily: "'Glacial Indifference', 'DM Sans', sans-serif" }}>
+            <text x={DESKTOP_LAYOUT.input.x + 16} y={DESKTOP_LAYOUT.input.startY + 3 * (DESKTOP_LAYOUT.input.h + DESKTOP_LAYOUT.input.gap) + 54} fill="#D8D3D0" fontSize="13" style={{ fontFamily: "'DM Sans', system-ui, sans-serif" }}>
               Device state &amp; recent activity
             </text>
           </g>
@@ -718,7 +715,7 @@ export const AriaWorkflowAnimation: React.FC = () => {
           {/* Direct User Triggers SOS Box & Path (y=424..488) */}
           <rect x="24" y="424" width="296" height="64" rx="12" fill="#49131C" fillOpacity="0.55" stroke="#FFB4B4" strokeOpacity="0.45" strokeWidth="1.25" />
           <text x="40" y="452" fill="#F2EDE9" fontSize="14" fontWeight="600">User triggers SOS</text>
-          <text x="40" y="474" fill="#D8D3D0" fontSize="13" style={{ fontFamily: "'Glacial Indifference', 'DM Sans', sans-serif" }}>
+          <text x="40" y="474" fill="#D8D3D0" fontSize="13" style={{ fontFamily: "'DM Sans', system-ui, sans-serif" }}>
             Direct manual escalation path
           </text>
 
@@ -865,7 +862,7 @@ export const AriaWorkflowAnimation: React.FC = () => {
               <text x="400" y="336" fill="#D8D3D0" fontSize="14" fontWeight="500">
                 No prompt needed
               </text>
-              <text x="400" y="362" fill="#D8D3D0" fontSize="13" style={{ fontFamily: "'Glacial Indifference', 'DM Sans', sans-serif" }}>
+              <text x="400" y="362" fill="#D8D3D0" fontSize="13" style={{ fontFamily: "'DM Sans', system-ui, sans-serif" }}>
                 Signals remain within normal baseline
               </text>
             </g>
@@ -883,7 +880,7 @@ export const AriaWorkflowAnimation: React.FC = () => {
                   Cancel
                 </text>
               </g>
-              <text x="400" y="374" fill="#D8D3D0" fontSize="13" style={{ fontFamily: "'Glacial Indifference', 'DM Sans', sans-serif" }}>
+              <text x="400" y="374" fill="#D8D3D0" fontSize="13" style={{ fontFamily: "'DM Sans', system-ui, sans-serif" }}>
                 User taps Cancel → return to monitoring
               </text>
             </g>
@@ -895,7 +892,7 @@ export const AriaWorkflowAnimation: React.FC = () => {
               <text x="400" y="332" fill="#F2EDE9" fontSize="15" fontWeight="600">
                 Escalation confirmed
               </text>
-              <text x="400" y="358" fill="#D8D3D0" fontSize="13" style={{ fontFamily: "'Glacial Indifference', 'DM Sans', sans-serif" }}>
+              <text x="400" y="358" fill="#D8D3D0" fontSize="13" style={{ fontFamily: "'DM Sans', system-ui, sans-serif" }}>
                 Forwarding incident to ARIA backend
               </text>
             </g>
@@ -927,7 +924,7 @@ export const AriaWorkflowAnimation: React.FC = () => {
             <text x="816" y="102" fill="#F2EDE9" fontSize="17" fontWeight="600">
               Incident created
             </text>
-            <text x="816" y="130" fill="#D8D3D0" fontSize="13" style={{ fontFamily: "'Glacial Indifference', 'DM Sans', sans-serif" }}>
+            <text x="816" y="130" fill="#D8D3D0" fontSize="13" style={{ fontFamily: "'DM Sans', system-ui, sans-serif" }}>
               Triggered by high-risk signals or direct SOS
             </text>
           </g>
@@ -952,7 +949,7 @@ export const AriaWorkflowAnimation: React.FC = () => {
             <text x="872" y="230" fill="#F2EDE9" fontSize="14" fontWeight="600">
               Emergency contact notification
             </text>
-            <text x="872" y="252" fill="#D8D3D0" fontSize="13" style={{ fontFamily: "'Glacial Indifference', 'DM Sans', sans-serif" }}>
+            <text x="872" y="252" fill="#D8D3D0" fontSize="13" style={{ fontFamily: "'DM Sans', system-ui, sans-serif" }}>
               Alerts trusted contacts with context
             </text>
           </g>
@@ -969,7 +966,7 @@ export const AriaWorkflowAnimation: React.FC = () => {
             <text x="872" y="318" fill="#F2EDE9" fontSize="14" fontWeight="600">
               Push notification
             </text>
-            <text x="872" y="340" fill="#D8D3D0" fontSize="13" style={{ fontFamily: "'Glacial Indifference', 'DM Sans', sans-serif" }}>
+            <text x="872" y="340" fill="#D8D3D0" fontSize="13" style={{ fontFamily: "'DM Sans', system-ui, sans-serif" }}>
               Live status delivered to device
             </text>
           </g>
@@ -986,7 +983,7 @@ export const AriaWorkflowAnimation: React.FC = () => {
             <text x="872" y="406" fill="#F2EDE9" fontSize="14" fontWeight="600">
               Location sharing (where permitted)
             </text>
-            <text x="872" y="428" fill="#D8D3D0" fontSize="13" style={{ fontFamily: "'Glacial Indifference', 'DM Sans', sans-serif" }}>
+            <text x="872" y="428" fill="#D8D3D0" fontSize="13" style={{ fontFamily: "'DM Sans', system-ui, sans-serif" }}>
               Shared only when permission is granted
             </text>
           </g>
@@ -996,14 +993,13 @@ export const AriaWorkflowAnimation: React.FC = () => {
       {/* Mobile Vertical Layout (below 768px) */}
       <div
         key={`mobile-${loopEpoch}`}
-        className={`md:hidden w-full ${
-          showStatic ? 'aria-sim-static' : isPaused ? 'aria-sim-paused' : ''
-        }`}
+        className={`md:hidden w-full ${showStatic ? 'aria-sim-static' : isPaused ? 'aria-sim-paused' : ''
+          }`}
       >
         <svg
           viewBox="0 0 344 920"
           className="w-full h-auto block"
-          style={{ fontFamily: "'Poppins', sans-serif" }}
+          style={{ fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif" }}
           aria-hidden="true"
         >
           <rect x="0" y="0" width="344" height="920" rx="12" fill="#161213" />
@@ -1017,24 +1013,24 @@ export const AriaWorkflowAnimation: React.FC = () => {
           <g className={showStatic ? undefined : 'aria-lane-1'} style={delayStyle}>
             <rect x={MOBILE_LAYOUT.input.x} y={MOBILE_LAYOUT.input.startY} width={MOBILE_LAYOUT.input.w} height={MOBILE_LAYOUT.input.h} rx="10" fill="#0C0A0B" stroke="#3A2A2D" strokeWidth="1.25" />
             <text x={MOBILE_LAYOUT.input.x + 12} y={MOBILE_LAYOUT.input.startY + 24} fill="#F2EDE9" fontSize="15" fontWeight="600">Voice</text>
-            <rect x={MOBILE_LAYOUT.input.x + MOBILE_LAYOUT.input.w - 82} y={MOBILE_LAYOUT.input.startY + 8} width="72" height="22" rx="11" fill="#5C1A24" fillOpacity="0.45" stroke="#FFB4B4" strokeOpacity="0.45" />
-            <text x={MOBILE_LAYOUT.input.x + MOBILE_LAYOUT.input.w - 46} y={MOBILE_LAYOUT.input.startY + 23} fill="#FFB4B4" fontSize="13" fontWeight="600" textAnchor="middle">AI/ML</text>
+            <rect x={MOBILE_LAYOUT.input.x + 196} y={MOBILE_LAYOUT.input.startY + 8} width="72" height="22" rx="11" fill="#5C1A24" fillOpacity="0.45" stroke="#FFB4B4" strokeOpacity="0.45" />
+            <text x={MOBILE_LAYOUT.input.x + 232} y={MOBILE_LAYOUT.input.startY + 23} fill="#FFB4B4" fontSize="13" fontWeight="600" textAnchor="middle">AI/ML</text>
             <text x={MOBILE_LAYOUT.input.x + 12} y={MOBILE_LAYOUT.input.startY + 44} fill="#D8D3D0" fontSize="13">Audio &amp; distress cues</text>
           </g>
 
           <g className={showStatic ? undefined : 'aria-lane-2'} style={delayStyle}>
             <rect x={MOBILE_LAYOUT.input.x} y={MOBILE_LAYOUT.input.startY + (MOBILE_LAYOUT.input.h + MOBILE_LAYOUT.input.gap)} width={MOBILE_LAYOUT.input.w} height={MOBILE_LAYOUT.input.h} rx="10" fill="#0C0A0B" stroke="#3A2A2D" strokeWidth="1.25" />
             <text x={MOBILE_LAYOUT.input.x + 12} y={MOBILE_LAYOUT.input.startY + (MOBILE_LAYOUT.input.h + MOBILE_LAYOUT.input.gap) + 24} fill="#F2EDE9" fontSize="15" fontWeight="600">Accelerometer</text>
-            <rect x={MOBILE_LAYOUT.input.x + MOBILE_LAYOUT.input.w - 128} y={MOBILE_LAYOUT.input.startY + (MOBILE_LAYOUT.input.h + MOBILE_LAYOUT.input.gap) + 8} width="118" height="22" rx="11" fill="#5C1A24" fillOpacity="0.45" stroke="#FFB4B4" strokeOpacity="0.45" />
-            <text x={MOBILE_LAYOUT.input.x + MOBILE_LAYOUT.input.w - 69} y={MOBILE_LAYOUT.input.startY + (MOBILE_LAYOUT.input.h + MOBILE_LAYOUT.input.gap) + 23} fill="#FFB4B4" fontSize="13" fontWeight="500" textAnchor="middle">Rule-based (V1)</text>
+            <rect x={MOBILE_LAYOUT.input.x + 150} y={MOBILE_LAYOUT.input.startY + (MOBILE_LAYOUT.input.h + MOBILE_LAYOUT.input.gap) + 8} width="118" height="22" rx="11" fill="#5C1A24" fillOpacity="0.45" stroke="#FFB4B4" strokeOpacity="0.45" />
+            <text x={MOBILE_LAYOUT.input.x + 209} y={MOBILE_LAYOUT.input.startY + (MOBILE_LAYOUT.input.h + MOBILE_LAYOUT.input.gap) + 23} fill="#FFB4B4" fontSize="13" fontWeight="500" textAnchor="middle">Rule-based (V1)</text>
             <text x={MOBILE_LAYOUT.input.x + 12} y={MOBILE_LAYOUT.input.startY + (MOBILE_LAYOUT.input.h + MOBILE_LAYOUT.input.gap) + 44} fill="#D8D3D0" fontSize="13">Sudden motion &amp; impact</text>
           </g>
 
           <g className={showStatic ? undefined : 'aria-lane-3'} style={delayStyle}>
             <rect x={MOBILE_LAYOUT.input.x} y={MOBILE_LAYOUT.input.startY + 2 * (MOBILE_LAYOUT.input.h + MOBILE_LAYOUT.input.gap)} width={MOBILE_LAYOUT.input.w} height={MOBILE_LAYOUT.input.h} rx="10" fill="#0C0A0B" stroke="#3A2A2D" strokeWidth="1.25" />
             <text x={MOBILE_LAYOUT.input.x + 12} y={MOBILE_LAYOUT.input.startY + 2 * (MOBILE_LAYOUT.input.h + MOBILE_LAYOUT.input.gap) + 24} fill="#F2EDE9" fontSize="15" fontWeight="600">Gyroscope</text>
-            <rect x={MOBILE_LAYOUT.input.x + MOBILE_LAYOUT.input.w - 128} y={MOBILE_LAYOUT.input.startY + 2 * (MOBILE_LAYOUT.input.h + MOBILE_LAYOUT.input.gap) + 8} width="118" height="22" rx="11" fill="#5C1A24" fillOpacity="0.45" stroke="#FFB4B4" strokeOpacity="0.45" />
-            <text x={MOBILE_LAYOUT.input.x + MOBILE_LAYOUT.input.w - 69} y={MOBILE_LAYOUT.input.startY + 2 * (MOBILE_LAYOUT.input.h + MOBILE_LAYOUT.input.gap) + 23} fill="#FFB4B4" fontSize="13" fontWeight="500" textAnchor="middle">Rule-based (V1)</text>
+            <rect x={MOBILE_LAYOUT.input.x + 150} y={MOBILE_LAYOUT.input.startY + 2 * (MOBILE_LAYOUT.input.h + MOBILE_LAYOUT.input.gap) + 8} width="118" height="22" rx="11" fill="#5C1A24" fillOpacity="0.45" stroke="#FFB4B4" strokeOpacity="0.45" />
+            <text x={MOBILE_LAYOUT.input.x + 209} y={MOBILE_LAYOUT.input.startY + 2 * (MOBILE_LAYOUT.input.h + MOBILE_LAYOUT.input.gap) + 23} fill="#FFB4B4" fontSize="13" fontWeight="500" textAnchor="middle">Rule-based (V1)</text>
             <text x={MOBILE_LAYOUT.input.x + 12} y={MOBILE_LAYOUT.input.startY + 2 * (MOBILE_LAYOUT.input.h + MOBILE_LAYOUT.input.gap) + 44} fill="#D8D3D0" fontSize="13">Rotation &amp; orientation</text>
           </g>
 
@@ -1234,7 +1230,7 @@ export const AriaWorkflowAnimation: React.FC = () => {
       </div>
 
       {/* Caption */}
-      <p className="mt-4 text-center font-glacial text-[13px] text-[#D8D3D0]/80">
+      <p className="mt-4 text-center font-body text-[13px] text-[#D8D3D0]/80">
         Illustrative simulation, not live data.
       </p>
     </div>

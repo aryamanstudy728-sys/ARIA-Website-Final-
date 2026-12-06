@@ -1,7 +1,7 @@
 import React from 'react';
 import { Navbar } from '../components/Navbar';
 import { Footer } from '../components/Footer';
-import { founders } from '../data/founders';
+import { founders, websiteCredit } from '../data/founders';
 
 export const AboutUs: React.FC = () => {
   const [isTimelineVisible, setIsTimelineVisible] = React.useState(false);
@@ -45,11 +45,11 @@ export const AboutUs: React.FC = () => {
               Building safety that doesn't wait for you to <span className="text-[#5C1A24] font-[inherit]">ask for help.</span>
             </h1>
             <div className="w-[48px] h-[3px] mx-auto my-5 rounded-full bg-[#5C1A24]" aria-hidden="true"></div>
-            <p className="font-glacial text-xl md:text-2xl text-[#2A2224] max-w-3xl mx-auto mb-5 leading-relaxed text-balance">
+            <p className="font-body text-xl md:text-2xl text-[#2A2224] max-w-3xl mx-auto mb-5 leading-relaxed text-balance">
               ARIA exists to address a simple but important gap in personal safety: in a real emergency, a person
               may not always have the time, ability, or opportunity to manually press an SOS button.
             </p>
-            <p className="font-glacial text-lg md:text-xl text-[#5A4A4D] max-w-3xl mx-auto leading-relaxed text-balance">
+            <p className="font-body text-lg md:text-xl text-[#5A4A4D] max-w-3xl mx-auto leading-relaxed text-balance">
               We are building ARIA as an AI-powered personal safety platform that can identify potential emergency
               situations using signals such as voice, movement, and contextual information, and help initiate an
               appropriate response.
@@ -73,7 +73,7 @@ export const AboutUs: React.FC = () => {
             {/* Section Heading above two columns */}
             <h2
               id="our-journey-heading"
-              className="font-['Poppins',sans-serif] text-headline-lg font-semibold text-primary mb-8 md:mb-10 scroll-margin-[76px] sm:scroll-margin-16"
+              className="font-heading text-headline-lg font-semibold text-primary mb-8 md:mb-10 scroll-margin-[76px] sm:scroll-margin-16"
             >
               Our Journey
             </h2>
@@ -82,7 +82,7 @@ export const AboutUs: React.FC = () => {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 mb-12 md:mb-16">
               {/* Left Column: First Paragraph */}
               <div className="flex items-start">
-                <p className="font-glacial text-[18px] leading-[1.65] text-[#D8D3D0] m-0">
+                <p className="font-body text-[15px] md:text-[18px] leading-[1.65] text-[#D8D3D0] m-0">
                   ARIA started as an idea focused on making emergency assistance more accessible and responsive.
                   From the initial concept, we progressed to building an MVP, participating in innovation programs
                   and competitions, and validating the idea through practical development.
@@ -94,7 +94,7 @@ export const AboutUs: React.FC = () => {
                 <p
                   className="m-0 md:text-[22px] text-[20px]"
                   style={{
-                    fontFamily: "'Poppins', sans-serif",
+                    fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif",
                     fontWeight: 400,
                     fontSize: undefined,
                     lineHeight: 1.5,
@@ -134,7 +134,7 @@ export const AboutUs: React.FC = () => {
                   className="absolute bottom-[calc(100%+10px)] left-1/2 -translate-x-1/2"
                   style={{ minWidth: 'max-content' }}
                 >
-                  <div className="relative bg-[#49131C] text-[#ffb2b8] border border-[#ffb2b8]/60 px-2.5 py-0.5 rounded-full text-[12px] font-['Poppins',sans-serif] font-medium whitespace-nowrap shadow-md">
+                  <div className="relative bg-[#49131C] text-[#ffb2b8] border border-[#ffb2b8]/60 px-2.5 py-0.5 rounded-full text-[12px] font-heading font-medium whitespace-nowrap shadow-md">
                     <span>We are here</span>
                     {/* Small caret pointing down */}
                     <span
@@ -169,12 +169,12 @@ export const AboutUs: React.FC = () => {
                   {/* Title (16px below node) & Status (8px below title) */}
                   <div className="w-full px-2 mt-4 grid grid-rows-[56px_auto] gap-2 text-center">
                     <div className="flex items-start justify-center">
-                      <h3 className="font-['Poppins',sans-serif] font-semibold text-[18px] md:text-[19px] text-[#F2EDE9] leading-snug">
+                      <h3 className="font-heading font-semibold text-[18px] md:text-[19px] text-[#F2EDE9] leading-snug">
                         Idea
                       </h3>
                     </div>
                     <div>
-                      <p className="font-['Poppins',sans-serif] font-medium text-[13px] tracking-normal text-[#ffb2b8] m-0">
+                      <p className="font-heading font-medium text-[13px] tracking-normal text-[#ffb2b8] m-0">
                         Completed
                       </p>
                     </div>
@@ -195,12 +195,12 @@ export const AboutUs: React.FC = () => {
                   </div>
                   <div className="w-full px-2 mt-4 grid grid-rows-[56px_auto] gap-2 text-center">
                     <div className="flex items-start justify-center">
-                      <h3 className="font-['Poppins',sans-serif] font-semibold text-[18px] md:text-[19px] text-[#F2EDE9] leading-snug">
+                      <h3 className="font-heading font-semibold text-[18px] md:text-[19px] text-[#F2EDE9] leading-snug">
                         MVP Build
                       </h3>
                     </div>
                     <div>
-                      <p className="font-['Poppins',sans-serif] font-medium text-[13px] tracking-normal text-[#ffb2b8] m-0">
+                      <p className="font-heading font-medium text-[13px] tracking-normal text-[#ffb2b8] m-0">
                         Completed
                       </p>
                     </div>
@@ -221,12 +221,12 @@ export const AboutUs: React.FC = () => {
                   </div>
                   <div className="w-full px-2 mt-4 grid grid-rows-[56px_auto] gap-2 text-center">
                     <div className="flex items-start justify-center">
-                      <h3 className="font-['Poppins',sans-serif] font-semibold text-[18px] md:text-[19px] text-[#F2EDE9] leading-snug">
+                      <h3 className="font-heading font-semibold text-[18px] md:text-[19px] text-[#F2EDE9] leading-snug">
                         Innovation Programs &amp; Competitions
                       </h3>
                     </div>
                     <div>
-                      <p className="font-['Poppins',sans-serif] font-medium text-[13px] tracking-normal text-[#ffb2b8] m-0">
+                      <p className="font-heading font-medium text-[13px] tracking-normal text-[#ffb2b8] m-0">
                         Completed
                       </p>
                     </div>
@@ -243,12 +243,12 @@ export const AboutUs: React.FC = () => {
                   </div>
                   <div className="w-full px-2 mt-4 grid grid-rows-[56px_auto] gap-2 text-center">
                     <div className="flex items-start justify-center">
-                      <h3 className="font-['Poppins',sans-serif] font-semibold text-[18px] md:text-[19px] text-[#F2EDE9] leading-snug">
+                      <h3 className="font-heading font-semibold text-[18px] md:text-[19px] text-[#F2EDE9] leading-snug">
                         Pilot Deployment
                       </h3>
                     </div>
                     <div>
-                      <p className="font-['Poppins',sans-serif] font-medium text-[13px] tracking-normal text-[#D8D3D0] m-0">
+                      <p className="font-heading font-medium text-[13px] tracking-normal text-[#D8D3D0] m-0">
                         Next
                       </p>
                     </div>
@@ -288,10 +288,10 @@ export const AboutUs: React.FC = () => {
                     </span>
                   </div>
                   <div>
-                    <h3 className="font-['Poppins',sans-serif] font-semibold text-[18px] text-[#F2EDE9]">
+                    <h3 className="font-heading font-semibold text-[18px] text-[#F2EDE9]">
                       Idea
                     </h3>
-                    <p className="font-['Poppins',sans-serif] font-medium text-[16px] text-[#ffb2b8] mt-2">
+                    <p className="font-heading font-medium text-[16px] text-[#ffb2b8] mt-2">
                       Completed
                     </p>
                   </div>
@@ -308,10 +308,10 @@ export const AboutUs: React.FC = () => {
                     </span>
                   </div>
                   <div>
-                    <h3 className="font-['Poppins',sans-serif] font-semibold text-[18px] text-[#F2EDE9]">
+                    <h3 className="font-heading font-semibold text-[18px] text-[#F2EDE9]">
                       MVP Build
                     </h3>
-                    <p className="font-['Poppins',sans-serif] font-medium text-[16px] text-[#ffb2b8] mt-2">
+                    <p className="font-heading font-medium text-[16px] text-[#ffb2b8] mt-2">
                       Completed
                     </p>
                   </div>
@@ -328,10 +328,10 @@ export const AboutUs: React.FC = () => {
                     </span>
                   </div>
                   <div>
-                    <h3 className="font-['Poppins',sans-serif] font-semibold text-[18px] text-[#F2EDE9] leading-snug">
+                    <h3 className="font-heading font-semibold text-[18px] text-[#F2EDE9] leading-snug">
                       Innovation Programs &amp; Competitions
                     </h3>
-                    <p className="font-['Poppins',sans-serif] font-medium text-[16px] text-[#ffb2b8] mt-2">
+                    <p className="font-heading font-medium text-[16px] text-[#ffb2b8] mt-2">
                       Completed
                     </p>
                   </div>
@@ -343,7 +343,7 @@ export const AboutUs: React.FC = () => {
                     className="absolute -left-[48px] top-1/2 -translate-y-1/2 w-5 h-5 rounded-full bg-[#ffb2b8] shadow-[0_0_12px_rgba(255,178,184,0.7)] ring-4 ring-[#0C0A0B] flex-shrink-0 z-20"
                     aria-hidden="true"
                   />
-                  <div className="inline-flex items-center gap-1.5 bg-[#49131C] text-[#ffb2b8] border border-[#ffb2b8]/60 px-3 py-1 rounded-full text-[13px] font-['Poppins',sans-serif] font-medium shadow-md">
+                  <div className="inline-flex items-center gap-1.5 bg-[#49131C] text-[#ffb2b8] border border-[#ffb2b8]/60 px-3 py-1 rounded-full text-[13px] font-heading font-medium shadow-md">
                     <span>We are here</span>
                   </div>
                 </li>
@@ -355,10 +355,10 @@ export const AboutUs: React.FC = () => {
                     aria-hidden="true"
                   />
                   <div>
-                    <h3 className="font-['Poppins',sans-serif] font-semibold text-[18px] text-[#F2EDE9]">
+                    <h3 className="font-heading font-semibold text-[18px] text-[#F2EDE9]">
                       Pilot Deployment
                     </h3>
-                    <p className="font-['Poppins',sans-serif] font-medium text-[16px] text-[#D8D3D0] mt-2">
+                    <p className="font-heading font-medium text-[16px] text-[#D8D3D0] mt-2">
                       Next
                     </p>
                   </div>
@@ -374,7 +374,7 @@ export const AboutUs: React.FC = () => {
             <h2 className="font-headline-lg text-headline-lg text-[#0C0A0B] mb-2">
               The Founders
             </h2>
-            <p className="font-glacial text-body-md text-[#2C292A] mb-8 md:mb-12">
+            <p className="font-body text-body-md text-[#2C292A] mb-8 md:mb-12">
               ARIA is being built by — select a founder to view their LinkedIn:
             </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-8 md:gap-4 mb-8 md:mb-12">
@@ -408,10 +408,50 @@ export const AboutUs: React.FC = () => {
                 </a>
               ))}
             </div>
-            <p className="font-glacial text-body-md text-[#2C292A] max-w-2xl mx-auto italic leading-relaxed">
+            <p className="font-quote text-[18px] md:text-[19px] text-[#2C292A] max-w-2xl mx-auto italic leading-[1.6]">
               "We are a student-led founding team combining interests in technology, AI, product development,
               and entrepreneurship."
             </p>
+
+            {/* Website Credit */}
+            <div className="mt-12 md:mt-16 max-w-xl mx-auto bg-[#FFFFFF]/55 border border-[#5C1A24]/15 rounded-xl p-6 md:p-8 flex flex-col items-center text-center min-[380px]:flex-row min-[380px]:items-center min-[380px]:text-left gap-5 md:gap-6">
+              <div className="w-20 h-20 md:w-24 md:h-24 rounded-full overflow-hidden shrink-0 border border-[#5C1A24]/15">
+                <img
+                  src={websiteCredit.photo}
+                  alt={websiteCredit.name}
+                  className="w-full h-full object-cover object-[center_20%]"
+                  width="96"
+                  height="96"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div className="min-w-0 flex-1">
+                <p className="font-label-sm text-label-sm text-[#5A4A4D] uppercase tracking-[0.08em] leading-[1.4]">
+                  {websiteCredit.label}
+                </p>
+                <h3 className="font-body text-[16px] md:text-[18px] font-semibold text-[#0C0A0B] leading-[1.4] mt-1">
+                  {websiteCredit.name}
+                </h3>
+                <p className="font-body text-[15px] text-[#4A3E41] leading-[1.6] mt-2">
+                  {websiteCredit.note}
+                </p>
+                <div className="mt-3">
+                  <a
+                    href={websiteCredit.linkedin}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Aryaman Sharma on LinkedIn (opens in a new tab)"
+                    className="group inline-flex items-center justify-center min-[380px]:justify-start gap-2 min-h-[44px] px-1 -mx-1 -my-2 text-label-sm font-label-sm text-burgundy no-underline focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded"
+                  >
+                    <span className="material-symbols-outlined text-base no-underline" aria-hidden="true">work</span>
+                    <span className="underline-offset-4 decoration-1 group-hover:underline group-focus-visible:underline">
+                      LinkedIn
+                    </span>
+                  </a>
+                </div>
+              </div>
+            </div>
           </div>
         </section>
       </main>

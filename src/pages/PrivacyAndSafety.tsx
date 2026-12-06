@@ -12,15 +12,15 @@ export const PrivacyAndSafety: React.FC = () => {
         <header className="w-full bg-cream text-surface pt-12 pb-12 lg:pt-[72px] lg:pb-[80px] relative overflow-hidden">
           <div className="absolute inset-0 -z-10 pointer-events-none bg-[radial-gradient(circle,_rgba(92,26,36,0.05)_0%_,_transparent_70%)]" aria-hidden="true"></div>
           <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10 relative z-10">
-            <p className="text-burgundy font-['Poppins',sans-serif] font-semibold text-[12px] md:text-[13px] uppercase tracking-[0.12em] mb-4">
+            <p className="text-burgundy font-heading font-semibold text-[12px] md:text-[13px] uppercase tracking-[0.12em] mb-4">
               PRIVACY &amp; SAFETY
             </p>
-            <h1 className="font-['Poppins',sans-serif] font-bold text-[#0C0A0B] mb-6 tracking-[-0.02em] leading-[1.1] lg:whitespace-nowrap" style={{ fontSize: 'clamp(1.85rem, 6.5vw, 3.5rem)' }}>
+            <h1 className="font-heading font-bold text-[#0C0A0B] mb-6 tracking-[-0.02em] leading-[1.1] lg:whitespace-nowrap" style={{ fontSize: 'clamp(1.85rem, 6.5vw, 3.5rem)' }}>
               Built for safety.<br />
               <span className="text-[#5C1A24]">Designed with privacy in mind.</span>
             </h1>
             <div className="w-[48px] h-[3px] mt-5 mb-5 rounded-full bg-[#5C1A24]" aria-hidden="true"></div>
-            <p className="font-['Glacial_Indifference','DM_Sans','Poppins',system-ui,sans-serif] text-[18px] sm:text-[20px] md:text-[22px] text-[#4A3E41] max-w-[700px] leading-[1.6]">
+            <p className="font-body text-[18px] sm:text-[20px] md:text-[22px] text-[#4A3E41] max-w-[700px] leading-[1.6]">
               ARIA is an AI-powered personal safety platform designed to detect potential emergencies when a user
               may not be able to manually trigger an SOS. We believe safety technology should be effective
               without unnecessarily compromising user privacy.
@@ -43,10 +43,10 @@ export const PrivacyAndSafety: React.FC = () => {
           {/* What ARIA May Process */}
           <section className="py-12 lg:py-[72px] border-b border-outline-variant/30 scroll-margin-[76px] sm:scroll-margin-16" aria-labelledby="what-aria-processes">
             <div className="w-full">
-              <h2 id="what-aria-processes" className="font-['Poppins',sans-serif] font-semibold leading-[1.2] text-left text-[#F2EDE9] text-balance mb-[12px] scroll-margin-[76px] sm:scroll-margin-16" style={{ fontSize: 'clamp(1.75rem, 3vw, 2.25rem)' }}>
+              <h2 id="what-aria-processes" className="font-heading font-semibold leading-[1.2] text-left text-[#F2EDE9] text-balance mb-[12px] scroll-margin-[76px] sm:scroll-margin-16" style={{ fontSize: 'clamp(1.75rem, 3vw, 2.25rem)' }}>
                 What ARIA May Process
               </h2>
-              <p className="font-['Glacial_Indifference','DM_Sans','Poppins',system-ui,sans-serif] text-[18px] text-[#D8D3D0] leading-[1.6] text-left text-balance mb-[28px]">
+              <p className="font-body text-[15px] md:text-[18px] text-[#D8D3D0] leading-[1.6] text-left text-balance mb-[28px]">
                 Depending on the features enabled and permissions granted, ARIA may process:
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-[20px]">
@@ -79,15 +79,15 @@ export const PrivacyAndSafety: React.FC = () => {
                     <div className="h-[52px] w-[52px] shrink-0 rounded-[12px] bg-[#5C1A24]/25 flex items-center justify-center mb-4">
                       <span className="material-symbols-outlined text-[#FFB4B4] text-[26px] leading-none" aria-hidden="true">{item.icon}</span>
                     </div>
-                    <h3 className="font-['Poppins',sans-serif] font-semibold text-[19px] text-[#F2EDE9] tracking-normal mb-[6px] leading-snug">{item.title}</h3>
-                    <p className="font-['Glacial_Indifference','DM_Sans','Poppins',system-ui,sans-serif] text-[17px] text-[#D8D3D0] leading-[1.6] mb-0">{item.desc}</p>
+                    <h3 className="font-heading font-semibold text-[19px] text-[#F2EDE9] tracking-normal mb-[6px] leading-snug">{item.title}</h3>
+                    <p className="font-body text-[15px] md:text-[17px] text-[#D8D3D0] leading-[1.6] mb-0">{item.desc}</p>
                   </div>
                 ))}
               </div>
               <div className="mt-[28px]">
                 <div className="bg-[#49131C]/50 border-l-4 border-l-[#FFB4B4] rounded-[16px] py-6 px-7 flex items-start gap-4 w-full">
                   <span className="material-symbols-outlined text-[#FFB4B4] text-[24px] leading-none shrink-0" aria-hidden="true">shield</span>
-                  <p className="font-['Glacial_Indifference','DM_Sans','Poppins',system-ui,sans-serif] text-[18px] text-[#F2EDE9] leading-[1.6] mb-0">
+                  <p className="font-body text-[15px] md:text-[18px] text-[#F2EDE9] leading-[1.6] mb-0">
                     We aim to follow a data-minimization approach—collecting and retaining only information necessary for the intended functionality.
                   </p>
                 </div>
@@ -97,10 +97,10 @@ export const PrivacyAndSafety: React.FC = () => {
 
           {/* How We Handle Data */}
           <section className="py-12 border-b border-outline-variant/30" aria-labelledby="how-we-handle-data">
-            <h2 id="how-we-handle-data" className="font-['Poppins',sans-serif] font-semibold text-[clamp(1.75rem,3.5vw,2.25rem)] text-[#F2EDE9] mb-3 tracking-normal scroll-margin-[76px] sm:scroll-margin-16">
+            <h2 id="how-we-handle-data" className="font-heading font-semibold text-[clamp(1.75rem,3.5vw,2.25rem)] text-[#F2EDE9] mb-3 tracking-normal scroll-margin-[76px] sm:scroll-margin-16">
               How We Handle Data
             </h2>
-            <p className="font-['Glacial_Indifference','DM_Sans','Poppins',system-ui,sans-serif] text-[18px] text-[#D8D3D0] mb-6 max-w-[70ch]">
+            <p className="font-body text-[15px] md:text-[18px] text-[#D8D3D0] mb-6 max-w-[70ch]">
               ARIA is being designed with privacy-first principles, including:
             </p>
             <div className="w-full mb-6">
@@ -121,7 +121,7 @@ export const PrivacyAndSafety: React.FC = () => {
                         check
                       </span>
                     </div>
-                    <span className="font-['Glacial_Indifference','DM_Sans','Poppins',system-ui,sans-serif] text-[18px] leading-[1.6] text-[#D8D3D0]">
+                    <span className="font-body text-[15px] md:text-[18px] leading-[1.6] text-[#D8D3D0]">
                       {item}
                     </span>
                   </div>
@@ -129,7 +129,7 @@ export const PrivacyAndSafety: React.FC = () => {
                 </div>
               ))}
             </div>
-            <p className="font-['Glacial_Indifference','DM_Sans','Poppins',system-ui,sans-serif] text-[18px] leading-[1.6] text-[#D8D3D0] w-full">
+            <p className="font-body text-[15px] md:text-[18px] leading-[1.6] text-[#D8D3D0] w-full">
               Where third-party services are required for infrastructure, AI processing, notifications, or other functionality, only the information necessary for that service will be shared.
             </p>
           </section>
@@ -138,13 +138,13 @@ export const PrivacyAndSafety: React.FC = () => {
           <section className="py-12 lg:py-10 border-b border-outline-variant/30" aria-labelledby="user-control">
             <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6 lg:gap-12">
               <div className="space-y-4 lg:flex-1 lg:max-w-[60%] min-w-0">
-                <h2 id="user-control" className="font-['Poppins',sans-serif] font-semibold text-[clamp(1.75rem,3.5vw,2.25rem)] text-[#F2EDE9] tracking-normal scroll-margin-[76px] sm:scroll-margin-16">
+                <h2 id="user-control" className="font-heading font-semibold text-[clamp(1.75rem,3.5vw,2.25rem)] text-[#F2EDE9] tracking-normal scroll-margin-[76px] sm:scroll-margin-16">
                   User Control
                 </h2>
-                <p className="font-['Glacial_Indifference','DM_Sans','Poppins',system-ui,sans-serif] text-[18px] leading-[1.6] text-[#D8D3D0] max-w-[70ch]">
+                <p className="font-body text-[15px] md:text-[18px] leading-[1.6] text-[#D8D3D0] max-w-[70ch]">
                   ARIA’s functionality may require permissions such as microphone, location, motion sensors, and notifications. Users remain in control of these permissions through their device settings.
                 </p>
-                <p className="font-['Glacial_Indifference','DM_Sans','Poppins',system-ui,sans-serif] text-[18px] leading-[1.6] text-[#D8D3D0] max-w-[70ch]">
+                <p className="font-body text-[15px] md:text-[18px] leading-[1.6] text-[#D8D3D0] max-w-[70ch]">
                   ARIA will not treat permission to use one feature as permission to collect unrelated information.
                 </p>
               </div>
@@ -162,7 +162,7 @@ export const PrivacyAndSafety: React.FC = () => {
                           <div className="w-8 h-8 rounded-lg bg-[#5C1A24]/30 border border-[#5C1A24]/50 flex items-center justify-center flex-shrink-0">
                             <span className="material-symbols-outlined text-[#ffb2b8] !text-[16px] leading-none">{item.icon}</span>
                           </div>
-                          <span className="font-['Poppins',sans-serif] font-medium text-[15px] leading-none text-[#F2EDE9]">{item.label}</span>
+                          <span className="font-heading font-medium text-[15px] leading-none text-[#F2EDE9]">{item.label}</span>
                         </div>
                         <div className="w-9 h-5 bg-primary rounded-full p-0.5 flex items-center justify-end flex-shrink-0" aria-hidden="true">
                           <div className="w-4 h-4 bg-[#F2EDE9] rounded-full"></div>
@@ -171,7 +171,7 @@ export const PrivacyAndSafety: React.FC = () => {
                     ))}
                   </div>
                   <div className="px-4 py-2 bg-surface-container-high text-center">
-                    <p className="text-[13px] text-[#D8D3D0] font-['Glacial_Indifference','DM_Sans','Poppins',system-ui,sans-serif]">Illustration of device permission settings.</p>
+                    <p className="text-[13px] text-[#D8D3D0] font-body">Illustration of device permission settings.</p>
                   </div>
                 </div>
               </div>
@@ -181,7 +181,7 @@ export const PrivacyAndSafety: React.FC = () => {
           {/* Responsible AI */}
           <section className="py-12 lg:py-[72px] border-b border-outline-variant/30" aria-labelledby="responsible-ai">
             <div className="w-full">
-              <h2 id="responsible-ai" className="font-['Poppins',sans-serif] font-semibold leading-[1.2] text-left text-[#F2EDE9] text-balance mb-[24px] scroll-margin-[76px] sm:scroll-margin-16" style={{ fontSize: 'clamp(1.75rem, 3vw, 2.25rem)' }}>
+              <h2 id="responsible-ai" className="font-heading font-semibold leading-[1.2] text-left text-[#F2EDE9] text-balance mb-[24px] scroll-margin-[76px] sm:scroll-margin-16" style={{ fontSize: 'clamp(1.75rem, 3vw, 2.25rem)' }}>
                 Responsible AI
               </h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-[20px] items-stretch">
@@ -191,11 +191,11 @@ export const PrivacyAndSafety: React.FC = () => {
                   <div className="h-11 w-11 shrink-0 rounded-[12px] bg-[#5C1A24]/25 flex items-center justify-center mb-4">
                     <span className="material-symbols-outlined text-[#FFB4B4] text-[22px] leading-none" aria-hidden="true">warning</span>
                   </div>
-                  <p className="font-['Poppins',sans-serif] font-semibold text-[12px] text-[#FFB4B4]/80 tracking-[0.12em] uppercase mb-[12px]">
+                  <p className="font-heading font-semibold text-[12px] text-[#FFB4B4]/80 tracking-[0.12em] uppercase mb-[12px]">
                     THE LIMITATION
                   </p>
-                  <p className="font-['Glacial_Indifference','DM_Sans','Poppins',system-ui,sans-serif] text-[18px] text-[#D8D3D0] leading-[1.65] text-pretty mb-0">
-                    ARIA’s AI-assisted detection is <span className="font-['Poppins',sans-serif] font-semibold text-[#F2EDE9]">not infallible</span>. False positives and false negatives are possible.
+                  <p className="font-body text-[15px] md:text-[18px] text-[#D8D3D0] leading-[1.65] text-pretty mb-0">
+                    ARIA’s AI-assisted detection is <span className="font-semibold text-[#F2EDE9]">not infallible</span>. False positives and false negatives are possible.
                   </p>
                 </div>
                 <div
@@ -204,10 +204,10 @@ export const PrivacyAndSafety: React.FC = () => {
                   <div className="h-11 w-11 shrink-0 rounded-[12px] bg-[#5C1A24]/25 flex items-center justify-center mb-4">
                     <span className="material-symbols-outlined text-[#FFB4B4] text-[22px] leading-none" aria-hidden="true">layers</span>
                   </div>
-                  <p className="font-['Poppins',sans-serif] font-semibold text-[12px] text-[#FFB4B4]/80 tracking-[0.12em] uppercase mb-[12px]">
+                  <p className="font-heading font-semibold text-[12px] text-[#FFB4B4]/80 tracking-[0.12em] uppercase mb-[12px]">
                     HOW WE REDUCE IT
                   </p>
-                  <p className="font-['Glacial_Indifference','DM_Sans','Poppins',system-ui,sans-serif] text-[18px] text-[#D8D3D0] leading-[1.65] text-pretty mb-0">
+                  <p className="font-body text-[15px] md:text-[18px] text-[#D8D3D0] leading-[1.65] text-pretty mb-0">
                     To improve reliability, ARIA combines multiple signals—including voice, movement, and contextual information—rather than relying on a single indicator wherever possible. Our models and thresholds will be continuously tested and validated as the product develops.
                   </p>
                 </div>
@@ -217,10 +217,10 @@ export const PrivacyAndSafety: React.FC = () => {
 
           {/* Known Limitations */}
           <section className="py-12 border-b border-outline-variant/30" aria-labelledby="known-limitations">
-            <h2 id="known-limitations" className="font-['Poppins',sans-serif] font-semibold text-[clamp(1.75rem,3.5vw,2.25rem)] text-[#F2EDE9] mb-3 tracking-normal scroll-margin-[76px] sm:scroll-margin-16">
+            <h2 id="known-limitations" className="font-heading font-semibold text-[clamp(1.75rem,3.5vw,2.25rem)] text-[#F2EDE9] mb-3 tracking-normal scroll-margin-[76px] sm:scroll-margin-16">
               Known Limitations
             </h2>
-            <p className="font-['Glacial_Indifference','DM_Sans','Poppins',system-ui,sans-serif] text-[18px] text-[#D8D3D0] mb-6 max-w-[70ch]">
+            <p className="font-body text-[15px] md:text-[18px] text-[#D8D3D0] mb-6 max-w-[70ch]">
               ARIA’s ability to detect and respond to an emergency can be affected by:
             </p>
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-x-6 gap-y-3 w-full">
@@ -234,7 +234,7 @@ export const PrivacyAndSafety: React.FC = () => {
               ].map((item) => (
                 <div key={item} className="flex items-start gap-2 min-w-0">
                   <span className="text-[#6B6B6B] text-[18px] leading-[1.6] mt-0.5 shrink-0" aria-hidden="true">—</span>
-                  <span className="font-['Glacial_Indifference','DM_Sans','Poppins',system-ui,sans-serif] text-[18px] leading-[1.6] text-[#D8D3D0] lg:whitespace-nowrap">
+                  <span className="font-body text-[15px] md:text-[18px] leading-[1.6] text-[#D8D3D0] lg:whitespace-nowrap">
                     {item}
                   </span>
                 </div>
@@ -249,15 +249,15 @@ export const PrivacyAndSafety: React.FC = () => {
                 <div className="w-10 h-10 rounded-full bg-[#5C1A24] flex items-center justify-center flex-shrink-0">
                   <span className="material-symbols-outlined text-[#ffb2b8] text-[22px]" aria-hidden="true">warning</span>
                 </div>
-                <h2 id="disclaimer" className="font-['Poppins',sans-serif] font-semibold text-[22px] sm:text-[24px] md:text-[28px] text-[#F2EDE9] leading-[1.3] scroll-margin-[76px] sm:scroll-margin-16">
+                <h2 id="disclaimer" className="font-heading font-semibold text-[22px] sm:text-[24px] md:text-[28px] text-[#F2EDE9] leading-[1.3] scroll-margin-[76px] sm:scroll-margin-16">
                   ARIA Does Not Replace Emergency Services
                 </h2>
               </div>
               <div className="space-y-4 pl-0 md:pl-14">
-                <p className="font-['Glacial_Indifference','DM_Sans','Poppins',system-ui,sans-serif] text-[18px] leading-[1.6] text-[#D8D3D0] max-w-[75ch]">
+                <p className="font-body text-[15px] md:text-[18px] leading-[1.6] text-[#D8D3D0] max-w-[75ch]">
                   ARIA is an assistance layer, not a replacement for emergency responders.
                 </p>
-                <p className="font-['Glacial_Indifference','DM_Sans','Poppins',system-ui,sans-serif] text-[18px] leading-[1.6] text-[#D8D3D0] max-w-[75ch]">
+                <p className="font-body text-[15px] md:text-[18px] leading-[1.6] text-[#D8D3D0] max-w-[75ch]">
                   ARIA cannot guarantee that every emergency will be detected or that an emergency response will always be successful. Users should continue to rely on official emergency services and established safety procedures whenever necessary.
                 </p>
               </div>
@@ -268,7 +268,7 @@ export const PrivacyAndSafety: React.FC = () => {
         {/* Closing principle band */}
         <section className="w-full bg-cream text-surface py-12 lg:py-14">
           <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10 text-center">
-            <h2 className="font-['Poppins',sans-serif] text-[28px] md:text-[36px] lg:text-[40px] font-semibold text-[#0C0A0B] mb-0 leading-[1.15]" style={{ textWrap: 'balance' }}>
+            <h2 className="font-heading text-[28px] md:text-[36px] lg:text-[40px] font-semibold text-[#0C0A0B] mb-0 leading-[1.15]" style={{ textWrap: 'balance' }}>
               Our principle:{' '}
               <span className="text-burgundy">Collect less.</span>{' '}
               <span className="text-burgundy">Protect better.</span>{' '}

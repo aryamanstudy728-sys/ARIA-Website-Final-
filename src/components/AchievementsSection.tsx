@@ -10,7 +10,7 @@ import type { Achievement, ProofImage } from '../data/achievements';
  *  make its height depend on the row it is sizing). */
 const AchievementCard: React.FC<{ achievement: Achievement }> = ({ achievement }) => (
   <article className="flex w-[85vw] max-w-[340px] shrink-0 flex-col rounded-lg border border-outline-variant bg-surface-container-high p-6 transition-colors duration-300 hover:border-primary">
-    <div className="mb-6 flex h-28 items-center justify-center rounded bg-[#0C0A0B] p-4">
+    <div className="mb-6 flex min-h-28 items-center justify-center rounded bg-[#0C0A0B] p-4">
       <img
         src={achievement.logo}
         alt={`${achievement.title} logo`}
@@ -19,12 +19,12 @@ const AchievementCard: React.FC<{ achievement: Achievement }> = ({ achievement }
         loading="lazy"
         decoding="async"
         draggable={false}
-        className="h-full w-full object-contain"
+        className="h-auto max-h-20 w-auto max-w-full object-contain"
       />
     </div>
-    <h3 className="mb-4 font-body-md text-[20px] font-medium leading-snug text-on-surface">{achievement.title}</h3>
-    <p className="font-glacial text-base leading-[1.6] text-[#D8D3D0]">{achievement.description}</p>
-    <p className="mt-auto pt-6 font-glacial text-[13px] uppercase leading-[1.6] tracking-[0.08em] text-secondary">
+    <h3 className="mb-4 font-heading text-[20px] font-medium leading-snug text-on-surface">{achievement.title}</h3>
+    <p className="font-body text-[15px] md:text-base leading-[1.6] text-[#D8D3D0]">{achievement.description}</p>
+    <p className="mt-auto pt-6 font-body text-[13px] uppercase leading-[1.6] tracking-[0.08em] text-secondary">
       {achievement.caption}
     </p>
   </article>
@@ -39,6 +39,18 @@ const ProofFrame: React.FC<{
   onOpen: (index: number) => void;
 }> = ({ image, index, isCopy, onOpen }) => {
   const isCertificate = image.kind === 'certificate';
+  const useContain = isCertificate || image.fit === 'contain';
+  const hasCustomBg = Boolean(image.bgColor);
+
+  const imgStyle: React.CSSProperties | undefined = hasCustomBg
+    ? {
+        maskImage: 'linear-gradient(to right, transparent 0%, #000 10%, #000 90%, transparent 100%)',
+        WebkitMaskImage:
+          'linear-gradient(to right, transparent 0%, #000 10%, #000 90%, transparent 100%)',
+      }
+    : useContain
+      ? undefined
+      : { objectPosition: image.objectPosition ?? 'center 30%' };
 
   return (
     <button
@@ -50,7 +62,10 @@ const ProofFrame: React.FC<{
         isCertificate ? 'max-w-[420px]' : 'max-w-[360px]'
       }`}
     >
-      <span className={`block h-full w-full bg-[#0C0A0B] ${isCertificate ? 'p-3' : ''}`}>
+      <span
+        className={`block h-full w-full ${hasCustomBg ? '' : 'bg-[#0C0A0B]'} ${isCertificate ? 'p-3' : ''}`}
+        style={image.bgColor ? { backgroundColor: image.bgColor } : undefined}
+      >
         <img
           src={image.src}
           alt={image.alt}
@@ -59,8 +74,8 @@ const ProofFrame: React.FC<{
           loading="lazy"
           decoding="async"
           draggable={false}
-          className={`h-full w-full ${isCertificate ? 'object-contain' : 'object-cover'}`}
-          style={isCertificate ? undefined : { objectPosition: 'center 30%' }}
+          className={`h-full w-full ${useContain ? 'object-contain object-center' : 'object-cover'}`}
+          style={imgStyle}
         />
       </span>
     </button>

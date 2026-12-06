@@ -28,7 +28,7 @@ export const Home: React.FC = () => {
               Intelligent Safety.<br />
               <span className="text-primary">Faster Response.</span>
             </h1>
-            <p className="font-glacial text-body-lg text-on-surface-variant max-w-xl mt-6 leading-[1.6]">
+            <p className="font-body text-body-lg text-on-surface-variant max-w-xl mt-6 leading-[1.6]">
               ARIA is an AI-powered real-time incident assistant designed to protect, empower, and support you
               during emergencies, bridging the gap between detection and response.
             </p>
@@ -55,7 +55,7 @@ export const Home: React.FC = () => {
               width="400"
               height="400"
             />
-            <p className="mt-4 md:-mt-12 font-glacial font-semibold italic text-secondary text-xl md:text-[22px] leading-[1.4] text-center max-w-[420px] text-balance">
+            <p className="mt-4 md:-mt-12 font-quote font-medium italic text-secondary text-[18px] md:text-[22px] leading-[1.45] text-center max-w-[420px] text-balance">
               "No woman should ever have to ask for help. ARIA asks for her"
             </p>
           </div>
@@ -66,13 +66,13 @@ export const Home: React.FC = () => {
       <section className="bg-surface text-on-background py-[48px] lg:py-[72px] px-5 sm:px-6 lg:px-10 scroll-margin-[76px] sm:scroll-margin-16" id="how-it-works">
         <div className="max-w-[1200px] mx-auto">
           <div className="text-center">
-            <p className="font-['Poppins',sans-serif] font-semibold text-[12px] md:text-[13px] tracking-[0.12em] text-[#FFB4B4]/80 mb-[12px]">
+            <p className="font-heading font-semibold text-[12px] md:text-[13px] tracking-[0.12em] text-[#FFB4B4]/80 mb-[12px]">
               WHAT ARIA DOES
             </p>
-            <h2 className="font-['Poppins',sans-serif] font-bold leading-[1.15] text-center mb-[16px] text-balance" style={{ fontSize: 'clamp(1.75rem, 4vw, 3.25rem)', color: '#F2EDE9' }}>
+            <h2 className="font-heading font-bold leading-[1.15] text-center mb-[16px] text-balance" style={{ fontSize: 'clamp(1.75rem, 4vw, 3.25rem)', color: '#F2EDE9' }}>
               <span className="text-[#FFB4B4]">A</span>utonomous <span className="text-[#FFB4B4]">R</span>esponse and <span className="text-[#FFB4B4]">I</span>ncident <span className="text-[#FFB4B4]">A</span>ssistance
             </h2>
-            <p className="font-glacial text-[19px] text-[#D8D3D0] leading-[1.6] max-w-[680px] mx-auto text-balance">
+            <p className="font-body text-[15px] md:text-[19px] text-[#D8D3D0] leading-[1.6] max-w-[680px] mx-auto text-balance">
               ARIA monitors in the background, understands what is happening, and helps start the right response, so getting help is possible even when asking for help isn't.
             </p>
             <div className="w-[48px] h-[3px] mx-auto mt-[28px] bg-[#5C1A24]" aria-hidden="true"></div>

@@ -26,7 +26,7 @@ export const PartnerWithUs: React.FC = () => {
           <h1 className="font-display-hero text-[clamp(2rem,8.5vw,3rem)] lg:text-[56px] text-on-background mb-6 md:mb-8 leading-tight">
             Let's Build Safer Response,<br className="hidden md:block" /> Together
           </h1>
-          <p className="text-body-lg font-body-lg text-on-surface-variant max-w-[650px] mx-auto leading-relaxed font-glacial">
+          <p className="text-body-lg font-body-lg text-on-surface-variant max-w-[650px] mx-auto leading-relaxed font-body">
             ARIA is at an early, experimental stage — and that's exactly when the right partners, mentors, and
             early collaborators make the biggest difference. Whether you're an institution, a potential pilot
             partner, a mentor, a contributor, or simply someone who believes in what we're building, we'd like
@@ -36,7 +36,7 @@ export const PartnerWithUs: React.FC = () => {
 
         {/* Partnership Grid */}
         <section className="pt-[64px] pb-[80px] px-5 sm:px-6 lg:px-10 max-w-[1200px] mx-auto">
-          <h2 className="font-['Poppins',sans-serif] font-semibold leading-[1.2] text-center text-[#F2EDE9] text-balance mb-[40px]" style={{ fontSize: 'clamp(1.75rem, 3vw, 2.25rem)' }}>
+          <h2 className="font-heading font-semibold leading-[1.2] text-center text-[#F2EDE9] text-balance mb-[40px]" style={{ fontSize: 'clamp(1.75rem, 3vw, 2.25rem)' }}>
             Who We're Looking to Connect With
           </h2>
           <div className="flex flex-wrap justify-center gap-6 items-stretch">
@@ -54,8 +54,8 @@ export const PartnerWithUs: React.FC = () => {
                 <div className="h-[52px] w-[52px] shrink-0 rounded-[12px] bg-[#5C1A24]/25 flex items-center justify-center mb-[16px]">
                   <span className="material-symbols-outlined text-[#FFB4B4] text-[26px] leading-none" aria-hidden="true">{card.icon}</span>
                 </div>
-                <h3 className="font-['Poppins',sans-serif] font-semibold text-[21px] tracking-normal text-[#F2EDE9] mb-[8px] leading-snug">{card.title}</h3>
-                <p className="font-glacial text-[17px] text-[#D8D3D0] leading-[1.6] text-pretty mb-0">{card.desc}</p>
+                <h3 className="font-heading font-semibold text-[21px] tracking-normal text-[#F2EDE9] mb-[8px] leading-snug">{card.title}</h3>
+                <p className="font-body text-[15px] md:text-[17px] text-[#D8D3D0] leading-[1.6] text-pretty mb-0">{card.desc}</p>
               </div>
             ))}
           </div>
@@ -64,10 +64,10 @@ export const PartnerWithUs: React.FC = () => {
         {/* Contact */}
         <section className="bg-[#0C0A0B] text-[#F2EDE9] pt-[48px] pb-[48px] sm:pt-[72px] sm:pb-[72px] px-5 sm:px-6 lg:px-10 text-center w-full" id="contact">
           <div className="max-w-[1200px] mx-auto">
-            <h2 className="font-['Poppins',sans-serif] font-bold leading-[1.2] text-center text-[#F2EDE9] mb-[40px]" style={{ fontSize: 'clamp(2rem, 4vw, 2.75rem)' }}>
+            <h2 className="font-heading font-bold leading-[1.2] text-center text-[#F2EDE9] mb-[40px]" style={{ fontSize: 'clamp(2rem, 4vw, 2.75rem)' }}>
               Get in Touch
             </h2>
-            <p className="font-glacial text-[18px] text-[#D8D3D0] leading-[1.6] max-w-[640px] mx-auto text-balance mb-[40px]">
+            <p className="font-body text-[15px] md:text-[18px] text-[#D8D3D0] leading-[1.6] max-w-[640px] mx-auto text-balance mb-[40px]">
               Reach out directly — we respond personally to every message.
             </p>
             <div className="grid grid-cols-1 min-[640px]:grid-cols-2 gap-[24px] max-w-[820px] mx-auto items-stretch">
@@ -79,8 +79,8 @@ export const PartnerWithUs: React.FC = () => {
                 <div className="h-[48px] w-[48px] rounded-[12px] bg-[#5C1A24]/25 flex items-center justify-center">
                   <span className="material-symbols-outlined text-[#FFB4B4] text-[24px] leading-none" aria-hidden="true">call</span>
                 </div>
-                <span className="font-['Poppins',sans-serif] font-semibold text-[12px] text-[#FFB4B4]/80 uppercase tracking-[0.12em] leading-none">Phone</span>
-                <span className="mb-[32px] font-['Poppins',sans-serif] font-medium min-[640px]:whitespace-nowrap text-[#F2EDE9]" style={{ fontSize: 'clamp(1.25rem, 2.2vw, 1.5rem)' }}>+91 87657 94481</span>
+                <span className="font-heading font-semibold text-[12px] text-[#FFB4B4]/80 uppercase tracking-[0.12em] leading-none">Phone</span>
+                <span className="mb-[32px] font-heading font-medium min-[640px]:whitespace-nowrap text-[#F2EDE9]" style={{ fontSize: 'clamp(1.25rem, 2.2vw, 1.5rem)' }}>+91 87657 94481</span>
               </a>
               <a
                 href="mailto:aria.safetytech@gmail.com"
@@ -90,18 +90,18 @@ export const PartnerWithUs: React.FC = () => {
                 <div className="h-[48px] w-[48px] rounded-[12px] bg-[#5C1A24]/25 flex items-center justify-center">
                   <span className="material-symbols-outlined text-[#FFB4B4] text-[24px] leading-none" aria-hidden="true">mail</span>
                 </div>
-                <span className="font-['Poppins',sans-serif] font-semibold text-[12px] text-[#FFB4B4]/80 uppercase tracking-[0.12em] leading-none">Email</span>
-                <span className="mb-[32px] font-['Poppins',sans-serif] font-medium min-[640px]:whitespace-nowrap text-[#F2EDE9]" style={{ fontSize: 'clamp(1.25rem, 2.2vw, 1.5rem)' }}>aria.safetytech@gmail.com</span>
+                <span className="font-heading font-semibold text-[12px] text-[#FFB4B4]/80 uppercase tracking-[0.12em] leading-none">Email</span>
+                <span className="mb-[32px] font-heading font-medium min-[640px]:whitespace-nowrap text-[#F2EDE9]" style={{ fontSize: 'clamp(1.25rem, 2.2vw, 1.5rem)' }}>aria.safetytech@gmail.com</span>
               </a>
             </div>
-            <p className="font-glacial text-[16px] text-[#D8D3D0] leading-[1.6] max-w-[640px] mx-auto text-center text-balance mt-[24px] mb-[40px]">
+            <p className="font-body text-[15px] md:text-[16px] text-[#D8D3D0] leading-[1.6] max-w-[640px] mx-auto text-center text-balance mt-[24px] mb-[40px]">
               Best reached via email for partnership and pilot inquiries; call for anything urgent or time-sensitive.
             </p>
             <div className="w-[640px] h-[1px] mx-auto bg-[#3A2A2D] mt-[40px] mb-[40px]"></div>
-            <h3 className="font-['Poppins',sans-serif] font-semibold text-[24px] text-[#F2EDE9] mb-[8px]">
+            <h3 className="font-heading font-semibold text-[24px] text-[#F2EDE9] mb-[8px]">
               Reaching Out?
             </h3>
-            <p className="font-glacial text-[17px] text-[#D8D3D0] leading-[1.6] max-w-[640px] mx-auto text-balance mb-0">
+            <p className="font-body text-[15px] md:text-[17px] text-[#D8D3D0] leading-[1.6] max-w-[640px] mx-auto text-balance mb-0">
               Let us know a bit about who you are and how you're hoping to be involved — pilot partnership,
               mentorship, contribution, or something else. It helps us respond with the right next step.
             </p>
@@ -111,7 +111,7 @@ export const PartnerWithUs: React.FC = () => {
         {/* Closing Statement */}
         <section className="bg-[#F2EDE9] text-[#0C0A0B] pt-[48px] pb-[48px] sm:pt-[72px] sm:pb-[72px] px-5 sm:px-6 lg:px-10 text-center w-full">
           <div className="max-w-[1000px] mx-auto">
-            <p className="font-['Poppins',sans-serif] font-bold leading-[1.2] tracking-[-0.02em] text-balance mb-[24px]" style={{ fontSize: 'clamp(1.75rem, 3.4vw, 2.75rem)', color: '#0C0A0B' }}>
+            <p className="font-heading font-bold leading-[1.2] tracking-[-0.02em] text-balance mb-[24px]" style={{ fontSize: 'clamp(1.75rem, 3.4vw, 2.75rem)', color: '#0C0A0B' }}>
               Safety technology gets stronger with the <span className="text-[#5C1A24] font-[inherit]">right people around it.</span> We'd like you to be one of them.
             </p>
             <div className="w-[48px] h-[3px] mx-auto rounded-full bg-[#5C1A24]" aria-hidden="true"></div>

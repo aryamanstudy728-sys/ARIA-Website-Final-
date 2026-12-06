@@ -86,34 +86,37 @@ export default {
         "container-margin-desktop": "40px"
       },
       fontFamily: {
-        "body-md": ["'Glacial Indifference'", "'DM Sans'", "Poppins", "system-ui", "sans-serif"],
-        "display-hero": ["Poppins", "sans-serif"],
-        "label-caps": ["Poppins", "sans-serif"],
-        "headline-lg-mobile": ["Poppins", "sans-serif"],
-        "headline-md": ["Poppins", "sans-serif"],
-        "body-lg": ["'Glacial Indifference'", "'DM Sans'", "Poppins", "system-ui", "sans-serif"],
-        "headline-lg": ["Poppins", "sans-serif"],
-        "label-sm": ["Poppins", "sans-serif"],
-        "glacial": ["'Glacial Indifference'", "'DM Sans'", "Poppins", "system-ui", "sans-serif"]
+        "heading": ["'Plus Jakarta Sans'", "system-ui", "sans-serif"],
+        "body": ["'DM Sans'", "system-ui", "sans-serif"],
+        "quote": ["'Newsreader'", "Georgia", "serif"],
+        "body-md": ["'DM Sans'", "system-ui", "sans-serif"],
+        "display-hero": ["'Plus Jakarta Sans'", "system-ui", "sans-serif"],
+        "label-caps": ["'Plus Jakarta Sans'", "system-ui", "sans-serif"],
+        "headline-lg-mobile": ["'Plus Jakarta Sans'", "system-ui", "sans-serif"],
+        "headline-md": ["'Plus Jakarta Sans'", "system-ui", "sans-serif"],
+        "body-lg": ["'DM Sans'", "system-ui", "sans-serif"],
+        "headline-lg": ["'Plus Jakarta Sans'", "system-ui", "sans-serif"],
+        "label-sm": ["'Plus Jakarta Sans'", "system-ui", "sans-serif"],
+        "glacial": ["'DM Sans'", "system-ui", "sans-serif"]
       },
       fontSize: {
         // Fluid scale: each token keeps its DESIGN.md desktop size (upper clamp bound)
         // and shrinks proportionally on phones/tablets so layouts never overflow.
-        "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+        "body-md": ["clamp(0.9375rem, 0.2vw + 0.89rem, 1rem)", { lineHeight: "1.6", fontWeight: "400" }],
         "display-hero": [
           "clamp(2rem, 6.2vw, 3rem)",
-          { lineHeight: "1.15", letterSpacing: "-0.02em", fontWeight: "700" },
+          { lineHeight: "1.15", letterSpacing: "-0.025em", fontWeight: "700" },
         ],
         "label-caps": ["14px", { lineHeight: "20px", letterSpacing: "0.1em", fontWeight: "700" }],
         "headline-lg-mobile": ["28px", { lineHeight: "36px", fontWeight: "600" }],
         "headline-md": [
           "clamp(1.25rem, 3.4vw, 1.5rem)",
-          { lineHeight: "1.3", letterSpacing: "0.05em", fontWeight: "700" },
+          { lineHeight: "1.3", letterSpacing: "0.04em", fontWeight: "700" },
         ],
-        "body-lg": ["clamp(1rem, 1.1vw + 0.75rem, 1.125rem)", { lineHeight: "1.55", fontWeight: "400" }],
+        "body-lg": ["clamp(0.9375rem, 0.5vw + 0.82rem, 1.125rem)", { lineHeight: "1.6", fontWeight: "400" }],
         "headline-lg": [
           "clamp(1.5rem, 4vw, 2rem)",
-          { lineHeight: "1.25", fontWeight: "600" },
+          { lineHeight: "1.25", letterSpacing: "-0.015em", fontWeight: "600" },
         ],
         "label-sm": ["12px", { lineHeight: "16px", fontWeight: "500" }]
       }

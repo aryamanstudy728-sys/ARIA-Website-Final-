@@ -9,17 +9,24 @@ interface NavbarProps {
   onPartnerClick?: () => void;
 }
 
-export const navLinks = [
+export interface NavLinkItem {
+  name: string;
+  shortName?: string;
+  path: string;
+}
+
+export const navLinks: NavLinkItem[] = [
   { name: 'Home', path: '/' },
+  { name: 'Our Mission', path: '/our-mission' },
   { name: 'How It Works', path: '/how-it-works' },
-  { name: 'Privacy & Safety', path: '/privacy-and-safety' },
-  { name: 'Trust & Recognition', path: '/trust-and-recognition' },
+  { name: 'Privacy & Safety', shortName: 'Privacy', path: '/privacy-and-safety' },
+  { name: 'Trust & Recognition', shortName: 'Recognition', path: '/trust-and-recognition' },
   { name: 'About Us', path: '/about' },
 ];
 
 /** Shared top navigation bar used across all pages.
- *  Desktop links appear from `lg` up (below that the drawer is used) so the bar
- *  never wraps or overflows on phones and portrait tablets. */
+ *  Desktop links appear from `xl` (1280px) up; below that the drawer is used so
+ *  links never wrap or crowd on tablets and smaller laptops. */
 export const Navbar: React.FC<NavbarProps> = ({ onPartnerClick }) => {
   const { isMobileMenuOpen, toggleMobileMenu } = useApp();
 
@@ -28,7 +35,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onPartnerClick }) => {
       aria-label="Main Navigation"
       className="sticky top-0 w-full z-50 bg-background border-b border-outline-variant/30 shadow-sm min-h-[76px] sm:min-h-[64px] pt-[env(safe-area-inset-top)]"
     >
-        <div className="flex justify-between items-center gap-3 w-full pl-[max(1.25rem,env(safe-area-inset-left))] pr-[max(1.25rem,env(safe-area-inset-right))] sm:px-6 lg:px-10 max-w-[1200px] mx-auto h-[76px] sm:h-16">
+        <div className="flex justify-between items-center gap-6 w-full pl-[max(1.25rem,env(safe-area-inset-left))] pr-[max(1.25rem,env(safe-area-inset-right))] sm:px-6 lg:px-8 max-w-7xl mx-auto h-[76px] sm:h-16">
           {/* Brand */}
           <Link className="inline-flex items-center gap-3 shrink-0 h-full py-1 hover:opacity-80 transition-opacity" to="/" aria-label="ARIA Home">
             <img
@@ -42,14 +49,14 @@ export const Navbar: React.FC<NavbarProps> = ({ onPartnerClick }) => {
           </Link>
 
         {/* Desktop Nav Links */}
-        <div className="hidden lg:flex items-center gap-5 xl:gap-8 min-w-0" role="list">
+        <div className="hidden xl:flex items-center gap-6 xl:gap-8 min-w-0" role="list">
           {navLinks.map((link) => (
             <NavLink
               key={link.path}
               to={link.path}
               end={link.path === '/'}
               className={({ isActive }) =>
-                `relative min-h-[44px] inline-flex items-center py-2.5 font-['Poppins',sans-serif] text-[15px] font-medium tracking-normal whitespace-nowrap transition-colors duration-300 ${
+                `relative min-h-[44px] inline-flex items-center py-2.5 font-heading text-[15px] font-medium tracking-normal whitespace-nowrap transition-colors duration-300 ${
                   isActive
                     ? 'text-primary'
                     : 'text-white hover:text-primary'
@@ -58,7 +65,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onPartnerClick }) => {
             >
               {({ isActive }) => (
                 <>
-                  {link.name}
+                  {link.shortName ?? link.name}
                   {isActive && (
                     <span className="absolute bottom-1.5 left-0 w-full h-[2px] bg-primary" aria-hidden="true" />
                   )}
@@ -69,24 +76,24 @@ export const Navbar: React.FC<NavbarProps> = ({ onPartnerClick }) => {
         </div>
 
         {/* Desktop CTA */}
-        <div className="hidden lg:flex items-center gap-4 shrink-0">
+        <div className="hidden xl:flex items-center gap-5 shrink-0 ml-4">
           <Link
             to="/how-it-works"
-            className="hidden xl:inline-flex items-center min-h-[44px] py-2.5 text-white hover:text-primary transition-colors duration-300 font-['Poppins',sans-serif] text-[15px] font-medium tracking-normal"
+            className="inline-flex items-center min-h-[44px] py-2.5 text-white hover:text-primary transition-colors duration-300 font-heading text-[15px] font-medium tracking-normal whitespace-nowrap"
           >
             Explore ARIA
           </Link>
           {onPartnerClick ? (
             <button
               onClick={onPartnerClick}
-              className="bg-primary-container hover:bg-burgundy-light text-on-surface px-4 xl:px-6 min-h-[44px] inline-flex items-center justify-center py-2 rounded font-['Poppins',sans-serif] text-[15px] font-medium tracking-normal whitespace-nowrap transition-all duration-300 cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary"
+              className="bg-primary-container hover:bg-burgundy-light text-on-surface px-4 xl:px-6 min-h-[44px] inline-flex items-center justify-center py-2 rounded font-heading text-[15px] font-medium tracking-normal whitespace-nowrap transition-all duration-300 cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary"
             >
               Partner With Us
             </button>
           ) : (
             <Link
               to="/partner-with-us"
-              className="bg-primary-container hover:bg-burgundy-light text-on-surface px-4 xl:px-6 min-h-[44px] inline-flex items-center justify-center py-2 rounded font-['Poppins',sans-serif] text-[15px] font-medium tracking-normal whitespace-nowrap transition-all duration-300 cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary"
+              className="bg-primary-container hover:bg-burgundy-light text-on-surface px-4 xl:px-6 min-h-[44px] inline-flex items-center justify-center py-2 rounded font-heading text-[15px] font-medium tracking-normal whitespace-nowrap transition-all duration-300 cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary"
             >
               Partner With Us
             </Link>
@@ -100,7 +107,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onPartnerClick }) => {
           aria-label={isMobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
           aria-expanded={isMobileMenuOpen}
           aria-controls="mobile-nav-drawer"
-          className="lg:hidden shrink-0 min-w-[44px] min-h-[44px] inline-flex items-center justify-center text-white -mr-1 p-2 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4]"
+          className="xl:hidden shrink-0 min-w-[44px] min-h-[44px] inline-flex items-center justify-center text-white -mr-1 p-2 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4]"
         >
           <span className="material-symbols-outlined text-3xl leading-none" aria-hidden="true">menu</span>
         </button>
