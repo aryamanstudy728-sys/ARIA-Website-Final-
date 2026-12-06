@@ -1,7 +1,13 @@
 @import '@fontsource/dm-sans/400.css';
+@import '@fontsource/dm-sans/400-italic.css';
 @import '@fontsource/dm-sans/500.css';
-@import '@fontsource/poppins/400.css';
-@import '@fontsource/poppins/700.css';
+@import '@fontsource/plus-jakarta-sans/500.css';
+@import '@fontsource/plus-jakarta-sans/600.css';
+@import '@fontsource/plus-jakarta-sans/700.css';
+@import '@fontsource/newsreader/400.css';
+@import '@fontsource/newsreader/400-italic.css';
+@import '@fontsource/newsreader/500.css';
+@import '@fontsource/newsreader/500-italic.css';
 
 @tailwind base;
 @tailwind components;
@@ -16,9 +22,9 @@
   body {
     background-color: #151314;
     color: #e7e1e2;
-    font-family: 'Glacial Indifference', 'DM Sans', 'Poppins', system-ui, sans-serif;
+    font-family: 'DM Sans', system-ui, sans-serif;
     font-size: 18px;
-    line-height: 1.6;
+    line-height: 1.65;
     overflow-wrap: break-word;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -55,8 +61,8 @@
    Headings using explicit Tailwind text classes are unaffected. */
 @media (max-width: 767px) {
   body {
-    font-size: 17px;
-    line-height: 1.5;
+    font-size: 15px;
+    line-height: 1.6;
   }
 }
 
@@ -389,4 +395,36 @@
 
 .material-symbols-outlined.filled {
   font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Page transition: plays on every route change. Only opacity + transform so
+   sticky/fixed elements inside pages keep working. */
+@keyframes page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.page-enter {
+  animation: page-enter 350ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-enter {
+    animation: page-enter-reduced 150ms backwards;
+  }
+
+  @keyframes page-enter-reduced {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
 }

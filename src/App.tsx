@@ -3,7 +3,9 @@ import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-d
 import { AppProvider } from './context/AppContext';
 import { ScrollToTop } from './components/ScrollToTop';
 import { MobileNavDrawer } from './components/MobileNavDrawer';
+import { PageTransition } from './components/PageTransition';
 import { Home } from './pages/Home';
+import { OurMission } from './pages/OurMission';
 import { AboutUs } from './pages/AboutUs';
 import { HowItWorks } from './pages/HowItWorks';
 import { PartnerWithUs } from './pages/PartnerWithUs';
@@ -18,8 +20,10 @@ export const App: React.FC = () => {
       <AppProvider>
         <ScrollToTop />
         <MobileNavDrawer />
-        <Routes>
+        <PageTransition>
+          <Routes>
           <Route path="/" element={<Home />} />
+          <Route path="/our-mission" element={<OurMission />} />
           <Route path="/about" element={<AboutUs />} />
           <Route path="/about-us" element={<Navigate to="/about" replace />} />
           <Route path="/how-it-works" element={<HowItWorks />} />
@@ -29,7 +33,8 @@ export const App: React.FC = () => {
           <Route path="/terms-of-service" element={<TermsOfService />} />
           {/* Fix #18: Proper 404 page instead of silent redirect */}
           <Route path="*" element={<NotFound />} />
-        </Routes>
+          </Routes>
+        </PageTransition>
       </AppProvider>
     </Router>
   );
