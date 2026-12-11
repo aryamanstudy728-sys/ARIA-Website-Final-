@@ -94,13 +94,22 @@ export const Footer: React.FC = () => {
                 <span className="material-symbols-outlined text-[#D8D3D0] hover:text-[#FFB4B4] text-[18px] shrink-0 leading-none" aria-hidden="true">email</span>
                 <span className="md:whitespace-nowrap">aria.safetytech@gmail.com</span>
               </a>
-              <a
-                href="tel:+918765794481"
-                className="flex items-center gap-3 font-body text-[15px] md:text-[16px] text-[#D8D3D0] leading-normal hover:text-[#FFB4B4] hover:underline underline-offset-[1px] transition-colors duration-200 py-2 min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4] focus-visible:ring-offset-3 focus-visible:ring-offset-[#0C0A0B]"
-              >
-                <span className="material-symbols-outlined text-[#D8D3D0] hover:text-[#FFB4B4] text-[18px] shrink-0 leading-none" aria-hidden="true">phone</span>
-                +91 87657 94481
-              </a>
+              <div className="flex flex-col gap-1">
+                <a
+                  href="tel:+919983376352"
+                  className="flex items-center gap-3 font-body text-[15px] md:text-[16px] text-[#D8D3D0] leading-normal hover:text-[#FFB4B4] hover:underline underline-offset-[1px] transition-colors duration-200 py-2 min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4] focus-visible:ring-offset-3 focus-visible:ring-offset-[#0C0A0B]"
+                >
+                  <span className="material-symbols-outlined text-[#D8D3D0] hover:text-[#FFB4B4] text-[18px] shrink-0 leading-none" aria-hidden="true">phone</span>
+                  +91 99833 76352
+                </a>
+                <a
+                  href="tel:+916296504870"
+                  className="flex items-center gap-3 font-body text-[15px] md:text-[16px] text-[#D8D3D0] leading-normal hover:text-[#FFB4B4] hover:underline underline-offset-[1px] transition-colors duration-200 py-2 min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4] focus-visible:ring-offset-3 focus-visible:ring-offset-[#0C0A0B]"
+                >
+                  <span className="material-symbols-outlined text-[#D8D3D0] hover:text-[#FFB4B4] text-[18px] shrink-0 leading-none" aria-hidden="true">phone</span>
+                  +91 6296 504 870
+                </a>
+              </div>
             </div>
           </div>
         </div>
