@@ -74,6 +74,6 @@ export const websiteCredit: WebsiteCredit = {
   label: 'Website built by',
   name: 'Aryaman Sharma',
   photo: '/images/team/aryaman-sharma-v2.jpg',
-  note: 'Thank you for designing and building the ARIA website.',
-  linkedin: 'https://www.linkedin.com/in/aryaman-sharma-644011360/',
+  note: 'Intern @ ARIA',
+  linkedin: 'https://www.linkedin.com/in/aryaman-sharma-644011360',
 };
