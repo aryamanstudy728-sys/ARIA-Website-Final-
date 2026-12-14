@@ -190,7 +190,7 @@ export const OurMission: React.FC = () => {
               >
                 Persistently high across India
               </h2>
-              <p className="font-body text-[15px] md:text-[18px] text-bronze-soft leading-[1.6] max-w-[72ch] mb-8">
+              <p className="font-body text-[15px] md:text-[18px] text-[#D8D3D0] leading-[1.6] max-w-[72ch] mb-8">
                 According to the National Crime Records Bureau&apos;s Crime in India 2024 report (released May 2026),
                 registered crimes against women remain persistently high year after year.
               </p>
@@ -203,7 +203,7 @@ export const OurMission: React.FC = () => {
                     className="min-w-0 flex flex-col h-full p-6 bg-[#161213] border border-[#3A2A2D] rounded-[16px]"
                   >
                     <p
-                      className="font-heading font-bold text-bronze leading-[1.15] mb-2 tabular-nums"
+                      className="font-heading font-bold text-[#FFB4B4] leading-[1.15] mb-2 tabular-nums"
                       style={{ fontSize: 'clamp(1.65rem, 2.5vw, 2rem)' }}
                     >
                       {stat.value}
@@ -211,7 +211,7 @@ export const OurMission: React.FC = () => {
                     <h3 className="font-heading font-semibold text-[16px] md:text-[17px] text-[#F2EDE9] leading-snug mb-2">
                       {stat.label}
                     </h3>
-                    <p className="font-body text-[15px] text-bronze-soft leading-[1.55] mt-auto mb-0">
+                    <p className="font-body text-[15px] text-[#D8D3D0] leading-[1.55] mt-auto mb-0">
                       {stat.detail}
                     </p>
                   </div>
@@ -230,7 +230,7 @@ export const OurMission: React.FC = () => {
                   >
                     Registered Crimes Against Women (2021–2024)
                   </figcaption>
-                  <span className="font-heading font-medium text-[12px] md:text-[13px] text-bronze-soft">
+                  <span className="font-heading font-medium text-[12px] md:text-[13px] text-[#D8D3D0]">
                     Y-axis starts at 0
                   </span>
                 </div>
@@ -245,7 +245,7 @@ export const OurMission: React.FC = () => {
                     {yAxisTicks.map((tick) => (
                       <span
                         key={tick.value}
-                        className="font-heading text-[11px] sm:text-[12px] leading-none text-bronze-soft tabular-nums -translate-y-1/2 first:translate-y-0 last:translate-y-1/2"
+                        className="font-heading text-[11px] sm:text-[12px] leading-none text-[#D8D3D0]/80 tabular-nums -translate-y-1/2 first:translate-y-0 last:translate-y-1/2"
                       >
                         {tick.label}
                       </span>
@@ -314,7 +314,7 @@ export const OurMission: React.FC = () => {
                   </div>
                 </div>
 
-                <p className="font-body text-[14px] md:text-[15px] text-bronze-soft leading-[1.6] mt-5 mb-0">
+                <p className="font-body text-[14px] md:text-[15px] text-[#D8D3D0] leading-[1.6] mt-5 mb-0">
                   Registered cases stood at 4,28,278 in 2021, 4,44,256 in 2022, and 4,48,211 in 2023,
                   with a slight dip to 4,41,534 in 2024—remaining persistently high overall.
                 </p>
@@ -322,10 +322,10 @@ export const OurMission: React.FC = () => {
 
               {/* Context Note & NCRB Source */}
               <div className="space-y-2">
-                <p className="font-body text-[14px] md:text-[15px] text-bronze-soft leading-[1.6] max-w-[78ch]">
+                <p className="font-body text-[14px] md:text-[15px] text-[#D8D3D0] leading-[1.6] max-w-[78ch]">
                   The BNS replaced the IPC in July 2024, so comparisons across years need care. Figures cover registered cases only; many incidents go unreported.
                 </p>
-                <p className="font-body text-[14px] md:text-[15px] text-bronze-soft leading-[1.6]">
+                <p className="font-body text-[14px] md:text-[15px] text-[#B8B0AD] leading-[1.6]">
                   Source:{' '}
                   <a
                     href="https://ncrb.gov.in"
@@ -369,11 +369,11 @@ export const OurMission: React.FC = () => {
                 >
                   Most tools still wait for an SOS tap
                 </h2>
-                <p className="font-body text-[15px] md:text-[18px] text-bronze-soft leading-[1.65] mb-4 max-w-[65ch]">
+                <p className="font-body text-[15px] md:text-[18px] text-[#D8D3D0] leading-[1.65] mb-4 max-w-[65ch]">
                   Most personal safety apps assume the person in distress can reach their phone, unlock the screen,
                   open an app, and press an SOS button.
                 </p>
-                <p className="font-body text-[15px] md:text-[18px] text-bronze-soft leading-[1.65] mb-0 max-w-[65ch]">
+                <p className="font-body text-[15px] md:text-[18px] text-[#D8D3D0] leading-[1.65] mb-0 max-w-[65ch]">
                   In real emergencies—when someone is startled, physically restricted, running, or simply unable to reach their device—that single manual step can be the hardest one to complete.
                 </p>
               </div>
@@ -381,7 +381,7 @@ export const OurMission: React.FC = () => {
                 <span className="material-symbols-outlined text-bronze text-[26px] leading-none mb-3 block" aria-hidden="true">
                   touch_app
                 </span>
-                <p className="font-body text-[15px] md:text-[18px] text-bronze-soft-maroon leading-[1.6] mb-0">
+                <p className="font-body text-[15px] md:text-[18px] text-[#F2EDE9] leading-[1.6] mb-0">
                   Safety technology should offer support when pressing a button isn&apos;t possible—not only after someone manages to unlock their phone.
                 </p>
               </div>
@@ -409,7 +409,7 @@ export const OurMission: React.FC = () => {
                 </span>
               </div>
 
-              <p className="font-body text-[15px] md:text-[18px] text-bronze-soft leading-[1.6] max-w-[72ch] mb-8">
+              <p className="font-body text-[15px] md:text-[18px] text-[#D8D3D0] leading-[1.6] max-w-[72ch] mb-8">
                 ARIA is currently in development as an assistance layer. Using permitted voice signals and context,
                 it assesses possible distress and supports alerts to trusted contacts and location sharing, where permissions and network allow.
               </p>
@@ -433,7 +433,7 @@ export const OurMission: React.FC = () => {
                     <h3 className="font-heading font-semibold text-[20px] text-[#F2EDE9] leading-snug mb-2">
                       {item.title}
                     </h3>
-                    <p className="font-body text-[15px] md:text-[17px] text-bronze-soft leading-[1.6] mb-0">
+                    <p className="font-body text-[15px] md:text-[17px] text-[#D8D3D0] leading-[1.6] mb-0">
                       {item.desc}
                     </p>
                   </div>
@@ -455,7 +455,7 @@ export const OurMission: React.FC = () => {
               >
                 Safety tools only work when people can trust them
               </h2>
-              <p className="font-body text-[15px] md:text-[18px] text-bronze-soft leading-[1.6] max-w-[72ch] mb-8">
+              <p className="font-body text-[15px] md:text-[18px] text-[#D8D3D0] leading-[1.6] max-w-[72ch] mb-8">
                 Every design decision in ARIA is shaped by privacy, user consent, accuracy, false-alarm prevention, and responsible escalation.
               </p>
 
@@ -480,7 +480,7 @@ export const OurMission: React.FC = () => {
                       <h3 className="font-heading font-semibold text-[18px] md:text-[19px] text-[#F2EDE9] leading-snug mb-2">
                         {pillar.title}
                       </h3>
-                      <p className="font-body text-[15px] md:text-[16px] text-bronze-soft leading-[1.6] mb-0">
+                      <p className="font-body text-[15px] md:text-[16px] text-[#D8D3D0] leading-[1.6] mb-0">
                         {pillar.desc}
                       </p>
                     </div>
@@ -506,7 +506,7 @@ export const OurMission: React.FC = () => {
                   >
                     Emergency Services Notice
                   </h2>
-                  <p className="font-body text-[15px] md:text-[18px] leading-[1.6] text-bronze-soft-maroon max-w-[75ch] mb-0">
+                  <p className="font-body text-[15px] md:text-[18px] leading-[1.6] text-[#F2EDE9] max-w-[75ch] mb-0">
                     ARIA is not a replacement for emergency services. In an emergency, call 112 (national emergency number) or 181 (Women Helpline).
                   </p>
                 </div>

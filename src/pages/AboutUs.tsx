@@ -97,7 +97,7 @@ export const AboutUs: React.FC = () => {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 mb-12 md:mb-16">
               {/* Left Column: First Paragraph */}
               <div className="flex items-start">
-                <p className="font-body text-[15px] md:text-[18px] leading-[1.65] text-bronze-soft m-0">
+                <p className="font-body text-[15px] md:text-[18px] leading-[1.65] text-[#D8D3D0] m-0">
                   ARIA started as an idea focused on making emergency assistance more accessible and responsive.
                   From the initial concept, we progressed to building an MVP, participating in innovation programs
                   and competitions, and validating the idea through practical development.
@@ -263,7 +263,7 @@ export const AboutUs: React.FC = () => {
                       </h3>
                     </div>
                     <div>
-                      <p className="font-heading font-medium text-[13px] tracking-normal text-bronze-soft m-0">
+                      <p className="font-heading font-medium text-[13px] tracking-normal text-[#D8D3D0] m-0">
                         Next
                       </p>
                     </div>
@@ -373,7 +373,7 @@ export const AboutUs: React.FC = () => {
                     <h3 className="font-heading font-semibold text-[18px] text-[#F2EDE9]">
                       Pilot Deployment
                     </h3>
-                    <p className="font-heading font-medium text-[16px] text-bronze-soft mt-2">
+                    <p className="font-heading font-medium text-[16px] text-[#D8D3D0] mt-2">
                       Next
                     </p>
                   </div>

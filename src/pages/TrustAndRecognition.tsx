@@ -55,7 +55,7 @@ export const TrustAndRecognition: React.FC = () => {
             <h2 id="why-building" className="font-display-hero text-display-hero text-on-background mb-4 scroll-margin-[76px] sm:scroll-margin-16">
               Why We're Building ARIA
             </h2>
-            <p className="font-body text-body-lg text-bronze-soft italic">
+            <p className="font-body text-body-lg text-on-surface-variant italic">
               The founders' own words on what drove them to start ARIA.
             </p>
           </div>
@@ -97,7 +97,7 @@ export const TrustAndRecognition: React.FC = () => {
                       <span className="material-symbols-outlined !text-[16px] leading-none" aria-hidden="true">open_in_new</span>
                     </a>
                   </p>
-                  <p className="order-2 md:order-1 font-quote text-[18px] md:text-[22px] text-bronze-soft md:mb-6 relative z-10 leading-[1.65] italic">{quotes[row.firstName]}</p>
+                  <p className="order-2 md:order-1 font-quote text-[18px] md:text-[22px] text-on-surface md:mb-6 relative z-10 leading-[1.65] italic">{quotes[row.firstName]}</p>
                 </div>
               </div>
             </div>
@@ -178,7 +178,7 @@ export const TrustAndRecognition: React.FC = () => {
         <section className="bg-[#0C0A0B] py-12 lg:py-24 px-5 sm:px-6 lg:px-10 text-center border-t border-outline-variant">
           <div className="max-w-2xl mx-auto">
             <h2 className="font-display-hero text-display-hero text-on-surface mb-6">Join the Mission</h2>
-            <p className="font-body text-body-lg text-bronze-soft mb-10 leading-relaxed">
+            <p className="font-body text-body-lg text-on-surface-variant mb-10 leading-relaxed">
               We are actively seeking partners, mentors, and integration opportunities to scale ARIA's impact.
             </p>
             <div className="flex flex-col sm:flex-row justify-center items-center gap-4 sm:gap-6">

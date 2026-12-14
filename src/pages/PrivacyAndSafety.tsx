@@ -46,7 +46,7 @@ export const PrivacyAndSafety: React.FC = () => {
               <h2 id="what-aria-processes" className="font-heading font-semibold leading-[1.2] text-left text-[#F2EDE9] text-balance mb-[12px] scroll-margin-[76px] sm:scroll-margin-16" style={{ fontSize: 'clamp(1.75rem, 3vw, 2.25rem)' }}>
                 What ARIA May Process
               </h2>
-              <p className="font-body text-[15px] md:text-[18px] text-bronze-soft leading-[1.6] text-left text-balance mb-[28px]">
+              <p className="font-body text-[15px] md:text-[18px] text-[#D8D3D0] leading-[1.6] text-left text-balance mb-[28px]">
                 Depending on the features enabled and permissions granted, ARIA may process:
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-[20px]">
@@ -80,14 +80,14 @@ export const PrivacyAndSafety: React.FC = () => {
                       <span className="material-symbols-outlined text-bronze text-[26px] leading-none" aria-hidden="true">{item.icon}</span>
                     </div>
                     <h3 className="font-heading font-semibold text-[19px] text-[#F2EDE9] tracking-normal mb-[6px] leading-snug">{item.title}</h3>
-                    <p className="font-body text-[15px] md:text-[17px] text-bronze-soft leading-[1.6] mb-0">{item.desc}</p>
+                    <p className="font-body text-[15px] md:text-[17px] text-[#D8D3D0] leading-[1.6] mb-0">{item.desc}</p>
                   </div>
                 ))}
               </div>
               <div className="mt-[28px]">
                 <div className="bg-[#49131C]/50 border-l-4 border-l-[#FFB4B4] rounded-[16px] py-6 px-7 flex items-start gap-4 w-full">
                   <span className="material-symbols-outlined text-bronze text-[24px] leading-none shrink-0" aria-hidden="true">shield</span>
-                  <p className="font-body text-[15px] md:text-[18px] text-bronze-soft-maroon leading-[1.6] mb-0">
+                  <p className="font-body text-[15px] md:text-[18px] text-[#F2EDE9] leading-[1.6] mb-0">
                     We aim to follow a data-minimization approach—collecting and retaining only information necessary for the intended functionality.
                   </p>
                 </div>
@@ -100,7 +100,7 @@ export const PrivacyAndSafety: React.FC = () => {
             <h2 id="how-we-handle-data" className="font-heading font-semibold text-[clamp(1.75rem,3.5vw,2.25rem)] text-[#F2EDE9] mb-3 tracking-normal scroll-margin-[76px] sm:scroll-margin-16">
               How We Handle Data
             </h2>
-            <p className="font-body text-[15px] md:text-[18px] text-bronze-soft mb-6 max-w-[70ch]">
+            <p className="font-body text-[15px] md:text-[18px] text-[#D8D3D0] mb-6 max-w-[70ch]">
               ARIA is being designed with privacy-first principles, including:
             </p>
             <div className="w-full mb-6">
@@ -121,7 +121,7 @@ export const PrivacyAndSafety: React.FC = () => {
                         check
                       </span>
                     </div>
-                    <span className="font-body text-[15px] md:text-[18px] leading-[1.6] text-bronze-soft">
+                    <span className="font-body text-[15px] md:text-[18px] leading-[1.6] text-[#D8D3D0]">
                       {item}
                     </span>
                   </div>
@@ -129,7 +129,7 @@ export const PrivacyAndSafety: React.FC = () => {
                 </div>
               ))}
             </div>
-            <p className="font-body text-[15px] md:text-[18px] leading-[1.6] text-bronze-soft w-full">
+            <p className="font-body text-[15px] md:text-[18px] leading-[1.6] text-[#D8D3D0] w-full">
               Where third-party services are required for infrastructure, AI processing, notifications, or other functionality, only the information necessary for that service will be shared.
             </p>
           </section>
@@ -141,10 +141,10 @@ export const PrivacyAndSafety: React.FC = () => {
                 <h2 id="user-control" className="font-heading font-semibold text-[clamp(1.75rem,3.5vw,2.25rem)] text-[#F2EDE9] tracking-normal scroll-margin-[76px] sm:scroll-margin-16">
                   User Control
                 </h2>
-                <p className="font-body text-[15px] md:text-[18px] leading-[1.6] text-bronze-soft max-w-[70ch]">
+                <p className="font-body text-[15px] md:text-[18px] leading-[1.6] text-[#D8D3D0] max-w-[70ch]">
                   ARIA’s functionality may require permissions such as microphone, location, motion sensors, and notifications. Users remain in control of these permissions through their device settings.
                 </p>
-                <p className="font-body text-[15px] md:text-[18px] leading-[1.6] text-bronze-soft max-w-[70ch]">
+                <p className="font-body text-[15px] md:text-[18px] leading-[1.6] text-[#D8D3D0] max-w-[70ch]">
                   ARIA will not treat permission to use one feature as permission to collect unrelated information.
                 </p>
               </div>
@@ -171,7 +171,7 @@ export const PrivacyAndSafety: React.FC = () => {
                     ))}
                   </div>
                   <div className="px-4 py-2 bg-surface-container-high text-center">
-                    <p className="text-[13px] text-bronze-soft font-body">Illustration of device permission settings.</p>
+                    <p className="text-[13px] text-[#D8D3D0] font-body">Illustration of device permission settings.</p>
                   </div>
                 </div>
               </div>
@@ -194,7 +194,7 @@ export const PrivacyAndSafety: React.FC = () => {
                   <p className="font-heading font-semibold text-[12px] text-bronze tracking-[0.12em] uppercase mb-[12px]">
                     THE LIMITATION
                   </p>
-                  <p className="font-body text-[15px] md:text-[18px] text-bronze-soft leading-[1.65] text-pretty mb-0">
+                  <p className="font-body text-[15px] md:text-[18px] text-[#D8D3D0] leading-[1.65] text-pretty mb-0">
                     ARIA’s AI-assisted detection is <span className="font-semibold text-[#F2EDE9]">not infallible</span>. False positives and false negatives are possible.
                   </p>
                 </div>
@@ -207,7 +207,7 @@ export const PrivacyAndSafety: React.FC = () => {
                   <p className="font-heading font-semibold text-[12px] text-bronze tracking-[0.12em] uppercase mb-[12px]">
                     HOW WE REDUCE IT
                   </p>
-                  <p className="font-body text-[15px] md:text-[18px] text-bronze-soft leading-[1.65] text-pretty mb-0">
+                  <p className="font-body text-[15px] md:text-[18px] text-[#D8D3D0] leading-[1.65] text-pretty mb-0">
                     To improve reliability, ARIA combines multiple signals—including voice, movement, and contextual information—rather than relying on a single indicator wherever possible. Our models and thresholds will be continuously tested and validated as the product develops.
                   </p>
                 </div>
@@ -220,7 +220,7 @@ export const PrivacyAndSafety: React.FC = () => {
             <h2 id="known-limitations" className="font-heading font-semibold text-[clamp(1.75rem,3.5vw,2.25rem)] text-[#F2EDE9] mb-3 tracking-normal scroll-margin-[76px] sm:scroll-margin-16">
               Known Limitations
             </h2>
-            <p className="font-body text-[15px] md:text-[18px] text-bronze-soft mb-6 max-w-[70ch]">
+            <p className="font-body text-[15px] md:text-[18px] text-[#D8D3D0] mb-6 max-w-[70ch]">
               ARIA’s ability to detect and respond to an emergency can be affected by:
             </p>
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-x-6 gap-y-3 w-full">
@@ -233,8 +233,8 @@ export const PrivacyAndSafety: React.FC = () => {
                 'Incorrect AI predictions',
               ].map((item) => (
                 <div key={item} className="flex items-start gap-2 min-w-0">
-                  <span className="text-bronze text-[18px] leading-[1.6] mt-0.5 shrink-0" aria-hidden="true">—</span>
-                  <span className="font-body text-[15px] md:text-[18px] leading-[1.6] text-bronze-soft lg:whitespace-nowrap">
+                  <span className="text-[#6B6B6B] text-[18px] leading-[1.6] mt-0.5 shrink-0" aria-hidden="true">—</span>
+                  <span className="font-body text-[15px] md:text-[18px] leading-[1.6] text-[#D8D3D0] lg:whitespace-nowrap">
                     {item}
                   </span>
                 </div>
@@ -254,10 +254,10 @@ export const PrivacyAndSafety: React.FC = () => {
                 </h2>
               </div>
               <div className="space-y-4 pl-0 md:pl-14">
-                <p className="font-body text-[15px] md:text-[18px] leading-[1.6] text-bronze-soft-maroon max-w-[75ch]">
+                <p className="font-body text-[15px] md:text-[18px] leading-[1.6] text-[#D8D3D0] max-w-[75ch]">
                   ARIA is an assistance layer, not a replacement for emergency responders.
                 </p>
-                <p className="font-body text-[15px] md:text-[18px] leading-[1.6] text-bronze-soft-maroon max-w-[75ch]">
+                <p className="font-body text-[15px] md:text-[18px] leading-[1.6] text-[#D8D3D0] max-w-[75ch]">
                   ARIA cannot guarantee that every emergency will be detected or that an emergency response will always be successful. Users should continue to rely on official emergency services and established safety procedures whenever necessary.
                 </p>
               </div>

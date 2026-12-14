@@ -68,8 +68,6 @@ export default {
         "burgundy": "#5C1A24",
         "warm-gray": "#EFEBE7",
         "bronze": "var(--bronze)",
-        "bronze-soft": "var(--bronze-soft)",
-        "bronze-soft-maroon": "var(--bronze-soft-maroon)",
         "bronze-divider": "var(--bronze-divider)"
       },
       borderRadius: {

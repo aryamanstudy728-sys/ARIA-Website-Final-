@@ -85,7 +85,7 @@ const ExplainerCard: React.FC<ExplainerCardProps> = React.memo(
             {title}
           </h3>
           <p
-            className={`font-body leading-[1.6] mt-2 ${isOutcome ? 'text-[15px] md:text-[17px] text-bronze-soft-maroon' : 'text-[15px] md:text-[16px] text-bronze-soft'
+            className={`font-body text-[#D8D3D0] leading-[1.6] mt-2 ${isOutcome ? 'text-[15px] md:text-[17px]' : 'text-[15px] md:text-[16px]'
               }`}
           >
             {desc}
@@ -164,12 +164,12 @@ const ScenarioCard: React.FC<ScenarioCardProps> = React.memo(
           <p className="font-heading font-semibold text-[12px] tracking-[0.12em] uppercase text-bronze mb-2">
             WHO IT'S FOR
           </p>
-          <p className={`font-body text-[15px] md:text-[17px] mb-5 leading-relaxed ${isPersonal ? 'text-bronze-soft-maroon' : 'text-bronze-soft'}`}>{situation}</p>
+          <p className="font-body text-[15px] md:text-[17px] text-[#F2EDE9] mb-5 leading-relaxed">{situation}</p>
           <div className="border-t border-bronze-divider my-4" />
           <p className="font-heading font-semibold text-[12px] tracking-[0.12em] uppercase text-bronze mb-2">
             HOW ARIA IS DESIGNED TO HELP
           </p>
-          <p className={`font-body text-[15px] md:text-[17px] leading-[1.6] mb-0 ${isPersonal ? 'text-bronze-soft-maroon' : 'text-bronze-soft'}`}>{designedTo}</p>
+          <p className="font-body text-[15px] md:text-[17px] text-[#D8D3D0] leading-[1.6] mb-0">{designedTo}</p>
         </div>
       </div>
     );
@@ -268,7 +268,7 @@ export const HowItWorks: React.FC = () => {
           <h1 className="font-display-hero text-[clamp(2rem,8vw,3rem)] lg:text-display-hero text-[#0C0A0B] dark:text-on-background mb-6 md:mb-8">
             How ARIA Works
           </h1>
-          <p className="font-body text-xl md:text-2xl leading-relaxed text-[#2C292A] dark:text-bronze-soft max-w-3xl mx-auto mb-6">
+          <p className="font-body text-xl md:text-2xl leading-relaxed text-[#2C292A] dark:text-on-surface-variant max-w-3xl mx-auto mb-6">
             ARIA continuously reads multiple real-time signals, fuses them into a single risk picture, and decides
             in seconds whether and how to act
           </p>
@@ -378,7 +378,7 @@ export const HowItWorks: React.FC = () => {
           <h2 className="font-headline-lg text-headline-lg text-[#0C0A0B] dark:text-on-background mb-6">
             From Signals to a Decision — In Seconds
           </h2>
-          <p className="font-body text-[15px] md:text-lg text-[#2C292A] dark:text-bronze-soft mb-8 md:mb-12">
+          <p className="font-body text-[15px] md:text-lg text-[#2C292A] dark:text-on-surface-variant mb-8 md:mb-12">
             The raw data captured by our sensors undergoes immediate processing through our five-stage intelligent workflow.
           </p>
           <div className="w-full max-w-[1200px] mx-auto mt-8 md:mt-12 text-left">
@@ -393,7 +393,7 @@ export const HowItWorks: React.FC = () => {
           <h2 className="font-headline-lg text-headline-lg text-[#0C0A0B] dark:text-on-background mb-2 md:mb-3 text-center">
             Built for Every Scenario
           </h2>
-          <p className="font-heading font-medium text-[14px] text-bronze-soft mb-8 md:mb-12 text-center">
+          <p className="font-heading font-medium text-[14px] text-[#D8D3D0] mb-8 md:mb-12 text-center">
             Designed-for scenarios, not live deployments.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
@@ -411,7 +411,7 @@ export const HowItWorks: React.FC = () => {
             <h2 className="font-heading font-semibold text-[24px] text-[#F2EDE9] leading-snug text-center">
               Want the technical details?
             </h2>
-            <p className="mt-3 font-body text-[15px] md:text-[17px] text-bronze-soft max-w-[640px] leading-relaxed text-center text-balance">
+            <p className="mt-3 font-body text-[15px] md:text-[17px] text-[#D8D3D0] max-w-[640px] leading-relaxed text-center text-balance">
               See the architecture, signal flow, and design decisions behind ARIA.
             </p>
             <Link

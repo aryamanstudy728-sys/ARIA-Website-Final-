@@ -51,7 +51,7 @@ export const PartnerWithUs: React.FC = () => {
                   <span className="material-symbols-outlined text-bronze text-[26px] leading-none" aria-hidden="true">{card.icon}</span>
                 </div>
                 <h3 className="font-heading font-semibold text-[21px] tracking-normal text-[#F2EDE9] mb-[8px] leading-snug">{card.title}</h3>
-                <p className="font-body text-[15px] md:text-[17px] text-bronze-soft leading-[1.6] text-pretty mb-0">{card.desc}</p>
+                <p className="font-body text-[15px] md:text-[17px] text-[#D8D3D0] leading-[1.6] text-pretty mb-0">{card.desc}</p>
               </div>
             ))}
           </div>
@@ -63,7 +63,7 @@ export const PartnerWithUs: React.FC = () => {
             <h2 className="font-heading font-bold leading-[1.2] text-center text-[#F2EDE9] mb-[16px]" style={{ fontSize: 'clamp(2rem, 4vw, 2.75rem)' }}>
               Get in Touch
             </h2>
-            <p className="font-body text-[15px] md:text-[18px] text-bronze-soft leading-[1.6] max-w-[640px] mx-auto text-center mb-[16px]">
+            <p className="font-body text-[15px] md:text-[18px] text-[#D8D3D0] leading-[1.6] max-w-[640px] mx-auto text-center mb-[16px]">
               Reach out directly, we respond personally to every message.
             </p>
             <div className="mt-[16px] rounded-[12px] border border-[#3A2A2D] bg-[#161213] py-7">
@@ -97,14 +97,14 @@ export const PartnerWithUs: React.FC = () => {
                 </a>
               </div>
             </div>
-            <p className="font-body text-[14px] md:text-[15px] text-bronze-soft leading-[1.6] max-w-[640px] mx-auto text-center whitespace-normal md:whitespace-nowrap mt-[16px] mb-[40px]">
+            <p className="font-body text-[14px] md:text-[15px] text-[#D8D3D0] leading-[1.6] max-w-[640px] mx-auto text-center whitespace-normal md:whitespace-nowrap mt-[16px] mb-[40px]">
               Best reached via email for partnership and pilot inquiries; call for anything urgent or time-sensitive.
             </p>
             <div className="w-full max-w-[640px] h-[1px] mx-auto bg-[#3A2A2D] mt-[40px] mb-[40px]"></div>
             <h3 className="font-heading font-semibold text-[24px] text-[#F2EDE9] mb-[8px]">
               Reaching Out?
             </h3>
-            <p className="font-body text-[15px] md:text-[17px] text-bronze-soft leading-[1.6] max-w-[640px] mx-auto text-balance mb-0">
+            <p className="font-body text-[15px] md:text-[17px] text-[#D8D3D0] leading-[1.6] max-w-[640px] mx-auto text-balance mb-0">
               Let us know a bit about who you are and how you're hoping to be involved — pilot partnership,
               mentorship, contribution, or something else. It helps us respond with the right next step.
             </p>
