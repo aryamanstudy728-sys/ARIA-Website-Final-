@@ -18,7 +18,7 @@ export const NotFound: React.FC = () => {
             404
           </span>
           <div className="absolute inset-0 flex items-center justify-center">
-            <span className="material-symbols-outlined text-primary text-6xl md:text-7xl" aria-hidden="true">
+            <span className="material-symbols-outlined text-bronze text-6xl md:text-7xl" aria-hidden="true">
               shield_question
             </span>
           </div>
@@ -27,7 +27,7 @@ export const NotFound: React.FC = () => {
         <h1 className="font-display-hero text-display-hero text-on-background mb-4">
           Page Not Found
         </h1>
-        <p className="font-body text-body-lg text-on-surface-variant max-w-lg mb-10 leading-relaxed">
+        <p className="font-body text-body-lg text-bronze-soft max-w-lg mb-10 leading-relaxed">
           The page you're looking for doesn't exist or may have been moved. Let's get you back to safety.
         </p>
 

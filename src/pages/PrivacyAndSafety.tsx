@@ -46,7 +46,7 @@ export const PrivacyAndSafety: React.FC = () => {
               <h2 id="what-aria-processes" className="font-heading font-semibold leading-[1.2] text-left text-[#F2EDE9] text-balance mb-[12px] scroll-margin-[76px] sm:scroll-margin-16" style={{ fontSize: 'clamp(1.75rem, 3vw, 2.25rem)' }}>
                 What ARIA May Process
               </h2>
-              <p className="font-body text-[15px] md:text-[18px] text-[#D8D3D0] leading-[1.6] text-left text-balance mb-[28px]">
+              <p className="font-body text-[15px] md:text-[18px] text-bronze-soft leading-[1.6] text-left text-balance mb-[28px]">
                 Depending on the features enabled and permissions granted, ARIA may process:
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-[20px]">
@@ -77,17 +77,17 @@ export const PrivacyAndSafety: React.FC = () => {
                     className="min-w-0 flex flex-col h-full p-[24px] bg-[#161213] border border-[#3A2A2D] rounded-[16px] transition-transform duration-300 hover:-translate-y-4 hover:border-[#FFB4B4]/40 hover:shadow-[0_12px_28px_rgba(92,26,36,0.35)] focus-visible:-translate-y-4 focus-visible:border-[#FFB4B4]/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5C1A24]/40 focus-visible:ring-offset-2 focus-visible:ring-offset-[#161213]"
                   >
                     <div className="h-[52px] w-[52px] shrink-0 rounded-[12px] bg-[#5C1A24]/25 flex items-center justify-center mb-4">
-                      <span className="material-symbols-outlined text-[#FFB4B4] text-[26px] leading-none" aria-hidden="true">{item.icon}</span>
+                      <span className="material-symbols-outlined text-bronze text-[26px] leading-none" aria-hidden="true">{item.icon}</span>
                     </div>
                     <h3 className="font-heading font-semibold text-[19px] text-[#F2EDE9] tracking-normal mb-[6px] leading-snug">{item.title}</h3>
-                    <p className="font-body text-[15px] md:text-[17px] text-[#D8D3D0] leading-[1.6] mb-0">{item.desc}</p>
+                    <p className="font-body text-[15px] md:text-[17px] text-bronze-soft leading-[1.6] mb-0">{item.desc}</p>
                   </div>
                 ))}
               </div>
               <div className="mt-[28px]">
                 <div className="bg-[#49131C]/50 border-l-4 border-l-[#FFB4B4] rounded-[16px] py-6 px-7 flex items-start gap-4 w-full">
-                  <span className="material-symbols-outlined text-[#FFB4B4] text-[24px] leading-none shrink-0" aria-hidden="true">shield</span>
-                  <p className="font-body text-[15px] md:text-[18px] text-[#F2EDE9] leading-[1.6] mb-0">
+                  <span className="material-symbols-outlined text-bronze text-[24px] leading-none shrink-0" aria-hidden="true">shield</span>
+                  <p className="font-body text-[15px] md:text-[18px] text-bronze-soft-maroon leading-[1.6] mb-0">
                     We aim to follow a data-minimization approach—collecting and retaining only information necessary for the intended functionality.
                   </p>
                 </div>
@@ -100,7 +100,7 @@ export const PrivacyAndSafety: React.FC = () => {
             <h2 id="how-we-handle-data" className="font-heading font-semibold text-[clamp(1.75rem,3.5vw,2.25rem)] text-[#F2EDE9] mb-3 tracking-normal scroll-margin-[76px] sm:scroll-margin-16">
               How We Handle Data
             </h2>
-            <p className="font-body text-[15px] md:text-[18px] text-[#D8D3D0] mb-6 max-w-[70ch]">
+            <p className="font-body text-[15px] md:text-[18px] text-bronze-soft mb-6 max-w-[70ch]">
               ARIA is being designed with privacy-first principles, including:
             </p>
             <div className="w-full mb-6">
@@ -121,7 +121,7 @@ export const PrivacyAndSafety: React.FC = () => {
                         check
                       </span>
                     </div>
-                    <span className="font-body text-[15px] md:text-[18px] leading-[1.6] text-[#D8D3D0]">
+                    <span className="font-body text-[15px] md:text-[18px] leading-[1.6] text-bronze-soft">
                       {item}
                     </span>
                   </div>
@@ -129,7 +129,7 @@ export const PrivacyAndSafety: React.FC = () => {
                 </div>
               ))}
             </div>
-            <p className="font-body text-[15px] md:text-[18px] leading-[1.6] text-[#D8D3D0] w-full">
+            <p className="font-body text-[15px] md:text-[18px] leading-[1.6] text-bronze-soft w-full">
               Where third-party services are required for infrastructure, AI processing, notifications, or other functionality, only the information necessary for that service will be shared.
             </p>
           </section>
@@ -141,10 +141,10 @@ export const PrivacyAndSafety: React.FC = () => {
                 <h2 id="user-control" className="font-heading font-semibold text-[clamp(1.75rem,3.5vw,2.25rem)] text-[#F2EDE9] tracking-normal scroll-margin-[76px] sm:scroll-margin-16">
                   User Control
                 </h2>
-                <p className="font-body text-[15px] md:text-[18px] leading-[1.6] text-[#D8D3D0] max-w-[70ch]">
+                <p className="font-body text-[15px] md:text-[18px] leading-[1.6] text-bronze-soft max-w-[70ch]">
                   ARIA’s functionality may require permissions such as microphone, location, motion sensors, and notifications. Users remain in control of these permissions through their device settings.
                 </p>
-                <p className="font-body text-[15px] md:text-[18px] leading-[1.6] text-[#D8D3D0] max-w-[70ch]">
+                <p className="font-body text-[15px] md:text-[18px] leading-[1.6] text-bronze-soft max-w-[70ch]">
                   ARIA will not treat permission to use one feature as permission to collect unrelated information.
                 </p>
               </div>
@@ -160,7 +160,7 @@ export const PrivacyAndSafety: React.FC = () => {
                       <div key={item.label} className="flex items-center justify-between gap-3 px-4 py-2">
                         <div className="flex items-center gap-3 min-w-0">
                           <div className="w-8 h-8 rounded-lg bg-[#5C1A24]/30 border border-[#5C1A24]/50 flex items-center justify-center flex-shrink-0">
-                            <span className="material-symbols-outlined text-[#ffb2b8] !text-[16px] leading-none">{item.icon}</span>
+                            <span className="material-symbols-outlined text-bronze !text-[16px] leading-none">{item.icon}</span>
                           </div>
                           <span className="font-heading font-medium text-[15px] leading-none text-[#F2EDE9]">{item.label}</span>
                         </div>
@@ -171,7 +171,7 @@ export const PrivacyAndSafety: React.FC = () => {
                     ))}
                   </div>
                   <div className="px-4 py-2 bg-surface-container-high text-center">
-                    <p className="text-[13px] text-[#D8D3D0] font-body">Illustration of device permission settings.</p>
+                    <p className="text-[13px] text-bronze-soft font-body">Illustration of device permission settings.</p>
                   </div>
                 </div>
               </div>
@@ -189,12 +189,12 @@ export const PrivacyAndSafety: React.FC = () => {
                   className="min-w-0 flex flex-col h-full p-[24px] md:p-[28px] bg-[#161213] border border-[#3A2A2D] border-t-3 border-t-[#5C1A24]/40 rounded-[16px] transition-transform duration-300 hover:-translate-y-4 hover:border-[#FFB4B4]/40 focus-visible:-translate-y-4 focus-visible:border-[#FFB4B4]/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5C1A24]/40 focus-visible:ring-offset-2 focus-visible:ring-offset-[#161213]"
                 >
                   <div className="h-11 w-11 shrink-0 rounded-[12px] bg-[#5C1A24]/25 flex items-center justify-center mb-4">
-                    <span className="material-symbols-outlined text-[#FFB4B4] text-[22px] leading-none" aria-hidden="true">warning</span>
+                    <span className="material-symbols-outlined text-bronze text-[22px] leading-none" aria-hidden="true">warning</span>
                   </div>
-                  <p className="font-heading font-semibold text-[12px] text-[#FFB4B4]/80 tracking-[0.12em] uppercase mb-[12px]">
+                  <p className="font-heading font-semibold text-[12px] text-bronze tracking-[0.12em] uppercase mb-[12px]">
                     THE LIMITATION
                   </p>
-                  <p className="font-body text-[15px] md:text-[18px] text-[#D8D3D0] leading-[1.65] text-pretty mb-0">
+                  <p className="font-body text-[15px] md:text-[18px] text-bronze-soft leading-[1.65] text-pretty mb-0">
                     ARIA’s AI-assisted detection is <span className="font-semibold text-[#F2EDE9]">not infallible</span>. False positives and false negatives are possible.
                   </p>
                 </div>
@@ -202,12 +202,12 @@ export const PrivacyAndSafety: React.FC = () => {
                   className="min-w-0 flex flex-col h-full p-[24px] md:p-[28px] bg-[#161213] border border-[#3A2A2D] border-t-3 border-t-[#FFB4B4] rounded-[16px] transition-transform duration-300 hover:-translate-y-4 hover:border-[#FFB4B4]/40 focus-visible:-translate-y-4 focus-visible:border-[#FFB4B4]/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5C1A24]/40 focus-visible:ring-offset-2 focus-visible:ring-offset-[#161213]"
                 >
                   <div className="h-11 w-11 shrink-0 rounded-[12px] bg-[#5C1A24]/25 flex items-center justify-center mb-4">
-                    <span className="material-symbols-outlined text-[#FFB4B4] text-[22px] leading-none" aria-hidden="true">layers</span>
+                    <span className="material-symbols-outlined text-bronze text-[22px] leading-none" aria-hidden="true">layers</span>
                   </div>
-                  <p className="font-heading font-semibold text-[12px] text-[#FFB4B4]/80 tracking-[0.12em] uppercase mb-[12px]">
+                  <p className="font-heading font-semibold text-[12px] text-bronze tracking-[0.12em] uppercase mb-[12px]">
                     HOW WE REDUCE IT
                   </p>
-                  <p className="font-body text-[15px] md:text-[18px] text-[#D8D3D0] leading-[1.65] text-pretty mb-0">
+                  <p className="font-body text-[15px] md:text-[18px] text-bronze-soft leading-[1.65] text-pretty mb-0">
                     To improve reliability, ARIA combines multiple signals—including voice, movement, and contextual information—rather than relying on a single indicator wherever possible. Our models and thresholds will be continuously tested and validated as the product develops.
                   </p>
                 </div>
@@ -220,7 +220,7 @@ export const PrivacyAndSafety: React.FC = () => {
             <h2 id="known-limitations" className="font-heading font-semibold text-[clamp(1.75rem,3.5vw,2.25rem)] text-[#F2EDE9] mb-3 tracking-normal scroll-margin-[76px] sm:scroll-margin-16">
               Known Limitations
             </h2>
-            <p className="font-body text-[15px] md:text-[18px] text-[#D8D3D0] mb-6 max-w-[70ch]">
+            <p className="font-body text-[15px] md:text-[18px] text-bronze-soft mb-6 max-w-[70ch]">
               ARIA’s ability to detect and respond to an emergency can be affected by:
             </p>
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-x-6 gap-y-3 w-full">
@@ -233,8 +233,8 @@ export const PrivacyAndSafety: React.FC = () => {
                 'Incorrect AI predictions',
               ].map((item) => (
                 <div key={item} className="flex items-start gap-2 min-w-0">
-                  <span className="text-[#6B6B6B] text-[18px] leading-[1.6] mt-0.5 shrink-0" aria-hidden="true">—</span>
-                  <span className="font-body text-[15px] md:text-[18px] leading-[1.6] text-[#D8D3D0] lg:whitespace-nowrap">
+                  <span className="text-bronze text-[18px] leading-[1.6] mt-0.5 shrink-0" aria-hidden="true">—</span>
+                  <span className="font-body text-[15px] md:text-[18px] leading-[1.6] text-bronze-soft lg:whitespace-nowrap">
                     {item}
                   </span>
                 </div>
@@ -247,17 +247,17 @@ export const PrivacyAndSafety: React.FC = () => {
             <div className="w-full bg-[#49131C] rounded-xl p-6 md:p-10 relative overflow-hidden border-l-[4px] border-[#ffb2b8]/70">
               <div className="flex flex-col sm:flex-row sm:items-start gap-3 sm:gap-4 mb-5">
                 <div className="w-10 h-10 rounded-full bg-[#5C1A24] flex items-center justify-center flex-shrink-0">
-                  <span className="material-symbols-outlined text-[#ffb2b8] text-[22px]" aria-hidden="true">warning</span>
+                  <span className="material-symbols-outlined text-bronze text-[22px]" aria-hidden="true">warning</span>
                 </div>
                 <h2 id="disclaimer" className="font-heading font-semibold text-[22px] sm:text-[24px] md:text-[28px] text-[#F2EDE9] leading-[1.3] scroll-margin-[76px] sm:scroll-margin-16">
                   ARIA Does Not Replace Emergency Services
                 </h2>
               </div>
               <div className="space-y-4 pl-0 md:pl-14">
-                <p className="font-body text-[15px] md:text-[18px] leading-[1.6] text-[#D8D3D0] max-w-[75ch]">
+                <p className="font-body text-[15px] md:text-[18px] leading-[1.6] text-bronze-soft-maroon max-w-[75ch]">
                   ARIA is an assistance layer, not a replacement for emergency responders.
                 </p>
-                <p className="font-body text-[15px] md:text-[18px] leading-[1.6] text-[#D8D3D0] max-w-[75ch]">
+                <p className="font-body text-[15px] md:text-[18px] leading-[1.6] text-bronze-soft-maroon max-w-[75ch]">
                   ARIA cannot guarantee that every emergency will be detected or that an emergency response will always be successful. Users should continue to rely on official emergency services and established safety procedures whenever necessary.
                 </p>
               </div>

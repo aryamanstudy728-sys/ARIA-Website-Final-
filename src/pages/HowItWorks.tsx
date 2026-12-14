@@ -66,14 +66,14 @@ const ExplainerCard: React.FC<ExplainerCardProps> = React.memo(
           <div className="flex flex-wrap justify-between items-center gap-2">
             <div className="w-12 h-12 bg-[#5C1A24]/20 rounded-xl flex items-center justify-center flex-shrink-0">
               <span
-                className="material-symbols-outlined text-[#FFB4B4] !text-[24px] leading-none"
+                className="material-symbols-outlined text-bronze !text-[24px] leading-none"
                 aria-hidden="true"
               >
                 {icon}
               </span>
             </div>
             {tag && (
-              <span className="font-heading font-semibold text-[12px] leading-none whitespace-nowrap px-[10px] py-[4px] rounded-[9999px] bg-[#5C1A24]/25 text-[#FFB4B4] border border-[#FFB4B4]/40">
+              <span className="font-heading font-semibold text-[12px] leading-none whitespace-nowrap px-[10px] py-[4px] rounded-[9999px] bg-[#5C1A24]/25 text-bronze border border-[color:color-mix(in_srgb,var(--bronze)_40%,transparent)]">
                 {tag}
               </span>
             )}
@@ -85,7 +85,7 @@ const ExplainerCard: React.FC<ExplainerCardProps> = React.memo(
             {title}
           </h3>
           <p
-            className={`font-body text-[#D8D3D0] leading-[1.6] mt-2 ${isOutcome ? 'text-[15px] md:text-[17px]' : 'text-[15px] md:text-[16px]'
+            className={`font-body leading-[1.6] mt-2 ${isOutcome ? 'text-[15px] md:text-[17px] text-bronze-soft-maroon' : 'text-[15px] md:text-[16px] text-bronze-soft'
               }`}
           >
             {desc}
@@ -156,20 +156,20 @@ const ScenarioCard: React.FC<ScenarioCardProps> = React.memo(
         <div className={`relative h-full rounded-[16px] p-6 sm:p-[28px] border border-[#3A2A2D] transition-transform duration-400 hover:-translate-y-4 hover:border-[#FFB4B4]/40 hover:shadow-[0_12px_28px_rgba(92,26,36,0.35)] focus-visible:-translate-y-4 focus-visible:border-[#FFB4B4]/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5C1A24]/40 focus-visible:ring-offset-4 focus-visible:ring-offset-[#161213] ${isPersonal ? 'border-t-3 border-t-[#FFB4B4] bg-[#49131C]/40' : 'bg-[#161213]'}`}>
           <div className="flex items-center justify-between gap-4 mb-3">
             <div className="w-14 h-14 bg-[#5C1A24]/25 rounded-xl flex items-center justify-center flex-shrink-0">
-              <span className="material-symbols-outlined text-[#FFB4B4] text-[28px] leading-none" aria-hidden="true">{icon}</span>
+              <span className="material-symbols-outlined text-bronze text-[28px] leading-none" aria-hidden="true">{icon}</span>
             </div>
-            <span className="font-heading font-semibold text-[13px] text-[#FFB4B4]/60 leading-none">{`0${number}`}</span>
+            <span className="font-heading font-semibold text-[13px] text-bronze leading-none">{`0${number}`}</span>
           </div>
           <h3 className="font-heading font-semibold text-[22px] tracking-normal text-[#F2EDE9] mt-[16px] mb-3 leading-snug">{title}</h3>
-          <p className="font-heading font-semibold text-[12px] tracking-[0.12em] uppercase text-[#FFB4B4]/80 mb-2">
+          <p className="font-heading font-semibold text-[12px] tracking-[0.12em] uppercase text-bronze mb-2">
             WHO IT'S FOR
           </p>
-          <p className="font-body text-[15px] md:text-[17px] text-[#F2EDE9] mb-5 leading-relaxed">{situation}</p>
-          <div className="border-t border-[#3A2A2D]/60 my-4" />
-          <p className="font-heading font-semibold text-[12px] tracking-[0.12em] uppercase text-[#FFB4B4]/80 mb-2">
+          <p className={`font-body text-[15px] md:text-[17px] mb-5 leading-relaxed ${isPersonal ? 'text-bronze-soft-maroon' : 'text-bronze-soft'}`}>{situation}</p>
+          <div className="border-t border-bronze-divider my-4" />
+          <p className="font-heading font-semibold text-[12px] tracking-[0.12em] uppercase text-bronze mb-2">
             HOW ARIA IS DESIGNED TO HELP
           </p>
-          <p className="font-body text-[15px] md:text-[17px] text-[#D8D3D0] leading-[1.6] mb-0">{designedTo}</p>
+          <p className={`font-body text-[15px] md:text-[17px] leading-[1.6] mb-0 ${isPersonal ? 'text-bronze-soft-maroon' : 'text-bronze-soft'}`}>{designedTo}</p>
         </div>
       </div>
     );
@@ -262,13 +262,13 @@ export const HowItWorks: React.FC = () => {
       <section className="bg-cream-section relative pt-12 lg:pt-[64px] pb-0 px-5 sm:px-6 lg:px-10 text-center">
         <div className="absolute inset-0 -z-10 pointer-events-none bg-[radial-gradient(circle,_rgba(92,26,36,0.10)_0%_,_transparent_70%)]" aria-hidden="true"></div>
         <div className="max-w-[1200px] mx-auto relative z-10">
-          <span className="font-label-caps text-label-caps tracking-[0.2em] text-primary-container dark:text-secondary mb-4 md:mb-6 block">
+          <span className="font-label-caps text-label-caps tracking-[0.2em] text-primary-container dark:text-bronze mb-4 md:mb-6 block">
             THE TECHNOLOGY
           </span>
           <h1 className="font-display-hero text-[clamp(2rem,8vw,3rem)] lg:text-display-hero text-[#0C0A0B] dark:text-on-background mb-6 md:mb-8">
             How ARIA Works
           </h1>
-          <p className="font-body text-xl md:text-2xl leading-relaxed text-[#2C292A] dark:text-on-surface-variant max-w-3xl mx-auto mb-6">
+          <p className="font-body text-xl md:text-2xl leading-relaxed text-[#2C292A] dark:text-bronze-soft max-w-3xl mx-auto mb-6">
             ARIA continuously reads multiple real-time signals, fuses them into a single risk picture, and decides
             in seconds whether and how to act
           </p>
@@ -284,7 +284,7 @@ export const HowItWorks: React.FC = () => {
                     height="12"
                     viewBox="0 0 18 12"
                     fill="none"
-                    className="hidden md:inline-block text-[#FFB4B4]/80 flex-shrink-0"
+                    className="hidden md:inline-block text-bronze flex-shrink-0"
                     aria-hidden="true"
                   >
                     <line x1="1" y1="6" x2="15" y2="6" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
@@ -303,7 +303,7 @@ export const HowItWorks: React.FC = () => {
           <div className="grid grid-cols-1 lg:grid-cols-[1.6fr_1fr_1fr] gap-6 lg:gap-12 items-stretch">
             {/* Inputs Group */}
             <div className="min-w-0 flex flex-col">
-              <div className="font-heading font-semibold text-[13px] tracking-[0.12em] uppercase text-[#FFB4B4]/80 mb-4">
+              <div className="font-heading font-semibold text-[13px] tracking-[0.12em] uppercase text-bronze mb-4">
                 INPUTS
               </div>
               <div className="relative flex-1 grid grid-cols-1 sm:grid-cols-2 sm:auto-rows-fr gap-4">
@@ -315,7 +315,7 @@ export const HowItWorks: React.FC = () => {
                   className="hidden lg:flex items-center justify-center absolute -right-12 top-0 bottom-0 w-12 pointer-events-none"
                   aria-hidden="true"
                 >
-                  <svg width="32" height="16" viewBox="0 0 32 16" fill="none" className="text-[#FFB4B4]/80">
+                  <svg width="32" height="16" viewBox="0 0 32 16" fill="none" className="text-bronze">
                     <line x1="2" y1="8" x2="24" y2="8" stroke="currentColor" strokeWidth="1.75" strokeDasharray="3 3" strokeLinecap="round" />
                     <path d="M22 3L29 8L22 13" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>
@@ -325,7 +325,7 @@ export const HowItWorks: React.FC = () => {
 
             {/* Mobile Downward Connector 1 */}
             <div className="lg:hidden flex items-center justify-center py-1" aria-hidden="true">
-              <svg width="16" height="28" viewBox="0 0 16 28" fill="none" className="text-[#FFB4B4]/80">
+              <svg width="16" height="28" viewBox="0 0 16 28" fill="none" className="text-bronze">
                 <line x1="8" y1="2" x2="8" y2="20" stroke="currentColor" strokeWidth="1.75" strokeDasharray="3 3" strokeLinecap="round" />
                 <path d="M3 18L8 25L13 18" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
@@ -333,7 +333,7 @@ export const HowItWorks: React.FC = () => {
 
             {/* Fusion Group */}
             <div className="min-w-0 flex flex-col">
-              <div className="font-heading font-semibold text-[13px] tracking-[0.12em] uppercase text-[#FFB4B4]/80 mb-4">
+              <div className="font-heading font-semibold text-[13px] tracking-[0.12em] uppercase text-bronze mb-4">
                 FUSION
               </div>
               <div className="relative flex-1">
@@ -343,7 +343,7 @@ export const HowItWorks: React.FC = () => {
                   className="hidden lg:flex items-center justify-center absolute -right-12 top-0 bottom-0 w-12 pointer-events-none"
                   aria-hidden="true"
                 >
-                  <svg width="32" height="16" viewBox="0 0 32 16" fill="none" className="text-[#FFB4B4]/80">
+                  <svg width="32" height="16" viewBox="0 0 32 16" fill="none" className="text-bronze">
                     <line x1="2" y1="8" x2="24" y2="8" stroke="currentColor" strokeWidth="1.75" strokeDasharray="3 3" strokeLinecap="round" />
                     <path d="M22 3L29 8L22 13" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>
@@ -353,7 +353,7 @@ export const HowItWorks: React.FC = () => {
 
             {/* Mobile Downward Connector 2 */}
             <div className="lg:hidden flex items-center justify-center py-1" aria-hidden="true">
-              <svg width="16" height="28" viewBox="0 0 16 28" fill="none" className="text-[#FFB4B4]/80">
+              <svg width="16" height="28" viewBox="0 0 16 28" fill="none" className="text-bronze">
                 <line x1="8" y1="2" x2="8" y2="20" stroke="currentColor" strokeWidth="1.75" strokeDasharray="3 3" strokeLinecap="round" />
                 <path d="M3 18L8 25L13 18" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
@@ -361,7 +361,7 @@ export const HowItWorks: React.FC = () => {
 
             {/* Decision Group */}
             <div className="min-w-0 flex flex-col">
-              <div className="font-heading font-semibold text-[13px] tracking-[0.12em] uppercase text-[#FFB4B4]/80 mb-4">
+              <div className="font-heading font-semibold text-[13px] tracking-[0.12em] uppercase text-bronze mb-4">
                 DECISION
               </div>
               <div className="flex-1">
@@ -378,7 +378,7 @@ export const HowItWorks: React.FC = () => {
           <h2 className="font-headline-lg text-headline-lg text-[#0C0A0B] dark:text-on-background mb-6">
             From Signals to a Decision — In Seconds
           </h2>
-          <p className="font-body text-[15px] md:text-lg text-[#2C292A] dark:text-on-surface-variant mb-8 md:mb-12">
+          <p className="font-body text-[15px] md:text-lg text-[#2C292A] dark:text-bronze-soft mb-8 md:mb-12">
             The raw data captured by our sensors undergoes immediate processing through our five-stage intelligent workflow.
           </p>
           <div className="w-full max-w-[1200px] mx-auto mt-8 md:mt-12 text-left">
@@ -393,7 +393,7 @@ export const HowItWorks: React.FC = () => {
           <h2 className="font-headline-lg text-headline-lg text-[#0C0A0B] dark:text-on-background mb-2 md:mb-3 text-center">
             Built for Every Scenario
           </h2>
-          <p className="font-heading font-medium text-[14px] text-[#D8D3D0] mb-8 md:mb-12 text-center">
+          <p className="font-heading font-medium text-[14px] text-bronze-soft mb-8 md:mb-12 text-center">
             Designed-for scenarios, not live deployments.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
@@ -411,7 +411,7 @@ export const HowItWorks: React.FC = () => {
             <h2 className="font-heading font-semibold text-[24px] text-[#F2EDE9] leading-snug text-center">
               Want the technical details?
             </h2>
-            <p className="mt-3 font-body text-[15px] md:text-[17px] text-[#D8D3D0] max-w-[640px] leading-relaxed text-center text-balance">
+            <p className="mt-3 font-body text-[15px] md:text-[17px] text-bronze-soft max-w-[640px] leading-relaxed text-center text-balance">
               See the architecture, signal flow, and design decisions behind ARIA.
             </p>
             <Link

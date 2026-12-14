@@ -1230,7 +1230,7 @@ export const AriaWorkflowAnimation: React.FC = () => {
       </div>
 
       {/* Caption */}
-      <p className="mt-4 text-center font-body text-[13px] text-[#D8D3D0]/80">
+      <p className="mt-4 text-center font-body text-[13px] text-bronze-soft">
         Illustrative simulation, not live data.
       </p>
     </div>

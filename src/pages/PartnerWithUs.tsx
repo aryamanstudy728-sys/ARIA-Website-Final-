@@ -19,18 +19,12 @@ export const PartnerWithUs: React.FC = () => {
       <main className="flex-grow">
         {/* Hero Section */}
         <section className="w-full bg-[#F2EDE9] text-[#0C0A0B] pt-[96px] pb-[80px] px-5 md:px-6 lg:px-8 text-center">
-          <div className="max-w-[820px] mx-auto">
-            <h1
-              className="font-heading font-bold tracking-[-0.02em] leading-[1.2] text-[#0C0A0B] text-balance mb-0"
-              style={{ fontSize: 'clamp(2rem, 4.5vw, 3.25rem)' }}
-            >
+          <div className="max-w-[900px] mx-auto">
+            <h1 className="partner-hero-heading font-heading font-bold tracking-[-0.02em] text-[#0C0A0B] mb-0">
               Help us build safer <span className="text-[#5C1A24] font-[inherit]">emergency response</span>
             </h1>
-            <div className="w-[60px] h-[2px] mx-auto my-[28px] rounded-full bg-[#5C1A24]" aria-hidden="true"></div>
-            <p
-              className="font-body text-[#4A3E41] max-w-[56ch] mx-auto text-[1.05rem] leading-[1.65] mb-0"
-              style={{ textWrap: 'pretty' }}
-            >
+            <div className="w-[72px] h-[2px] mx-auto mt-[28px] mb-[44px] rounded-full bg-[#7A2B37]" aria-hidden="true"></div>
+            <p className="partner-hero-copy font-body text-[#4A3E41] max-w-[720px] mx-auto mb-0">
               ARIA is still early and experimental, which is exactly when partners and mentors matter most. If you're an institution, a pilot partner, a mentor or a contributor, we'd like to hear from you.
             </p>
           </div>
@@ -54,10 +48,10 @@ export const PartnerWithUs: React.FC = () => {
                 className="w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] min-w-0 h-full p-[28px] bg-[#161213] border border-[#3A2A2D] rounded-[16px] flex flex-col transition-transform duration-300 hover:-translate-y-4 hover:border-[#FFB4B4]/40 hover:shadow-[0_12px_28px_rgba(92,26,36,0.35)] focus-visible:-translate-y-4 focus-visible:border-[#FFB4B4]/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5C1A24]/40 focus-visible:ring-offset-2 focus-visible:ring-offset-[#161213]"
               >
                 <div className="h-[52px] w-[52px] shrink-0 rounded-[12px] bg-[#5C1A24]/25 flex items-center justify-center mb-[16px]">
-                  <span className="material-symbols-outlined text-[#FFB4B4] text-[26px] leading-none" aria-hidden="true">{card.icon}</span>
+                  <span className="material-symbols-outlined text-bronze text-[26px] leading-none" aria-hidden="true">{card.icon}</span>
                 </div>
                 <h3 className="font-heading font-semibold text-[21px] tracking-normal text-[#F2EDE9] mb-[8px] leading-snug">{card.title}</h3>
-                <p className="font-body text-[15px] md:text-[17px] text-[#D8D3D0] leading-[1.6] text-pretty mb-0">{card.desc}</p>
+                <p className="font-body text-[15px] md:text-[17px] text-bronze-soft leading-[1.6] text-pretty mb-0">{card.desc}</p>
               </div>
             ))}
           </div>
@@ -69,7 +63,7 @@ export const PartnerWithUs: React.FC = () => {
             <h2 className="font-heading font-bold leading-[1.2] text-center text-[#F2EDE9] mb-[16px]" style={{ fontSize: 'clamp(2rem, 4vw, 2.75rem)' }}>
               Get in Touch
             </h2>
-            <p className="font-body text-[15px] md:text-[18px] text-[#D8D3D0] leading-[1.6] max-w-[640px] mx-auto text-center mb-[16px]">
+            <p className="font-body text-[15px] md:text-[18px] text-bronze-soft leading-[1.6] max-w-[640px] mx-auto text-center mb-[16px]">
               Reach out directly, we respond personally to every message.
             </p>
             <div className="mt-[16px] rounded-[12px] border border-[#3A2A2D] bg-[#161213] py-7">
@@ -79,8 +73,8 @@ export const PartnerWithUs: React.FC = () => {
                   className="flex flex-col items-center justify-center gap-2 px-4 py-2 text-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4] rounded"
                   aria-label="Call ARIA at +91 99833 76352"
                 >
-                  <span className="material-symbols-outlined text-[#FFB4B4] text-[20px] leading-none" aria-hidden="true">call</span>
-                  <span className="text-[12px] uppercase tracking-[0.1em] text-[#D8D3D0] leading-none">Phone</span>
+                  <span className="material-symbols-outlined text-bronze text-[20px] leading-none" aria-hidden="true">call</span>
+                  <span className="text-[12px] uppercase tracking-[0.1em] text-bronze leading-none">Phone</span>
                   <span className="font-medium text-[#F2EDE9] transition-colors duration-200 hover:text-[#FFB4B4]" style={{ fontSize: 'clamp(1rem, 1.6vw, 1.25rem)' }}>+91 99833 76352</span>
                 </a>
                 <a
@@ -88,8 +82,8 @@ export const PartnerWithUs: React.FC = () => {
                   className="flex flex-col items-center justify-center gap-2 px-4 py-2 text-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4] rounded"
                   aria-label="Call ARIA at +91 62965 04870"
                 >
-                  <span className="material-symbols-outlined text-[#FFB4B4] text-[20px] leading-none" aria-hidden="true">call</span>
-                  <span className="text-[12px] uppercase tracking-[0.1em] text-[#D8D3D0] leading-none">Phone</span>
+                  <span className="material-symbols-outlined text-bronze text-[20px] leading-none" aria-hidden="true">call</span>
+                  <span className="text-[12px] uppercase tracking-[0.1em] text-bronze leading-none">Phone</span>
                   <span className="font-medium text-[#F2EDE9] transition-colors duration-200 hover:text-[#FFB4B4]" style={{ fontSize: 'clamp(1rem, 1.6vw, 1.25rem)' }}>+91 62965 04870</span>
                 </a>
                 <a
@@ -97,20 +91,20 @@ export const PartnerWithUs: React.FC = () => {
                   className="flex flex-col items-center justify-center gap-2 px-4 py-2 text-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4] rounded"
                   aria-label="Email ARIA at aria.safetytech@gmail.com"
                 >
-                  <span className="material-symbols-outlined text-[#FFB4B4] text-[20px] leading-none" aria-hidden="true">mail</span>
-                  <span className="text-[12px] uppercase tracking-[0.1em] text-[#D8D3D0] leading-none">Email</span>
+                  <span className="material-symbols-outlined text-bronze text-[20px] leading-none" aria-hidden="true">mail</span>
+                  <span className="text-[12px] uppercase tracking-[0.1em] text-bronze leading-none">Email</span>
                   <span className="font-medium text-[#F2EDE9] transition-colors duration-200 hover:text-[#FFB4B4]" style={{ fontSize: 'clamp(1rem, 1.6vw, 1.25rem)' }}>aria.safetytech@gmail.com</span>
                 </a>
               </div>
             </div>
-            <p className="font-body text-[14px] md:text-[15px] text-[#D8D3D0] leading-[1.6] max-w-[640px] mx-auto text-center whitespace-normal md:whitespace-nowrap mt-[16px] mb-[40px]">
+            <p className="font-body text-[14px] md:text-[15px] text-bronze-soft leading-[1.6] max-w-[640px] mx-auto text-center whitespace-normal md:whitespace-nowrap mt-[16px] mb-[40px]">
               Best reached via email for partnership and pilot inquiries; call for anything urgent or time-sensitive.
             </p>
             <div className="w-full max-w-[640px] h-[1px] mx-auto bg-[#3A2A2D] mt-[40px] mb-[40px]"></div>
             <h3 className="font-heading font-semibold text-[24px] text-[#F2EDE9] mb-[8px]">
               Reaching Out?
             </h3>
-            <p className="font-body text-[15px] md:text-[17px] text-[#D8D3D0] leading-[1.6] max-w-[640px] mx-auto text-balance mb-0">
+            <p className="font-body text-[15px] md:text-[17px] text-bronze-soft leading-[1.6] max-w-[640px] mx-auto text-balance mb-0">
               Let us know a bit about who you are and how you're hoping to be involved — pilot partnership,
               mentorship, contribution, or something else. It helps us respond with the right next step.
             </p>

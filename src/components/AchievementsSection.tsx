@@ -23,8 +23,8 @@ const AchievementCard: React.FC<{ achievement: Achievement }> = ({ achievement }
       />
     </div>
     <h3 className="mb-4 font-heading text-[20px] font-medium leading-snug text-on-surface">{achievement.title}</h3>
-    <p className="font-body text-[15px] md:text-base leading-[1.6] text-[#D8D3D0]">{achievement.description}</p>
-    <p className="mt-auto pt-6 font-body text-[13px] uppercase leading-[1.6] tracking-[0.08em] text-secondary">
+    <p className="font-body text-[15px] md:text-base leading-[1.6] text-bronze-soft">{achievement.description}</p>
+    <p className="mt-auto pt-6 font-body text-[13px] uppercase leading-[1.6] tracking-[0.08em] text-bronze">
       {achievement.caption}
     </p>
   </article>
