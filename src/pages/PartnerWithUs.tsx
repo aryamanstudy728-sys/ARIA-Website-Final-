@@ -18,18 +18,17 @@ export const PartnerWithUs: React.FC = () => {
 
       <main className="flex-grow">
         {/* Hero Section */}
-        <section className="relative overflow-hidden pt-[96px] pb-[64px] px-5 md:px-6 lg:px-8 text-center">
-          <div className="absolute inset-0 bg-gradient-to-b from-surface-container-low to-background -z-10 opacity-50 pointer-events-none" aria-hidden="true" />
+        <section className="w-full bg-[#F2EDE9] text-[#0C0A0B] pt-[96px] pb-[80px] px-5 md:px-6 lg:px-8 text-center">
           <div className="max-w-[820px] mx-auto">
             <h1
-              className="font-heading font-bold tracking-[-0.02em] leading-[1.2] text-on-background text-balance mb-0"
+              className="font-heading font-bold tracking-[-0.02em] leading-[1.2] text-[#0C0A0B] text-balance mb-0"
               style={{ fontSize: 'clamp(2rem, 4.5vw, 3.25rem)' }}
             >
-              Help us build safer <span className="text-[#FFB4B4] font-[inherit]">emergency response</span>
+              Help us build safer <span className="text-[#5C1A24] font-[inherit]">emergency response</span>
             </h1>
-            <div className="w-[60px] h-[2px] mx-auto my-[28px] rounded-full bg-[#FFB4B4]" aria-hidden="true"></div>
+            <div className="w-[60px] h-[2px] mx-auto my-[28px] rounded-full bg-[#5C1A24]" aria-hidden="true"></div>
             <p
-              className="font-body text-on-surface-variant max-w-[56ch] mx-auto text-[1.05rem] leading-[1.65] mb-0"
+              className="font-body text-[#4A3E41] max-w-[56ch] mx-auto text-[1.05rem] leading-[1.65] mb-0"
               style={{ textWrap: 'pretty' }}
             >
               ARIA is still early and experimental, which is exactly when partners and mentors matter most. If you're an institution, a pilot partner, a mentor or a contributor, we'd like to hear from you.
@@ -66,11 +65,11 @@ export const PartnerWithUs: React.FC = () => {
 
         {/* Contact */}
         <section className="bg-[#0C0A0B] text-[#F2EDE9] pt-[48px] pb-[48px] sm:pt-[72px] sm:pb-[72px] w-full" id="contact">
-          <div className="w-full max-w-7xl mx-auto px-5 md:px-6 lg:px-8 text-center">
-            <h2 className="font-heading font-bold leading-[1.2] text-center text-[#F2EDE9] mb-4" style={{ fontSize: 'clamp(2rem, 4vw, 2.75rem)' }}>
+          <div className="w-full max-w-[1000px] mx-auto px-5 md:px-6 lg:px-8 text-center">
+            <h2 className="font-heading font-bold leading-[1.2] text-center text-[#F2EDE9] mb-[16px]" style={{ fontSize: 'clamp(2rem, 4vw, 2.75rem)' }}>
               Get in Touch
             </h2>
-            <p className="font-body text-[15px] md:text-[18px] text-[#D8D3D0] leading-[1.6] max-w-[58ch] mx-auto text-center mb-[40px]" style={{ textWrap: 'pretty' }}>
+            <p className="font-body text-[15px] md:text-[18px] text-[#D8D3D0] leading-[1.6] max-w-[640px] mx-auto text-center mb-[16px]">
               Reach out directly, we respond personally to every message.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-[24px] w-full">
