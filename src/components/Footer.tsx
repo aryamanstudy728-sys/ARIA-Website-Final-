@@ -16,6 +16,27 @@ const secondaryLinks = [
   { name: 'Partner With Us', path: '/partner-with-us' },
 ];
 
+const contactLinks = [
+  {
+    href: 'mailto:aria.safetytech@gmail.com',
+    icon: 'email',
+    label: 'aria.safetytech@gmail.com',
+    nowrap: true,
+  },
+  {
+    href: 'tel:+919983376352',
+    icon: 'phone',
+    label: '+91 99833 76352',
+    nowrap: false,
+  },
+  {
+    href: 'tel:+916296504870',
+    icon: 'phone',
+    label: '+91 62965 04870',
+    nowrap: false,
+  },
+];
+
 /** Shared footer used across all pages. */
 export const Footer: React.FC = () => {
   const location = useLocation();
@@ -86,30 +107,23 @@ export const Footer: React.FC = () => {
             <span className="font-heading font-semibold text-[13px] text-[#F2EDE9] uppercase tracking-[0.12em] leading-none">
               Contact
             </span>
-            <div className="mt-4 space-y-3">
-              <a
-                href="mailto:aria.safetytech@gmail.com"
-                className={`flex items-center gap-3 font-body text-[15px] md:text-[16px] text-[#D8D3D0] leading-normal hover:text-[#FFB4B4] hover:underline underline-offset-[1px] transition-colors duration-200 py-2 min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4] focus-visible:ring-offset-3 focus-visible:ring-offset-[#0C0A0B] md:whitespace-nowrap`}
-              >
-                <span className="material-symbols-outlined text-[#D8D3D0] hover:text-[#FFB4B4] text-[18px] shrink-0 leading-none" aria-hidden="true">email</span>
-                <span className="md:whitespace-nowrap">aria.safetytech@gmail.com</span>
-              </a>
-              <div className="flex flex-col gap-1">
+            <div className="mt-4 flex flex-col gap-[16px]">
+              {contactLinks.map((item) => (
                 <a
-                  href="tel:+919983376352"
-                  className="flex items-center gap-3 font-body text-[15px] md:text-[16px] text-[#D8D3D0] leading-normal hover:text-[#FFB4B4] hover:underline underline-offset-[1px] transition-colors duration-200 py-2 min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4] focus-visible:ring-offset-3 focus-visible:ring-offset-[#0C0A0B]"
+                  key={item.href}
+                  href={item.href}
+                  className={`group flex items-center gap-[14px] font-body text-[15px] md:text-[16px] text-[#D8D3D0] leading-normal no-underline hover:text-[#FFB4B4] focus-visible:text-[#FFB4B4] transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4] focus-visible:ring-offset-3 focus-visible:ring-offset-[#0C0A0B] rounded-sm ${item.nowrap ? 'md:whitespace-nowrap' : ''}`}
                 >
-                  <span className="material-symbols-outlined text-[#D8D3D0] hover:text-[#FFB4B4] text-[18px] shrink-0 leading-none" aria-hidden="true">phone</span>
-                  +91 99833 76352
+                  <span className="w-6 h-6 shrink-0 flex items-center justify-center" aria-hidden="true">
+                    <span className="material-symbols-outlined !text-[22px] leading-none">
+                      {item.icon}
+                    </span>
+                  </span>
+                  <span className={`decoration-1 underline-offset-[3px] group-hover:underline group-focus-visible:underline ${item.nowrap ? 'md:whitespace-nowrap' : ''}`}>
+                    {item.label}
+                  </span>
                 </a>
-                <a
-                  href="tel:+916296504870"
-                  className="flex items-center gap-3 font-body text-[15px] md:text-[16px] text-[#D8D3D0] leading-normal hover:text-[#FFB4B4] hover:underline underline-offset-[1px] transition-colors duration-200 py-2 min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4] focus-visible:ring-offset-3 focus-visible:ring-offset-[#0C0A0B]"
-                >
-                  <span className="material-symbols-outlined text-[#D8D3D0] hover:text-[#FFB4B4] text-[18px] shrink-0 leading-none" aria-hidden="true">phone</span>
-                  +91 6296 504 870
-                </a>
-              </div>
+              ))}
             </div>
           </div>
         </div>
