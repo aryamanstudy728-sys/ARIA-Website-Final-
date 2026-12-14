@@ -72,42 +72,38 @@ export const PartnerWithUs: React.FC = () => {
             <p className="font-body text-[15px] md:text-[18px] text-[#D8D3D0] leading-[1.6] max-w-[640px] mx-auto text-center mb-[16px]">
               Reach out directly, we respond personally to every message.
             </p>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-[24px] w-full">
-              <a
-                href="tel:+919983376352"
-                className="flex flex-col items-center justify-center gap-3 p-7 bg-[#161213] border border-[#3A2A2D] rounded-[16px] transition-[transform,border-color,box-shadow] duration-300 hover:border-[#FFB4B4]/40 hover:-translate-y-4 hover:shadow-[0_12px_28px_rgba(92,26,36,0.35)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4] focus-visible:ring-offset-3 focus-visible:ring-offset-[#0C0A0B]"
-                aria-label="Call ARIA at +91 99833 76352"
-              >
-                <div className="h-[48px] w-[48px] rounded-[12px] bg-[#5C1A24]/25 flex items-center justify-center">
-                  <span className="material-symbols-outlined text-[#FFB4B4] text-[24px] leading-none" aria-hidden="true">call</span>
-                </div>
-                <span className="font-heading font-semibold text-[12px] text-[#FFB4B4]/80 uppercase tracking-[0.12em] leading-none">Phone</span>
-                <span className="mb-[32px] font-heading font-medium break-words text-[#F2EDE9]" style={{ fontSize: 'clamp(1.25rem, 2.2vw, 1.5rem)' }}>+91 99833 76352</span>
-              </a>
-              <a
-                href="tel:+916296504870"
-                className="flex flex-col items-center justify-center gap-3 p-7 bg-[#161213] border border-[#3A2A2D] rounded-[16px] transition-[transform,border-color,box-shadow] duration-300 hover:border-[#FFB4B4]/40 hover:-translate-y-4 hover:shadow-[0_12px_28px_rgba(92,26,36,0.35)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4] focus-visible:ring-offset-3 focus-visible:ring-offset-[#0C0A0B]"
-                aria-label="Call ARIA at +91 6296 504 870"
-              >
-                <div className="h-[48px] w-[48px] rounded-[12px] bg-[#5C1A24]/25 flex items-center justify-center">
-                  <span className="material-symbols-outlined text-[#FFB4B4] text-[24px] leading-none" aria-hidden="true">call</span>
-                </div>
-                <span className="font-heading font-semibold text-[12px] text-[#FFB4B4]/80 uppercase tracking-[0.12em] leading-none">Phone</span>
-                <span className="mb-[32px] font-heading font-medium break-words text-[#F2EDE9]" style={{ fontSize: 'clamp(1.25rem, 2.2vw, 1.5rem)' }}>+91 6296 504 870</span>
-              </a>
-              <a
-                href="mailto:aria.safetytech@gmail.com"
-                className="flex flex-col items-center justify-center gap-3 p-7 bg-[#161213] border border-[#3A2A2D] rounded-[16px] transition-[transform,border-color,box-shadow] duration-300 hover:border-[#FFB4B4]/40 hover:-translate-y-4 hover:shadow-[0_12px_28px_rgba(92,26,36,0.35)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4] focus-visible:ring-offset-3 focus-visible:ring-offset-[#0C0A0B] sm:col-span-full lg:col-span-1 justify-self-center sm:max-w-[calc((100% - 24px)/2)]"
-                aria-label="Email ARIA at aria.safetytech@gmail.com"
-              >
-                <div className="h-[48px] w-[48px] rounded-[12px] bg-[#5C1A24]/25 flex items-center justify-center">
-                  <span className="material-symbols-outlined text-[#FFB4B4] text-[24px] leading-none" aria-hidden="true">mail</span>
-                </div>
-                <span className="font-heading font-semibold text-[12px] text-[#FFB4B4]/80 uppercase tracking-[0.12em] leading-none">Email</span>
-                <span className="mb-[32px] font-heading font-medium break-words text-[#F2EDE9]" style={{ fontSize: 'clamp(1.25rem, 2.2vw, 1.5rem)' }}>aria.safetytech@gmail.com</span>
-              </a>
+            <div className="mt-[16px] rounded-[12px] border border-[#3A2A2D] bg-[#161213] py-7">
+              <div className="contact-grid">
+                <a
+                  href="tel:+919983376352"
+                  className="flex flex-col items-center justify-center gap-2 px-4 py-2 text-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4] rounded"
+                  aria-label="Call ARIA at +91 99833 76352"
+                >
+                  <span className="material-symbols-outlined text-[#FFB4B4] text-[20px] leading-none" aria-hidden="true">call</span>
+                  <span className="text-[12px] uppercase tracking-[0.1em] text-[#D8D3D0] leading-none">Phone</span>
+                  <span className="font-medium text-[#F2EDE9] transition-colors duration-200 hover:text-[#FFB4B4]" style={{ fontSize: 'clamp(1rem, 1.6vw, 1.25rem)' }}>+91 99833 76352</span>
+                </a>
+                <a
+                  href="tel:+916296504870"
+                  className="flex flex-col items-center justify-center gap-2 px-4 py-2 text-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4] rounded"
+                  aria-label="Call ARIA at +91 62965 04870"
+                >
+                  <span className="material-symbols-outlined text-[#FFB4B4] text-[20px] leading-none" aria-hidden="true">call</span>
+                  <span className="text-[12px] uppercase tracking-[0.1em] text-[#D8D3D0] leading-none">Phone</span>
+                  <span className="font-medium text-[#F2EDE9] transition-colors duration-200 hover:text-[#FFB4B4]" style={{ fontSize: 'clamp(1rem, 1.6vw, 1.25rem)' }}>+91 62965 04870</span>
+                </a>
+                <a
+                  href="mailto:aria.safetytech@gmail.com"
+                  className="flex flex-col items-center justify-center gap-2 px-4 py-2 text-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4] rounded"
+                  aria-label="Email ARIA at aria.safetytech@gmail.com"
+                >
+                  <span className="material-symbols-outlined text-[#FFB4B4] text-[20px] leading-none" aria-hidden="true">mail</span>
+                  <span className="text-[12px] uppercase tracking-[0.1em] text-[#D8D3D0] leading-none">Email</span>
+                  <span className="font-medium text-[#F2EDE9] transition-colors duration-200 hover:text-[#FFB4B4]" style={{ fontSize: 'clamp(1rem, 1.6vw, 1.25rem)' }}>aria.safetytech@gmail.com</span>
+                </a>
+              </div>
             </div>
-            <p className="font-body text-[15px] md:text-[16px] text-[#D8D3D0] leading-[1.6] max-w-[640px] mx-auto text-center text-balance mt-[24px] mb-[40px]">
+            <p className="font-body text-[14px] md:text-[15px] text-[#D8D3D0] leading-[1.6] max-w-[640px] mx-auto text-center whitespace-normal md:whitespace-nowrap mt-[16px] mb-[40px]">
               Best reached via email for partnership and pilot inquiries; call for anything urgent or time-sensitive.
             </p>
             <div className="w-full max-w-[640px] h-[1px] mx-auto bg-[#3A2A2D] mt-[40px] mb-[40px]"></div>

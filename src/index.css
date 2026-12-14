@@ -428,3 +428,22 @@
     }
   }
 }
+
+/* Contact panel grid: one column with horizontal dividers below 768px,
+   three equal columns with vertical dividers at 768px and above. */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+.contact-grid > * + * {
+  border-top: 1px solid #3A2A2D;
+}
+@media (min-width: 768px) {
+  .contact-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .contact-grid > * + * {
+    border-top: none;
+    border-left: 1px solid #3A2A2D;
+  }
+}
