@@ -31,9 +31,11 @@ export const TrustAndRecognition: React.FC = () => {
             <span className="font-label-caps text-label-caps text-burgundy tracking-widest uppercase mb-4 block">
               TRUST &amp; RECOGNITION
             </span>
-            <h1 className="font-display-hero text-display-hero text-[#0C0A0B] mb-6">
-              Backed by Real Recognition, Real Results
+            <h1 className="font-display-hero text-display-hero text-[#0C0A0B] text-balance mb-0">
+              Backed by Real Recognition,{' '}
+              <span className="text-[#5C1A24] font-[inherit] whitespace-nowrap">Real Results</span>
             </h1>
+            <div className="w-[60px] h-[2px] mx-auto my-[24px] rounded-full bg-[#5C1A24]" aria-hidden="true"></div>
             <p className="font-body text-xl md:text-2xl text-[#2C292A] leading-relaxed">
               ARIA has been validated through hackathons, competitions, and builder communities as it progresses
               from concept to pilot.
