@@ -63,46 +63,46 @@ export const PartnerWithUs: React.FC = () => {
 
         {/* Contact */}
         <section className="bg-[#0C0A0B] text-[#F2EDE9] pt-[48px] pb-[48px] sm:pt-[72px] sm:pb-[72px] px-5 sm:px-6 lg:px-10 text-center w-full" id="contact">
-          <div className="max-w-[1200px] mx-auto">
+          <div className="w-full max-w-[1100px] mx-auto">
             <h2 className="font-heading font-bold leading-[1.2] text-center text-[#F2EDE9] mb-[40px]" style={{ fontSize: 'clamp(2rem, 4vw, 2.75rem)' }}>
               Get in Touch
             </h2>
             <p className="font-body text-[15px] md:text-[18px] text-[#D8D3D0] leading-[1.6] max-w-[640px] mx-auto text-balance mb-[40px]">
               Reach out directly — we respond personally to every message.
             </p>
-            <div className="grid grid-cols-1 min-[640px]:grid-cols-2 gap-[24px] max-w-[820px] mx-auto items-stretch">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-[24px] max-w-[1100px] mx-auto">
               <a
                 href="tel:+919983376352"
-                className="flex flex-col items-center gap-3 p-8 bg-[#161213] border border-[#3A2A2D] rounded-[16px] min-h-[56px] transition-[transform,border-color,box-shadow] duration-300 hover:border-[#FFB4B4]/40 hover:-translate-y-4 hover:shadow-[0_12px_28px_rgba(92,26,36,0.35)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4] focus-visible:ring-offset-3 focus-visible:ring-offset-[#0C0A0B]"
+                className="flex flex-col items-center justify-center gap-3 p-7 bg-[#161213] border border-[#3A2A2D] rounded-[16px] transition-[transform,border-color,box-shadow] duration-300 hover:border-[#FFB4B4]/40 hover:-translate-y-4 hover:shadow-[0_12px_28px_rgba(92,26,36,0.35)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4] focus-visible:ring-offset-3 focus-visible:ring-offset-[#0C0A0B]"
                 aria-label="Call ARIA at +91 99833 76352"
               >
                 <div className="h-[48px] w-[48px] rounded-[12px] bg-[#5C1A24]/25 flex items-center justify-center">
                   <span className="material-symbols-outlined text-[#FFB4B4] text-[24px] leading-none" aria-hidden="true">call</span>
                 </div>
                 <span className="font-heading font-semibold text-[12px] text-[#FFB4B4]/80 uppercase tracking-[0.12em] leading-none">Phone</span>
-                <span className="mb-[32px] font-heading font-medium min-[640px]:whitespace-nowrap text-[#F2EDE9]" style={{ fontSize: 'clamp(1.25rem, 2.2vw, 1.5rem)' }}>+91 99833 76352</span>
+                <span className="mb-[32px] font-heading font-medium break-words text-[#F2EDE9]" style={{ fontSize: 'clamp(1.25rem, 2.2vw, 1.5rem)' }}>+91 99833 76352</span>
               </a>
               <a
                 href="tel:+916296504870"
-                className="flex flex-col items-center gap-3 p-8 bg-[#161213] border border-[#3A2A2D] rounded-[16px] min-h-[56px] transition-[transform,border-color,box-shadow] duration-300 hover:border-[#FFB4B4]/40 hover:-translate-y-4 hover:shadow-[0_12px_28px_rgba(92,26,36,0.35)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4] focus-visible:ring-offset-3 focus-visible:ring-offset-[#0C0A0B]"
+                className="flex flex-col items-center justify-center gap-3 p-7 bg-[#161213] border border-[#3A2A2D] rounded-[16px] transition-[transform,border-color,box-shadow] duration-300 hover:border-[#FFB4B4]/40 hover:-translate-y-4 hover:shadow-[0_12px_28px_rgba(92,26,36,0.35)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4] focus-visible:ring-offset-3 focus-visible:ring-offset-[#0C0A0B]"
                 aria-label="Call ARIA at +91 6296 504 870"
               >
                 <div className="h-[48px] w-[48px] rounded-[12px] bg-[#5C1A24]/25 flex items-center justify-center">
                   <span className="material-symbols-outlined text-[#FFB4B4] text-[24px] leading-none" aria-hidden="true">call</span>
                 </div>
                 <span className="font-heading font-semibold text-[12px] text-[#FFB4B4]/80 uppercase tracking-[0.12em] leading-none">Phone</span>
-                <span className="mb-[32px] font-heading font-medium min-[640px]:whitespace-nowrap text-[#F2EDE9]" style={{ fontSize: 'clamp(1.25rem, 2.2vw, 1.5rem)' }}>+91 6296 504 870</span>
+                <span className="mb-[32px] font-heading font-medium break-words text-[#F2EDE9]" style={{ fontSize: 'clamp(1.25rem, 2.2vw, 1.5rem)' }}>+91 6296 504 870</span>
               </a>
               <a
                 href="mailto:aria.safetytech@gmail.com"
-                className="flex flex-col items-center gap-3 p-8 bg-[#161213] border border-[#3A2A2D] rounded-[16px] min-h-[56px] transition-[transform,border-color,box-shadow] duration-300 hover:border-[#FFB4B4]/40 hover:-translate-y-4 hover:shadow-[0_12px_28px_rgba(92,26,36,0.35)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4] focus-visible:ring-offset-3 focus-visible:ring-offset-[#0C0A0B]"
+                className="flex flex-col items-center justify-center gap-3 p-7 bg-[#161213] border border-[#3A2A2D] rounded-[16px] transition-[transform,border-color,box-shadow] duration-300 hover:border-[#FFB4B4]/40 hover:-translate-y-4 hover:shadow-[0_12px_28px_rgba(92,26,36,0.35)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB4B4] focus-visible:ring-offset-3 focus-visible:ring-offset-[#0C0A0B] sm:col-span-full lg:col-span-1 justify-self-center sm:max-w-[calc((100% - 24px)/2)]"
                 aria-label="Email ARIA at aria.safetytech@gmail.com"
               >
                 <div className="h-[48px] w-[48px] rounded-[12px] bg-[#5C1A24]/25 flex items-center justify-center">
                   <span className="material-symbols-outlined text-[#FFB4B4] text-[24px] leading-none" aria-hidden="true">mail</span>
                 </div>
                 <span className="font-heading font-semibold text-[12px] text-[#FFB4B4]/80 uppercase tracking-[0.12em] leading-none">Email</span>
-                <span className="mb-[32px] font-heading font-medium min-[640px]:whitespace-nowrap text-[#F2EDE9]" style={{ fontSize: 'clamp(1.25rem, 2.2vw, 1.5rem)' }}>aria.safetytech@gmail.com</span>
+                <span className="mb-[32px] font-heading font-medium break-words text-[#F2EDE9]" style={{ fontSize: 'clamp(1.25rem, 2.2vw, 1.5rem)' }}>aria.safetytech@gmail.com</span>
               </a>
             </div>
             <p className="font-body text-[15px] md:text-[16px] text-[#D8D3D0] leading-[1.6] max-w-[640px] mx-auto text-center text-balance mt-[24px] mb-[40px]">
