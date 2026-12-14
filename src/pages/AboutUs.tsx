@@ -3,6 +3,21 @@ import { Navbar } from '../components/Navbar';
 import { Footer } from '../components/Footer';
 import { founders, websiteCredit } from '../data/founders';
 
+/** LinkedIn "in" brand mark shared by founder cards and the website credit card. */
+const LinkedInIcon: React.FC = () => (
+  <svg
+    viewBox="0 0 24 24"
+    width="16"
+    height="16"
+    fill="currentColor"
+    aria-hidden="true"
+    focusable="false"
+    className="shrink-0"
+  >
+    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+  </svg>
+);
+
 export const AboutUs: React.FC = () => {
   const [isTimelineVisible, setIsTimelineVisible] = React.useState(false);
   const timelineRef = React.useRef<HTMLDivElement>(null);
@@ -369,7 +384,7 @@ export const AboutUs: React.FC = () => {
         </section>
 
         {/* The Founders */}
-        <section className="custom-cream-bg text-surface-container-lowest py-12 lg:py-24 px-5 sm:px-6 lg:px-10">
+        <section className="custom-cream-bg text-surface-container-lowest pt-12 lg:pt-24 pb-16 px-5 sm:px-6 lg:px-10">
           <div className="max-w-6xl mx-auto text-center">
             <h2 className="font-headline-lg text-headline-lg text-[#0C0A0B] mb-2">
               The Founders
@@ -401,8 +416,8 @@ export const AboutUs: React.FC = () => {
                   <h3 className="font-body-lg text-body-lg font-semibold text-center text-[#0C0A0B] group-hover:text-burgundy transition-colors duration-300">
                     {founder.name}
                   </h3>
-                  <span className="inline-flex items-center gap-1 text-label-sm font-label-sm text-burgundy mt-1">
-                    <span className="material-symbols-outlined text-base" aria-hidden="true">work</span>
+                  <span className="inline-flex items-center gap-1.5 text-label-sm font-label-sm text-burgundy mt-1">
+                    <LinkedInIcon />
                     LinkedIn
                   </span>
                 </a>
@@ -414,47 +429,37 @@ export const AboutUs: React.FC = () => {
             </p>
 
             {/* Website Credit */}
-            <div className="mt-12 md:mt-16 max-w-xl mx-auto bg-[#FFFFFF]/55 border border-[#5C1A24]/15 rounded-xl p-6 md:p-8 flex flex-col items-center text-center min-[380px]:flex-row min-[380px]:items-center min-[380px]:text-left gap-5 md:gap-6">
-              <div className="w-20 h-20 md:w-24 md:h-24 rounded-full overflow-hidden shrink-0 border border-[#5C1A24]/15">
+            <div className="mt-12 w-fit max-w-full mx-auto bg-[#FFFFFF]/55 border border-[#5C1A24]/15 rounded-xl py-[20px] px-[28px] flex flex-col items-center text-center min-[380px]:flex-row min-[380px]:items-center min-[380px]:text-left gap-[20px]">
+              <div className="w-[76px] h-[76px] sm:w-20 sm:h-20 rounded-full overflow-hidden shrink-0 border border-[#5C1A24]/15">
                 <img
                   src={websiteCredit.photo}
                   alt={websiteCredit.name}
                   className="w-full h-full object-cover object-[center_20%]"
-                  width="96"
-                  height="96"
+                  width="80"
+                  height="80"
                   loading="lazy"
                   decoding="async"
                 />
               </div>
-              <div className="min-w-0 flex-1 flex flex-col justify-center">
-                <p className="font-label-sm text-label-sm text-[#5A4A4D] uppercase tracking-[0.08em] leading-[1.4]">
+              <div className="min-w-0 flex flex-col justify-center gap-[5px]">
+                <p className="font-label-sm text-label-sm text-[#5A4A4D] uppercase tracking-[0.08em] leading-[1.2]">
                   {websiteCredit.label}
                 </p>
-                <h3 className="font-body text-[16px] md:text-[18px] font-semibold text-[#0C0A0B] leading-[1.35] mt-1.5">
+                <h3 className="font-body text-[16px] md:text-[18px] font-semibold text-[#0C0A0B] leading-[1.25]">
                   {websiteCredit.name}
                 </h3>
-                <p className="font-body text-[0.95rem] font-medium text-[#4A3E41] leading-[1.4] mt-1.5">
+                <p className="font-body text-[0.95rem] font-medium text-[#4A3E41] leading-[1.3]">
                   {websiteCredit.note}
                 </p>
-                <div className="mt-1">
+                <div className="flex justify-center min-[380px]:justify-start">
                   <a
                     href={websiteCredit.linkedin}
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="Aryaman Sharma on LinkedIn (opens in a new tab)"
-                    className="group inline-flex items-center justify-center min-[380px]:justify-start gap-2 min-h-[44px] px-1 -mx-1 -my-2.5 text-label-sm font-label-sm text-burgundy no-underline focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded"
+                    className="group inline-flex items-center justify-center min-[380px]:justify-start gap-1.5 min-h-[44px] px-1 -mx-1 -my-[14px] text-label-sm font-label-sm text-burgundy no-underline focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded"
                   >
-                    <svg
-                      viewBox="0 0 24 24"
-                      width="16"
-                      height="16"
-                      fill="currentColor"
-                      aria-hidden="true"
-                      focusable="false"
-                      className="shrink-0"
-                    >
-                      <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
-                    </svg>
+                    <LinkedInIcon />
                     <span className="underline-offset-4 decoration-1 group-hover:underline group-focus-visible:underline">
                       LinkedIn
                     </span>
